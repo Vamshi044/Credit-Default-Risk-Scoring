@@ -7,7 +7,7 @@ name = "credit-default-risk-scoring"
 version = "0.1.0"
 description = "Calibrated probability of default and a cost-sensitive lending decision engine, built on the Home Credit Default Risk dataset."
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.13"
 license = { file = "LICENSE" }
 
 # Flat layout: `src` and `api` are importable top-level packages. Installing

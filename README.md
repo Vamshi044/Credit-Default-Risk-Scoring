@@ -685,9 +685,9 @@ calibration slope, the early-stopping metric configuration, the feature contract
 the holdout membership hash, the artifact hashes, and the exclusion of protected
 attributes from reason codes.
 
-GitHub Actions (`.github/workflows/ci.yml`) runs on `ubuntu-latest` against a
-Python 3.11 / 3.13 matrix: Ruff lint → import validation → API-starts-without-
-artifacts check → pytest. **CI never downloads the dataset** — it is 2.5 GB and
+GitHub Actions (`.github/workflows/ci.yml`) runs on `ubuntu-latest` against
+Python 3.13: Ruff lint → import validation → API-starts-without-artifacts
+check → pytest. **CI never downloads the dataset** — it is 2.5 GB and
 gated behind Kaggle competition rules — so tests requiring real data are marked
 `requires_data` and skip automatically. Everything else (cost model, metrics,
 calibration maths, PSI, API contract) runs on synthetic fixtures and is fully
