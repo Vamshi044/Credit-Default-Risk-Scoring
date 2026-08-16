@@ -1,0 +1,2 @@
+column,n_distinct,high_cardinality,missing_pct,top_value,top_value_pct
+NAME_CONTRACT_STATUS,9,False,0.0,Active,0.9149876446778528

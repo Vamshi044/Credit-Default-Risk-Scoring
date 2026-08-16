@@ -1,0 +1,255 @@
+{
+  "manifest_hash": "53971e6e4ed5a059ee90d0ccc15450b7ef8b6481ffa13f377cc5451135d81c35",
+  "baseline": {
+    "population": "Phase 10 dev_valid",
+    "n": 29521,
+    "mean_score": 0.08119396183086268
+  },
+  "worked_example": {
+    "score_psi": {
+      "score_psi": 0.004974931821987132,
+      "status": "stable",
+      "reference_mean": 0.08119396183086268,
+      "current_mean": 0.07550953670476464,
+      "reference_p50": 0.04577517896680493,
+      "current_p50": 0.044020569673316884,
+      "reference_p95": 0.28018740087655203,
+      "current_p95": 0.2556295856562102
+    },
+    "feature_psi_top": [
+      {
+        "feature": "BUREAU_BB_MONTHS_TOTAL",
+        "kind": "numeric",
+        "psi": 1.7807597384340497,
+        "status": "critical",
+        "reference_missing_pct": 0.14582839334710884,
+        "current_missing_pct": 0.1317905793533563
+      },
+      {
+        "feature": "BUREAU_BB_MONTHS_MEAN",
+        "kind": "numeric",
+        "psi": 1.7545348875029498,
+        "status": "critical",
+        "reference_missing_pct": 0.7026523491751634,
+        "current_missing_pct": 0.13197521746266208
+      },
+      {
+        "feature": "APP_CREDIT_TO_ANNUITY",
+        "kind": "numeric",
+        "psi": 1.6312859075865207,
+        "status": "critical",
+        "reference_missing_pct": 0.0,
+        "current_missing_pct": 0.0004923682914820286
+      },
+      {
+        "feature": "BUREAU_BB_UNKNOWN_RATE_MEAN",
+        "kind": "numeric",
+        "psi": 1.6290889648080171,
+        "status": "critical",
+        "reference_missing_pct": 0.7026523491751634,
+        "current_missing_pct": 0.13197521746266208
+      },
+      {
+        "feature": "BUREAU_BB_DELINQUENT_RATE_MEAN",
+        "kind": "numeric",
+        "psi": 1.6030477815804256,
+        "status": "critical",
+        "reference_missing_pct": 0.7026523491751634,
+        "current_missing_pct": 0.13197521746266208
+      },
+      {
+        "feature": "BUREAU_BB_CLOSED_RATE_MEAN",
+        "kind": "numeric",
+        "psi": 1.5977355903167079,
+        "status": "critical",
+        "reference_missing_pct": 0.7026523491751634,
+        "current_missing_pct": 0.13197521746266208
+      },
+      {
+        "feature": "BUREAU_BB_DELINQUENT_RATE_MAX",
+        "kind": "numeric",
+        "psi": 1.5814216548526856,
+        "status": "critical",
+        "reference_missing_pct": 0.7026523491751634,
+        "current_missing_pct": 0.13197521746266208
+      },
+      {
+        "feature": "BUREAU_BB_SEVERE_RATE_MEAN",
+        "kind": "numeric",
+        "psi": 1.5656905788169806,
+        "status": "critical",
+        "reference_missing_pct": 0.7026523491751634,
+        "current_missing_pct": 0.13197521746266208
+      },
+      {
+        "feature": "BUREAU_BB_DPD_MEAN",
+        "kind": "numeric",
+        "psi": 1.4272689241515562,
+        "status": "critical",
+        "reference_missing_pct": 0.7103756647810033,
+        "current_missing_pct": 0.16057360905957657
+      },
+      {
+        "feature": "BUREAU_BB_DPD_MAX",
+        "kind": "numeric",
+        "psi": 1.4204834006343756,
+        "status": "critical",
+        "reference_missing_pct": 0.7103756647810033,
+        "current_missing_pct": 0.16057360905957657
+      },
+      {
+        "feature": "BUREAU_RECENT_BB_DPD_MAX",
+        "kind": "numeric",
+        "psi": 0.8033244684764576,
+        "status": "critical",
+        "reference_missing_pct": 0.7746011313979879,
+        "current_missing_pct": 0.34566305596586244
+      },
+      {
+        "feature": "BUREAU_AMT_ANNUITY_TOTAL",
+        "kind": "numeric",
+        "psi": 0.6913657967169228,
+        "status": "critical",
+        "reference_missing_pct": 0.14582839334710884,
+        "current_missing_pct": 0.1317905793533563
+      },
+      {
+        "feature": "AMT_REQ_CREDIT_BUREAU_MON",
+        "kind": "numeric",
+        "psi": 0.43537317297608585,
+        "status": "critical",
+        "reference_missing_pct": 0.1374953422987026,
+        "current_missing_pct": 0.12409732479894961
+      },
+      {
+        "feature": "AMT_REQ_CREDIT_BUREAU_QRT",
+        "kind": "numeric",
+        "psi": 0.2803849534023095,
+        "status": "critical",
+        "reference_missing_pct": 0.1374953422987026,
+        "current_missing_pct": 0.12409732479894961
+      },
+      {
+        "feature": "NAME_CONTRACT_TYPE",
+        "kind": "categorical",
+        "psi": 0.21914690952982338,
+        "status": "warning",
+        "reference_missing_pct": 0.0,
+        "current_missing_pct": 0.0
+      },
+      {
+        "feature": "APP_DOCUMENT_COUNT",
+        "kind": "numeric",
+        "psi": 0.15840864127215862,
+        "status": "warning",
+        "reference_missing_pct": 0.0,
+        "current_missing_pct": 0.0
+      },
+      {
+        "feature": "APP_GOODS_TO_INCOME",
+        "kind": "numeric",
+        "psi": 0.1241954251502648,
+        "status": "warning",
+        "reference_missing_pct": 0.0009146031638494631,
+        "current_missing_pct": 0.0
+      },
+      {
+        "feature": "APP_CREDIT_TO_INCOME",
+        "kind": "numeric",
+        "psi": 0.11479792566926406,
+        "status": "warning",
+        "reference_missing_pct": 0.0,
+        "current_missing_pct": 0.0
+      },
+      {
+        "feature": "AMT_GOODS_PRICE",
+        "kind": "numeric",
+        "psi": 0.08757035954514637,
+        "status": "stable",
+        "reference_missing_pct": 0.0009146031638494631,
+        "current_missing_pct": 0.0
+      },
+      {
+        "feature": "EXT_SOURCE_1",
+        "kind": "numeric",
+        "psi": 0.08396875600461604,
+        "status": "stable",
+        "reference_missing_pct": 0.563531045696284,
+        "current_missing_pct": 0.42122107336287545
+      },
+      {
+        "feature": "AMT_CREDIT",
+        "kind": "numeric",
+        "psi": 0.0806555475648395,
+        "status": "stable",
+        "reference_missing_pct": 0.0,
+        "current_missing_pct": 0.0
+      },
+      {
+        "feature": "CC_MONTHS_MIN",
+        "kind": "numeric",
+        "psi": 0.07520723845968369,
+        "status": "stable",
+        "reference_missing_pct": 0.7139663290538938,
+        "current_missing_pct": 0.6583579517479075
+      },
+      {
+        "feature": "POS_MONTHS_MIN",
+        "kind": "numeric",
+        "psi": 0.07075579274649134,
+        "status": "stable",
+        "reference_missing_pct": 0.05684089292368145,
+        "current_missing_pct": 0.019202363367799114
+      },
+      {
+        "feature": "DAYS_ID_PUBLISH",
+        "kind": "numeric",
+        "psi": 0.07055554190151991,
+        "status": "stable",
+        "reference_missing_pct": 0.0,
+        "current_missing_pct": 0.0
+      },
+      {
+        "feature": "CC_HISTORY_LENGTH_MONTHS",
+        "kind": "numeric",
+        "psi": 0.07039464364653984,
+        "status": "stable",
+        "reference_missing_pct": 0.7139663290538938,
+        "current_missing_pct": 0.6583579517479075
+      }
+    ],
+    "feature_status_counts": {
+      "stable": 331,
+      "critical": 14,
+      "warning": 4
+    },
+    "n_reference": 29521,
+    "n_current": 48744
+  },
+  "thresholds": {
+    "warning": 0.1,
+    "critical": 0.25
+  },
+  "interpretation": "PSI is a distribution-drift indicator, not proof of model degradation. A high PSI with stable performance is common and often benign; a low PSI does not certify the model is still accurate, because concept drift is invisible to it.",
+  "runtime_seconds": 6.2,
+  "_provenance": {
+    "timestamp_utc": "2026-08-15T23:07:50+00:00",
+    "git_revision": "unknown",
+    "python_version": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "packages": {
+      "numpy": "2.4.0",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "shap": "0.52.0",
+      "pyarrow": "25.0.1",
+      "fastapi": "0.141.1",
+      "pydantic": "2.13.4",
+      "joblib": "1.5.3"
+    }
+  }
+}

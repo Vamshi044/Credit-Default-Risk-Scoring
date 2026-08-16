@@ -1,0 +1,398 @@
+{
+  "inventory": {
+    "application_train": {
+      "file": "application_train.csv",
+      "size_mb": 158.4,
+      "rows": 307511,
+      "columns": 122,
+      "chunks_read": 1,
+      "numeric_columns": 106,
+      "categorical_columns": 16
+    },
+    "application_test": {
+      "file": "application_test.csv",
+      "size_mb": 25.3,
+      "rows": 48744,
+      "columns": 121,
+      "chunks_read": 1,
+      "numeric_columns": 105,
+      "categorical_columns": 16
+    },
+    "bureau": {
+      "file": "bureau.csv",
+      "size_mb": 162.1,
+      "rows": 1716428,
+      "columns": 17,
+      "chunks_read": 2,
+      "numeric_columns": 14,
+      "categorical_columns": 3
+    },
+    "bureau_balance": {
+      "file": "bureau_balance.csv",
+      "size_mb": 358.2,
+      "rows": 27299925,
+      "columns": 3,
+      "chunks_read": 28,
+      "numeric_columns": 2,
+      "categorical_columns": 1
+    },
+    "previous_application": {
+      "file": "previous_application.csv",
+      "size_mb": 386.2,
+      "rows": 1670214,
+      "columns": 37,
+      "chunks_read": 2,
+      "numeric_columns": 21,
+      "categorical_columns": 16
+    },
+    "installments_payments": {
+      "file": "installments_payments.csv",
+      "size_mb": 689.6,
+      "rows": 13605401,
+      "columns": 8,
+      "chunks_read": 14,
+      "numeric_columns": 8,
+      "categorical_columns": 0
+    },
+    "pos_cash_balance": {
+      "file": "POS_CASH_balance.csv",
+      "size_mb": 374.5,
+      "rows": 10001358,
+      "columns": 8,
+      "chunks_read": 11,
+      "numeric_columns": 7,
+      "categorical_columns": 1
+    },
+    "credit_card_balance": {
+      "file": "credit_card_balance.csv",
+      "size_mb": 404.9,
+      "rows": 3840312,
+      "columns": 23,
+      "chunks_read": 4,
+      "numeric_columns": 22,
+      "categorical_columns": 1
+    }
+  },
+  "target": {
+    "n": 307511,
+    "n_positive": 24825,
+    "n_negative": 282686,
+    "positive_rate": 0.08072881945686496,
+    "missing": 0,
+    "imbalance_ratio": 11.387150050352467
+  },
+  "duplicates": {
+    "application_train": {
+      "key": [
+        "SK_ID_CURR"
+      ],
+      "n_rows": 307511,
+      "n_unique": 307511,
+      "n_duplicate_rows": 0,
+      "is_unique": true
+    },
+    "application_test": {
+      "key": [
+        "SK_ID_CURR"
+      ],
+      "n_rows": 48744,
+      "n_unique": 48744,
+      "n_duplicate_rows": 0,
+      "is_unique": true
+    },
+    "bureau": {
+      "key": [
+        "SK_ID_BUREAU"
+      ],
+      "n_rows": 1716428,
+      "n_unique": 1716428,
+      "n_duplicate_rows": 0,
+      "is_unique": true
+    },
+    "bureau_balance": {
+      "key": [
+        "SK_ID_BUREAU",
+        "MONTHS_BALANCE"
+      ],
+      "n_rows": 27299925,
+      "n_unique": 27299925,
+      "n_duplicate_rows": 0,
+      "is_unique": true
+    },
+    "previous_application": {
+      "key": [
+        "SK_ID_PREV"
+      ],
+      "n_rows": 1670214,
+      "n_unique": 1670214,
+      "n_duplicate_rows": 0,
+      "is_unique": true
+    },
+    "installments_payments": {
+      "key": [
+        "SK_ID_PREV",
+        "NUM_INSTALMENT_NUMBER"
+      ],
+      "n_rows": 13605401,
+      "n_unique": 12861994,
+      "n_duplicate_rows": 743407,
+      "is_unique": false
+    },
+    "pos_cash_balance": {
+      "key": [
+        "SK_ID_PREV",
+        "MONTHS_BALANCE"
+      ],
+      "n_rows": 10001358,
+      "n_unique": 10001358,
+      "n_duplicate_rows": 0,
+      "is_unique": true
+    },
+    "credit_card_balance": {
+      "key": [
+        "SK_ID_PREV",
+        "MONTHS_BALANCE"
+      ],
+      "n_rows": 3840312,
+      "n_unique": 3840312,
+      "n_duplicate_rows": 0,
+      "is_unique": true
+    }
+  },
+  "range_findings": {
+    "application_train": [
+      {
+        "column": "DAYS_EMPLOYED",
+        "issue": "sentinel value in a backwards-dated column",
+        "max": 365243.0,
+        "severity": "known-sentinel"
+      }
+    ],
+    "application_test": [
+      {
+        "column": "DAYS_EMPLOYED",
+        "issue": "sentinel value in a backwards-dated column",
+        "max": 365243.0,
+        "severity": "known-sentinel"
+      }
+    ],
+    "bureau": [
+      {
+        "column": "DAYS_CREDIT_ENDDATE",
+        "issue": "positive value in a backwards-dated column",
+        "max": 31199.0,
+        "severity": "review"
+      },
+      {
+        "column": "AMT_CREDIT_SUM_DEBT",
+        "issue": "negative monetary amount",
+        "min": -4705600.5,
+        "n_negative": 8418,
+        "severity": "review"
+      },
+      {
+        "column": "AMT_CREDIT_SUM_LIMIT",
+        "issue": "negative monetary amount",
+        "min": -586406.125,
+        "n_negative": 351,
+        "severity": "review"
+      },
+      {
+        "column": "DAYS_CREDIT_UPDATE",
+        "issue": "positive value in a backwards-dated column",
+        "max": 372.0,
+        "severity": "review"
+      }
+    ],
+    "bureau_balance": [],
+    "previous_application": [
+      {
+        "column": "AMT_DOWN_PAYMENT",
+        "issue": "negative monetary amount",
+        "min": -0.8999999761581421,
+        "n_negative": 2,
+        "severity": "review"
+      },
+      {
+        "column": "DAYS_FIRST_DRAWING",
+        "issue": "sentinel value in a backwards-dated column",
+        "max": 365243.0,
+        "severity": "known-sentinel"
+      },
+      {
+        "column": "DAYS_FIRST_DUE",
+        "issue": "sentinel value in a backwards-dated column",
+        "max": 365243.0,
+        "severity": "known-sentinel"
+      },
+      {
+        "column": "DAYS_LAST_DUE_1ST_VERSION",
+        "issue": "sentinel value in a backwards-dated column",
+        "max": 365243.0,
+        "severity": "known-sentinel"
+      },
+      {
+        "column": "DAYS_LAST_DUE",
+        "issue": "sentinel value in a backwards-dated column",
+        "max": 365243.0,
+        "severity": "known-sentinel"
+      },
+      {
+        "column": "DAYS_TERMINATION",
+        "issue": "sentinel value in a backwards-dated column",
+        "max": 365243.0,
+        "severity": "known-sentinel"
+      }
+    ],
+    "installments_payments": [],
+    "pos_cash_balance": [],
+    "credit_card_balance": [
+      {
+        "column": "AMT_BALANCE",
+        "issue": "negative monetary amount",
+        "min": -420250.1875,
+        "n_negative": 2345,
+        "severity": "review"
+      },
+      {
+        "column": "AMT_DRAWINGS_ATM_CURRENT",
+        "issue": "negative monetary amount",
+        "min": -6827.31005859375,
+        "n_negative": 1,
+        "severity": "review"
+      },
+      {
+        "column": "AMT_DRAWINGS_CURRENT",
+        "issue": "negative monetary amount",
+        "min": -6211.6201171875,
+        "n_negative": 3,
+        "severity": "review"
+      },
+      {
+        "column": "AMT_RECEIVABLE_PRINCIPAL",
+        "issue": "negative monetary amount",
+        "min": -423305.8125,
+        "n_negative": 2428,
+        "severity": "review"
+      },
+      {
+        "column": "AMT_RECIVABLE",
+        "issue": "negative monetary amount",
+        "min": -420250.1875,
+        "n_negative": 109338,
+        "severity": "review"
+      },
+      {
+        "column": "AMT_TOTAL_RECEIVABLE",
+        "issue": "negative monetary amount",
+        "min": -420250.1875,
+        "n_negative": 109330,
+        "severity": "review"
+      }
+    ]
+  },
+  "timings_seconds": {
+    "application_train.profile_seconds": 4.147452799952589,
+    "application_test.profile_seconds": 0.8842294000205584,
+    "bureau.profile_seconds": 2.7303485000156797,
+    "bureau_balance.profile_seconds": 5.743396400008351,
+    "previous_application.profile_seconds": 6.974644800007809,
+    "installments_payments.profile_seconds": 10.30335650005145,
+    "pos_cash_balance.profile_seconds": 6.095853699953295,
+    "credit_card_balance.profile_seconds": 8.86630910000531
+  },
+  "memory": [
+    {
+      "table": "application_train",
+      "rows": 307511,
+      "file_size_mb": 158.4,
+      "chunks_read": 1,
+      "free_mb_before": 1805,
+      "free_mb_after": 1626,
+      "seconds": 4.1
+    },
+    {
+      "table": "application_test",
+      "rows": 48744,
+      "file_size_mb": 25.3,
+      "chunks_read": 1,
+      "free_mb_before": 1629,
+      "free_mb_after": 1619,
+      "seconds": 0.9
+    },
+    {
+      "table": "bureau",
+      "rows": 1716428,
+      "file_size_mb": 162.1,
+      "chunks_read": 2,
+      "free_mb_before": 1600,
+      "free_mb_after": 1533,
+      "seconds": 2.7
+    },
+    {
+      "table": "bureau_balance",
+      "rows": 27299925,
+      "file_size_mb": 358.2,
+      "chunks_read": 28,
+      "free_mb_before": 1516,
+      "free_mb_after": 1376,
+      "seconds": 5.7
+    },
+    {
+      "table": "previous_application",
+      "rows": 1670214,
+      "file_size_mb": 386.2,
+      "chunks_read": 2,
+      "free_mb_before": 1295,
+      "free_mb_after": 1180,
+      "seconds": 7.0
+    },
+    {
+      "table": "installments_payments",
+      "rows": 13605401,
+      "file_size_mb": 689.6,
+      "chunks_read": 14,
+      "free_mb_before": 1225,
+      "free_mb_after": 984,
+      "seconds": 10.3
+    },
+    {
+      "table": "pos_cash_balance",
+      "rows": 10001358,
+      "file_size_mb": 374.5,
+      "chunks_read": 11,
+      "free_mb_before": 1111,
+      "free_mb_after": 801,
+      "seconds": 6.1
+    },
+    {
+      "table": "credit_card_balance",
+      "rows": 3840312,
+      "file_size_mb": 404.9,
+      "chunks_read": 4,
+      "free_mb_before": 993,
+      "free_mb_after": 685,
+      "seconds": 8.9
+    }
+  ],
+  "_provenance": {
+    "timestamp_utc": "2026-08-15T17:53:37+00:00",
+    "git_revision": "unknown",
+    "python_version": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "packages": {
+      "numpy": "2.4.0",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "shap": "0.52.0",
+      "pyarrow": "25.0.1",
+      "fastapi": "0.141.1",
+      "pydantic": "2.13.4",
+      "joblib": "1.5.3"
+    }
+  }
+}

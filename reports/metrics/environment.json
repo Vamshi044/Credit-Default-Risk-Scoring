@@ -1,0 +1,66 @@
+{
+  "hardware": {
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cores": 16,
+    "total_memory_mb": 7860,
+    "available_memory_mb": 994,
+    "gpu": {
+      "cuda_available": false,
+      "detection": "nvidia-smi not on PATH"
+    },
+    "disk": {
+      "data_root": {
+        "path": "<DATA_ROOT>",
+        "total_gb": 236.5,
+        "free_gb": 236.2
+      },
+      "repo": {
+        "path": "<PROJECT_ROOT>",
+        "total_gb": 239.6,
+        "free_gb": 96.6
+      }
+    }
+  },
+  "software": {
+    "python": "3.13.0",
+    "executable": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "dataset": {
+    "raw_dir": "<DATA_ROOT>\\raw",
+    "raw_dir_exists": true,
+    "tables_found": {},
+    "tables_missing": [
+      "application_test",
+      "application_train",
+      "bureau",
+      "bureau_balance",
+      "credit_card_balance",
+      "installments_payments",
+      "pos_cash_balance",
+      "previous_application"
+    ],
+    "total_raw_mb": 0
+  },
+  "_provenance": {
+    "timestamp_utc": "2026-08-15T17:25:53+00:00",
+    "git_revision": "unknown",
+    "python_version": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "packages": {
+      "numpy": "2.4.0",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "shap": "0.52.0",
+      "pyarrow": "25.0.1",
+      "fastapi": "0.141.1",
+      "pydantic": "2.13.4",
+      "joblib": "1.5.3"
+    }
+  },
+  "_redaction": "Absolute local paths replaced with <PROJECT_ROOT>, <DATA_ROOT> and <USER_HOME> placeholders. All hardware, software, package-version and dataset metadata is unmodified."
+}

@@ -1,0 +1,9 @@
+column,kind,missing,missing_pct,n_distinct,description
+AMT_PAYMENT,numeric,2905,0.00021351814621266952,,What the client actually paid on previous credit on this installment
+DAYS_ENTRY_PAYMENT,numeric,2905,0.00021351814621266952,,When was the installments of previous credit paid actually (relative to application date of current loan)
+SK_ID_PREV,numeric,0,0.0,,"ID of previous credit in Home Credit related to loan in our sample. (One loan in our sample can have 0,1,2 or more previous loans in Home Credit)"
+SK_ID_CURR,numeric,0,0.0,,ID of loan in our sample
+NUM_INSTALMENT_NUMBER,numeric,0,0.0,277.0,On which installment we observe payment
+NUM_INSTALMENT_VERSION,numeric,0,0.0,65.0,Version of installment calendar (0 is for credit card) of previous credit. Change of installment version from month to month signifies that some parameter of payment calendar has changed
+DAYS_INSTALMENT,numeric,0,0.0,,When the installment of previous credit was supposed to be paid (relative to application date of current loan)
+AMT_INSTALMENT,numeric,0,0.0,,What was the prescribed installment amount of previous credit on this installment

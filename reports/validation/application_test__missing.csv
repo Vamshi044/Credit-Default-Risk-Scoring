@@ -1,0 +1,122 @@
+column,kind,missing,missing_pct,n_distinct,description
+COMMONAREA_AVG,numeric,33495,0.6871614967996061,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+COMMONAREA_MEDI,numeric,33495,0.6871614967996061,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+COMMONAREA_MODE,numeric,33495,0.6871614967996061,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+NONLIVINGAPARTMENTS_AVG,numeric,33347,0.6841252256688003,241.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+NONLIVINGAPARTMENTS_MEDI,numeric,33347,0.6841252256688003,134.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+NONLIVINGAPARTMENTS_MODE,numeric,33347,0.6841252256688003,106.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+FONDKAPREMONT_MODE,categorical,32797,0.6728417856556704,4.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+LIVINGAPARTMENTS_MEDI,numeric,32780,0.6724930247825374,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+LIVINGAPARTMENTS_AVG,numeric,32780,0.6724930247825374,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+LIVINGAPARTMENTS_MODE,numeric,32780,0.6724930247825374,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+FLOORSMIN_MODE,numeric,32466,0.6660512063023142,25.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+FLOORSMIN_AVG,numeric,32466,0.6660512063023142,198.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+FLOORSMIN_MEDI,numeric,32466,0.6660512063023142,44.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+OWN_CAR_AGE,numeric,32312,0.6628918430986378,52.0,Age of client's car
+YEARS_BUILD_AVG,numeric,31818,0.6527572624322994,130.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+YEARS_BUILD_MODE,numeric,31818,0.6527572624322994,132.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+YEARS_BUILD_MEDI,numeric,31818,0.6527572624322994,129.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+LANDAREA_MEDI,numeric,28254,0.5796405711472181,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+LANDAREA_AVG,numeric,28254,0.5796405711472181,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+LANDAREA_MODE,numeric,28254,0.5796405711472181,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+BASEMENTAREA_MODE,numeric,27641,0.567064664368948,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+BASEMENTAREA_AVG,numeric,27641,0.567064664368948,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+BASEMENTAREA_MEDI,numeric,27641,0.567064664368948,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+NONLIVINGAREA_MODE,numeric,26084,0.5351222714590513,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+NONLIVINGAREA_AVG,numeric,26084,0.5351222714590513,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+NONLIVINGAREA_MEDI,numeric,26084,0.5351222714590513,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+ELEVATORS_AVG,numeric,25189,0.5167610372558674,181.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+ELEVATORS_MEDI,numeric,25189,0.5167610372558674,43.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+ELEVATORS_MODE,numeric,25189,0.5167610372558674,26.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+WALLSMATERIAL_MODE,categorical,23893,0.49017314951583785,7.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+APARTMENTS_AVG,numeric,23887,0.4900500574429673,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+APARTMENTS_MEDI,numeric,23887,0.4900500574429673,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+APARTMENTS_MODE,numeric,23887,0.4900500574429673,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+HOUSETYPE_MODE,categorical,23619,0.48455194485475134,3.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+ENTRANCES_MODE,numeric,23579,0.48373133103561466,30.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+ENTRANCES_AVG,numeric,23579,0.48373133103561466,200.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+ENTRANCES_MEDI,numeric,23579,0.48373133103561466,43.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+LIVINGAREA_MEDI,numeric,23552,0.48317741670769737,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+LIVINGAREA_MODE,numeric,23552,0.48317741670769737,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+LIVINGAREA_AVG,numeric,23552,0.48317741670769737,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+FLOORSMAX_MODE,numeric,23321,0.47843837190218286,25.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+FLOORSMAX_AVG,numeric,23321,0.47843837190218286,252.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+FLOORSMAX_MEDI,numeric,23321,0.47843837190218286,47.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+YEARS_BEGINEXPLUATATION_MODE,numeric,22856,0.4688987362547185,160.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+YEARS_BEGINEXPLUATATION_MEDI,numeric,22856,0.4688987362547185,169.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+YEARS_BEGINEXPLUATATION_AVG,numeric,22856,0.4688987362547185,175.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+TOTALAREA_MODE,numeric,22624,0.46413917610372557,,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+EMERGENCYSTATE_MODE,categorical,22209,0.45562530773018217,2.0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor"
+EXT_SOURCE_1,numeric,20532,0.42122107336287545,,Normalized score from external data source
+OCCUPATION_TYPE,categorical,15605,0.32014196619071067,18.0,What kind of occupation does the client have
+EXT_SOURCE_3,numeric,8668,0.177827014606926,,Normalized score from external data source
+AMT_REQ_CREDIT_BUREAU_WEEK,numeric,6049,0.12409732479894961,3.0,Number of enquiries to Credit Bureau about the client one week before application (excluding one day before application)
+AMT_REQ_CREDIT_BUREAU_MON,numeric,6049,0.12409732479894961,7.0,Number of enquiries to Credit Bureau about the client one month before application (excluding one week before application)
+AMT_REQ_CREDIT_BUREAU_HOUR,numeric,6049,0.12409732479894961,3.0,Number of enquiries to Credit Bureau about the client one hour before application
+AMT_REQ_CREDIT_BUREAU_DAY,numeric,6049,0.12409732479894961,3.0,Number of enquiries to Credit Bureau about the client one day before application (excluding one hour before application)
+AMT_REQ_CREDIT_BUREAU_YEAR,numeric,6049,0.12409732479894961,16.0,Number of enquiries to Credit Bureau about the client one day year (excluding last 3 months before application)
+AMT_REQ_CREDIT_BUREAU_QRT,numeric,6049,0.12409732479894961,8.0,Number of enquiries to Credit Bureau about the client 3 month before application (excluding one month before application)
+NAME_TYPE_SUITE,categorical,911,0.018689479730838666,7.0,Who was accompanying client when he was applying for the loan
+OBS_60_CNT_SOCIAL_CIRCLE,numeric,29,0.0005949450188741178,27.0,How many observation of client's social surroundings with observable 60 DPD (days past due) default
+DEF_60_CNT_SOCIAL_CIRCLE,numeric,29,0.0005949450188741178,7.0,How many observation of client's social surroundings defaulted on 60 (days past due) DPD
+OBS_30_CNT_SOCIAL_CIRCLE,numeric,29,0.0005949450188741178,28.0,How many observation of client's social surroundings with observable 30 DPD (days past due) default
+DEF_30_CNT_SOCIAL_CIRCLE,numeric,29,0.0005949450188741178,8.0,How many observation of client's social surroundings defaulted on 30 DPD (days past due)
+AMT_ANNUITY,numeric,24,0.0004923682914820286,,Loan annuity
+EXT_SOURCE_2,numeric,8,0.00016412276382734285,,Normalized score from external data source
+FLAG_PHONE,numeric,0,0.0,2.0,"Did client provide home phone (1=YES, 0=NO)"
+HOUR_APPR_PROCESS_START,numeric,0,0.0,24.0,Approximately at what hour did the client apply for the loan
+REG_REGION_NOT_LIVE_REGION,numeric,0,0.0,2.0,"Flag if client's permanent address does not match contact address (1=different, 0=same, at region level)"
+FLAG_EMAIL,numeric,0,0.0,2.0,"Did client provide email (1=YES, 0=NO)"
+REG_REGION_NOT_WORK_REGION,numeric,0,0.0,2.0,"Flag if client's permanent address does not match work address (1=different, 0=same, at region level)"
+LIVE_CITY_NOT_WORK_CITY,numeric,0,0.0,2.0,"Flag if client's contact address does not match work address (1=different, 0=same, at city level)"
+ORGANIZATION_TYPE,categorical,0,0.0,58.0,Type of organization where client works
+FLAG_OWN_CAR,categorical,0,0.0,2.0,Flag if the client owns a car
+CODE_GENDER,categorical,0,0.0,2.0,Gender of the client
+AMT_CREDIT,numeric,0,0.0,,Credit amount of the loan
+AMT_INCOME_TOTAL,numeric,0,0.0,,Income of the client
+NAME_INCOME_TYPE,categorical,0,0.0,7.0,"Clients income type (businessman, working, maternity leave,)"
+AMT_GOODS_PRICE,numeric,0,0.0,,For consumer loans it is the price of the goods for which the loan is given
+NAME_FAMILY_STATUS,categorical,0,0.0,5.0,Family status of the client
+NAME_HOUSING_TYPE,categorical,0,0.0,6.0,"What is the housing situation of the client (renting, living with parents, ...)"
+REGION_POPULATION_RELATIVE,numeric,0,0.0,81.0,Normalized population of region where client lives (higher number means the client lives in more populated region)
+NAME_EDUCATION_TYPE,categorical,0,0.0,5.0,Level of highest education the client achieved
+DAYS_BIRTH,numeric,0,0.0,,Client's age in days at the time of application
+DAYS_EMPLOYED,numeric,0,0.0,,How many days before the application the person started current employment
+DAYS_REGISTRATION,numeric,0,0.0,,How many days before the application did client change his registration
+DAYS_ID_PUBLISH,numeric,0,0.0,,How many days before the application did client change the identity document with which he applied for the loan
+FLAG_MOBIL,numeric,0,0.0,2.0,"Did client provide mobile phone (1=YES, 0=NO)"
+FLAG_EMP_PHONE,numeric,0,0.0,2.0,"Did client provide work phone (1=YES, 0=NO)"
+FLAG_WORK_PHONE,numeric,0,0.0,2.0,"Did client provide home phone (1=YES, 0=NO)"
+FLAG_CONT_MOBILE,numeric,0,0.0,2.0,"Was mobile phone reachable (1=YES, 0=NO)"
+NAME_CONTRACT_TYPE,categorical,0,0.0,2.0,Identification if loan is cash or revolving
+SK_ID_CURR,numeric,0,0.0,,ID of loan in our sample
+CNT_CHILDREN,numeric,0,0.0,11.0,Number of children the client has
+FLAG_OWN_REALTY,categorical,0,0.0,2.0,Flag if client owns a house or flat
+REGION_RATING_CLIENT,numeric,0,0.0,3.0,"Our rating of the region where client lives (1,2,3)"
+REGION_RATING_CLIENT_W_CITY,numeric,0,0.0,4.0,"Our rating of the region where client lives with taking city into account (1,2,3)"
+WEEKDAY_APPR_PROCESS_START,categorical,0,0.0,7.0,On which day of the week did the client apply for the loan
+CNT_FAM_MEMBERS,numeric,0,0.0,12.0,How many family members does client have
+REG_CITY_NOT_LIVE_CITY,numeric,0,0.0,2.0,"Flag if client's permanent address does not match contact address (1=different, 0=same, at city level)"
+REG_CITY_NOT_WORK_CITY,numeric,0,0.0,2.0,"Flag if client's permanent address does not match work address (1=different, 0=same, at city level)"
+LIVE_REGION_NOT_WORK_REGION,numeric,0,0.0,2.0,"Flag if client's contact address does not match work address (1=different, 0=same, at region level)"
+FLAG_DOCUMENT_5,numeric,0,0.0,2.0,Did client provide document 5
+FLAG_DOCUMENT_4,numeric,0,0.0,2.0,Did client provide document 4
+DAYS_LAST_PHONE_CHANGE,numeric,0,0.0,,How many days before application did client change phone
+FLAG_DOCUMENT_2,numeric,0,0.0,1.0,Did client provide document 2
+FLAG_DOCUMENT_3,numeric,0,0.0,2.0,Did client provide document 3
+FLAG_DOCUMENT_11,numeric,0,0.0,2.0,Did client provide document 11
+FLAG_DOCUMENT_10,numeric,0,0.0,1.0,Did client provide document 10
+FLAG_DOCUMENT_9,numeric,0,0.0,2.0,Did client provide document 9
+FLAG_DOCUMENT_8,numeric,0,0.0,2.0,Did client provide document 8
+FLAG_DOCUMENT_7,numeric,0,0.0,2.0,Did client provide document 7
+FLAG_DOCUMENT_6,numeric,0,0.0,2.0,Did client provide document 6
+FLAG_DOCUMENT_12,numeric,0,0.0,1.0,Did client provide document 12
+FLAG_DOCUMENT_13,numeric,0,0.0,1.0,Did client provide document 13
+FLAG_DOCUMENT_19,numeric,0,0.0,1.0,Did client provide document 19
+FLAG_DOCUMENT_18,numeric,0,0.0,2.0,Did client provide document 18
+FLAG_DOCUMENT_17,numeric,0,0.0,1.0,Did client provide document 17
+FLAG_DOCUMENT_16,numeric,0,0.0,1.0,Did client provide document 16
+FLAG_DOCUMENT_15,numeric,0,0.0,1.0,Did client provide document 15
+FLAG_DOCUMENT_14,numeric,0,0.0,1.0,Did client provide document 14
+FLAG_DOCUMENT_20,numeric,0,0.0,1.0,Did client provide document 20
+FLAG_DOCUMENT_21,numeric,0,0.0,1.0,Did client provide document 21

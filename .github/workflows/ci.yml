@@ -1,0 +1,108 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+# The dataset is gated behind Kaggle competition rules and is 2.6 GB, so CI
+# never downloads it. Tests that need real data are marked `requires_data` and
+# skip automatically; everything else - the cost model, the metrics, the
+# calibration maths, PSI, the API contract - runs on synthetic fixtures and is
+# fully exercised here.
+env:
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -e . --no-deps
+
+      - name: Lint
+        run: ruff check src api tests scripts
+
+      - name: Validate imports
+        # Catches circular imports and missing modules before the test run,
+        # so an import error reports as an import error rather than as 40
+        # confusing test failures.
+        run: |
+          python -c "import src.utils.config, src.utils.logging, src.utils.reproducibility"
+          python -c "import src.data.load, src.data.validate, src.data.split"
+          python -c "import src.features.aggregation, src.features.feature_pipeline"
+          python -c "import src.models.dataset, src.models.gbdt, src.models.baseline, src.models.model_registry"
+          python -c "import src.calibration.calibrator"
+          python -c "import src.business.cost_model, src.business.profit_curve, src.business.threshold_optimizer, src.business.policy"
+          python -c "import src.evaluation.classification_metrics, src.evaluation.calibration_metrics"
+          python -c "import src.explainability.reason_codes, src.fairness.fairness_audit"
+          python -c "import src.monitoring.psi"
+          python -c "import api.schemas, api.inference, api.main"
+
+      - name: API starts without artifacts
+        # The service must degrade rather than crash when no model is present -
+        # /health has to answer so an orchestrator can see why it is unhealthy.
+        run: |
+          python -c "
+          from fastapi.testclient import TestClient
+          from api.main import app
+          with TestClient(app) as c:
+              body = c.get('/health').json()
+              assert body['model_loaded'] is False, body
+              assert c.post('/predict', json={'features': {
+                  'AMT_CREDIT': 1.0, 'AMT_INCOME_TOTAL': 1.0,
+                  'AMT_ANNUITY': 1.0, 'NAME_CONTRACT_TYPE': 'Cash loans'}}).status_code == 503
+          print('degraded-mode behaviour verified')
+          "
+
+      - name: Verify configuration loads
+        run: python -c "from src.utils.config import load_config; c = load_config(); print(c['project.name'], c['project.feature_version'])"
+
+      - name: Run tests
+        run: pytest -q --cov=src --cov=api --cov-report=term-missing
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Placeholder artifacts
+        # The Dockerfile COPYs the frozen model artifacts, which are never
+        # committed (they are reproduced by the pipeline). CI creates empty
+        # stand-ins purely so the build instructions can be exercised. The
+        # resulting image cannot serve and is never pushed.
+        run: |
+          mkdir -p models
+          touch models/final_model.joblib
+          echo '{}' > models/final_manifest.json
+          echo '{}' > models/feature_schema.json
+
+      - name: Build the serving image
+        run: docker build -t credit-risk-api:ci .
+
+      - name: Confirm the image contains no data or credentials
+        run: |
+          docker run --rm --entrypoint sh credit-risk-api:ci -c '
+            test ! -d /app/data && echo "no data directory: ok"
+            test ! -f /app/configs/local.yaml && echo "no local config: ok"
+            test ! -e /app/kaggle.json && echo "no credentials: ok"
+            test ! -d /app/tests && echo "no tests: ok"
+          '

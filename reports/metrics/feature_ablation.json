@@ -1,0 +1,109 @@
+{
+  "protocol": {
+    "trained_on": "train",
+    "evaluated_on": "valid",
+    "test_touched": false,
+    "model": "LightGBM 300 trees, lr 0.05, early stopping 40",
+    "seed": 42,
+    "note": "single seed; AUC differences below ~0.002 are within noise"
+  },
+  "results": [
+    {
+      "step": "application only",
+      "n_features": 118,
+      "roc_auc": 0.763985954526857,
+      "pr_auc": 0.2417793412213476,
+      "ks": 0.40041050453925253,
+      "gini": 0.527971909053714,
+      "delta_auc": null,
+      "best_iteration": 273,
+      "seconds": 5.4
+    },
+    {
+      "step": "+ bureau",
+      "n_features": 177,
+      "roc_auc": 0.7731538747235127,
+      "pr_auc": 0.2565786587043848,
+      "ks": 0.4137568052569977,
+      "gini": 0.5463077494470254,
+      "delta_auc": 0.009167920196655688,
+      "best_iteration": 241,
+      "seconds": 6.5
+    },
+    {
+      "step": "+ previous applications",
+      "n_features": 237,
+      "roc_auc": 0.7772629871431378,
+      "pr_auc": 0.2576825789985895,
+      "ks": 0.4266675976299503,
+      "gini": 0.5545259742862756,
+      "delta_auc": 0.004109112419625083,
+      "best_iteration": 300,
+      "seconds": 9.1
+    },
+    {
+      "step": "+ installments",
+      "n_features": 276,
+      "roc_auc": 0.7835749043528738,
+      "pr_auc": 0.266569168754466,
+      "ks": 0.43306841550019426,
+      "gini": 0.5671498087057476,
+      "delta_auc": 0.0063119172097360066,
+      "best_iteration": 300,
+      "seconds": 10.7
+    },
+    {
+      "step": "+ POS/cash",
+      "n_features": 303,
+      "roc_auc": 0.7859617544885755,
+      "pr_auc": 0.26897906273159,
+      "ks": 0.44492038556960595,
+      "gini": 0.571923508977151,
+      "delta_auc": 0.0023868501357017236,
+      "best_iteration": 252,
+      "seconds": 12.2
+    },
+    {
+      "step": "+ credit card",
+      "n_features": 345,
+      "roc_auc": 0.7882798312949659,
+      "pr_auc": 0.27353848536036285,
+      "ks": 0.4448202733721039,
+      "gini": 0.5765596625899319,
+      "delta_auc": 0.002318076806390401,
+      "best_iteration": 291,
+      "seconds": 14.7
+    },
+    {
+      "step": "full (+ cross-table)",
+      "n_features": 355,
+      "roc_auc": 0.7872978570022782,
+      "pr_auc": 0.2726869789855663,
+      "ks": 0.4428300721762732,
+      "gini": 0.5745957140045563,
+      "delta_auc": -0.0009819742926877595,
+      "best_iteration": 300,
+      "seconds": 15.3
+    }
+  ],
+  "_provenance": {
+    "timestamp_utc": "2026-08-15T18:25:22+00:00",
+    "git_revision": "unknown",
+    "python_version": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "packages": {
+      "numpy": "2.4.0",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "shap": "0.52.0",
+      "pyarrow": "25.0.1",
+      "fastapi": "0.141.1",
+      "pydantic": "2.13.4",
+      "joblib": "1.5.3"
+    }
+  }
+}

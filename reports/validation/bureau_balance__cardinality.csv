@@ -1,0 +1,2 @@
+column,n_distinct,high_cardinality,missing_pct,top_value,top_value_pct
+STATUS,8,False,0.0,C,0.49989122680739967

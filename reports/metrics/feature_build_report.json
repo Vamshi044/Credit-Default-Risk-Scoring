@@ -1,0 +1,428 @@
+{
+  "n_applicants": 307511,
+  "n_columns": 357,
+  "n_features": 355,
+  "families": [
+    {
+      "family": "raw application",
+      "n_features": 92,
+      "mean_missing_pct": 0.14759737120750574
+    },
+    {
+      "family": "PREV",
+      "n_features": 60,
+      "mean_missing_pct": 0.07787564238894436
+    },
+    {
+      "family": "BUREAU",
+      "n_features": 59,
+      "mean_missing_pct": 0.2582532392805681
+    },
+    {
+      "family": "CC",
+      "n_features": 42,
+      "mean_missing_pct": 0.7359124280649039
+    },
+    {
+      "family": "INST",
+      "n_features": 39,
+      "mean_missing_pct": 0.08581673417728063
+    },
+    {
+      "family": "POS",
+      "n_features": 27,
+      "mean_missing_pct": 0.09853221751657905
+    },
+    {
+      "family": "APP",
+      "n_features": 26,
+      "mean_missing_pct": 0.02553166953627425
+    },
+    {
+      "family": "XR (cross-table)",
+      "n_features": 5,
+      "mean_missing_pct": 0.07842906432615418
+    },
+    {
+      "family": "HAS_*_HISTORY",
+      "n_features": 5,
+      "mean_missing_pct": 0.0
+    }
+  ],
+  "coverage": {
+    "bureau": 0.8568506492450677,
+    "previous_application": 0.9464929709831518,
+    "installments": 0.9483985938714388,
+    "pos_cash": 0.9412476301660754,
+    "credit_card": 0.2826077766323806
+  },
+  "quality": {
+    "n_features": 355,
+    "all_missing": [],
+    "over_90pct_missing": [],
+    "constant": [],
+    "near_constant": [
+      "APP_AMT_ANNUITY_ISNA",
+      "FLAG_DOCUMENT_10",
+      "FLAG_DOCUMENT_12",
+      "FLAG_DOCUMENT_17",
+      "FLAG_DOCUMENT_2",
+      "FLAG_DOCUMENT_21",
+      "FLAG_DOCUMENT_4",
+      "FLAG_DOCUMENT_7",
+      "FLAG_MOBIL"
+    ],
+    "infinite_values": {},
+    "mean_missing_pct": 0.20129563669335818,
+    "median_missing_pct": 0.05875236983392464
+  },
+  "highly_correlated_pairs": [
+    {
+      "a": "PREV_APPROVAL_RATIO",
+      "b": "PREV_NAME_CONTRACT_STATUS_Approved_SHARE",
+      "r": 1.0
+    },
+    {
+      "a": "PREV_NAME_CONTRACT_STATUS_Unused_offer_SHARE",
+      "b": "PREV_CODE_REJECT_REASON_CLIENT_SHARE",
+      "r": 1.0
+    },
+    {
+      "a": "PREV_NAME_CONTRACT_STATUS_Canceled_SHARE",
+      "b": "PREV_CANCEL_RATIO",
+      "r": 1.0
+    },
+    {
+      "a": "CC_NAME_CONTRACT_STATUS_Active_SHARE",
+      "b": "CC_ACTIVE_RATE",
+      "r": 1.0
+    },
+    {
+      "a": "POS_ACTIVE_RATE",
+      "b": "POS_NAME_CONTRACT_STATUS_Active_SHARE",
+      "r": 1.0
+    },
+    {
+      "a": "BUREAU_CREDIT_ACTIVE_Active_SHARE",
+      "b": "BUREAU_ACTIVE_RATIO",
+      "r": 1.0
+    },
+    {
+      "a": "POS_NAME_CONTRACT_STATUS_Completed_SHARE",
+      "b": "POS_COMPLETED_RATE",
+      "r": 1.0
+    },
+    {
+      "a": "PREV_REFUSAL_RATIO",
+      "b": "PREV_NAME_CONTRACT_STATUS_Refused_SHARE",
+      "r": 1.0
+    },
+    {
+      "a": "APP_EMPLOYED_YEARS",
+      "b": "DAYS_EMPLOYED",
+      "r": 0.999999999999985
+    },
+    {
+      "a": "DAYS_BIRTH",
+      "b": "APP_AGE_YEARS",
+      "r": 0.9999999999999795
+    },
+    {
+      "a": "CC_TOTAL_RECEIVABLE_MAX",
+      "b": "CC_BALANCE_MAX",
+      "r": 0.9999071082632802
+    },
+    {
+      "a": "CC_RECEIVABLE_PRINCIPAL_MEAN",
+      "b": "CC_BALANCE_MEAN",
+      "r": 0.9998326122561435
+    },
+    {
+      "a": "CC_HISTORY_LENGTH_MONTHS",
+      "b": "CC_MONTHS_MIN",
+      "r": 0.9997878172249963
+    },
+    {
+      "a": "CC_HISTORY_LENGTH_MONTHS",
+      "b": "CC_COUNT",
+      "r": 0.9995897035498604
+    },
+    {
+      "a": "CC_COUNT",
+      "b": "CC_MONTHS_MIN",
+      "r": 0.9993747201218596
+    },
+    {
+      "a": "INST_DAYS_LATE_MAX",
+      "b": "INST_DELAY_MAX",
+      "r": 0.9992185846211431
+    },
+    {
+      "a": "OBS_30_CNT_SOCIAL_CIRCLE",
+      "b": "OBS_60_CNT_SOCIAL_CIRCLE",
+      "r": 0.998489542510996
+    },
+    {
+      "a": "BUREAU_ACTIVE_RATIO",
+      "b": "BUREAU_CREDIT_ACTIVE_Closed_SHARE",
+      "r": 0.9922317249201181
+    },
+    {
+      "a": "BUREAU_CREDIT_ACTIVE_Active_SHARE",
+      "b": "BUREAU_CREDIT_ACTIVE_Closed_SHARE",
+      "r": 0.9922317249201181
+    },
+    {
+      "a": "INST_SHORTFALL_SUM",
+      "b": "INST_RECENT_SHORTFALL_SUM",
+      "r": 0.989931675400867
+    },
+    {
+      "a": "AMT_CREDIT",
+      "b": "AMT_GOODS_PRICE",
+      "r": 0.9869683054221499
+    },
+    {
+      "a": "PREV_AMT_APPLICATION_MAX",
+      "b": "PREV_AMT_CREDIT_MAX",
+      "r": 0.9855629602971275
+    },
+    {
+      "a": "APP_CREDIT_TO_INCOME",
+      "b": "APP_GOODS_TO_INCOME",
+      "r": 0.9849112035073767
+    },
+    {
+      "a": "PREV_CREDIT_TO_GOODS_MEAN",
+      "b": "PREV_CREDIT_TO_APPLICATION_MEAN",
+      "r": 0.9780830306059434
+    },
+    {
+      "a": "INST_N_LOANS",
+      "b": "POS_N_CONTRACTS",
+      "r": 0.9760980076418121
+    },
+    {
+      "a": "PREV_AMT_APPLICATION_MEAN",
+      "b": "PREV_AMT_CREDIT_MEAN",
+      "r": 0.9758540813758204
+    },
+    {
+      "a": "POS_DPD_MEAN",
+      "b": "POS_DPD_SUM",
+      "r": 0.9743087032505345
+    },
+    {
+      "a": "INST_SCHEDULED_SUM",
+      "b": "INST_PAID_SUM",
+      "r": 0.967730654990514
+    },
+    {
+      "a": "POS_DPD_DEF_MAX",
+      "b": "POS_DPD_DEF_MEAN",
+      "r": 0.9648637415043076
+    },
+    {
+      "a": "PREV_DAYS_LAST_DUE_MAX",
+      "b": "PREV_DAYS_TERMINATION_MAX",
+      "r": 0.9611567880319934
+    },
+    {
+      "a": "CC_DPD_MAX",
+      "b": "CC_DPD_MEAN",
+      "r": 0.9605194079867986
+    },
+    {
+      "a": "BUREAU_AMT_OVERDUE_MAX",
+      "b": "BUREAU_AMT_OVERDUE_TOTAL",
+      "r": 0.9604840304901396
+    },
+    {
+      "a": "INST_N_LOANS",
+      "b": "PREV_APPROVED_COUNT",
+      "r": 0.9595748792528328
+    },
+    {
+      "a": "APP_EMPLOYED_TO_AGE",
+      "b": "DAYS_EMPLOYED",
+      "r": 0.9546794111241974
+    },
+    {
+      "a": "APP_EMPLOYED_TO_AGE",
+      "b": "APP_EMPLOYED_YEARS",
+      "r": 0.9546794110975907
+    },
+    {
+      "a": "POS_CNT_INSTALMENT_FUTURE_MEAN",
+      "b": "POS_CNT_INSTALMENT_MEAN",
+      "r": 0.9543499795469916
+    },
+    {
+      "a": "BUREAU_AMT_DEBT_TOTAL",
+      "b": "BUREAU_AMT_DEBT_MAX",
+      "r": 0.9542378079841926
+    },
+    {
+      "a": "INST_DAYS_FIRST_PAYMENT",
+      "b": "POS_MONTHS_MIN",
+      "r": 0.9526739026133113
+    },
+    {
+      "a": "CNT_CHILDREN",
+      "b": "APP_CHILDREN_RATIO",
+      "r": 0.9512701796025322
+    },
+    {
+      "a": "REGION_RATING_CLIENT_W_CITY",
+      "b": "REGION_RATING_CLIENT",
+      "r": 0.9508422141646484
+    },
+    {
+      "a": "CC_NAME_CONTRACT_STATUS_Completed_SHARE",
+      "b": "CC_NAME_CONTRACT_STATUS_Active_SHARE",
+      "r": 0.9504166243746707
+    },
+    {
+      "a": "CC_NAME_CONTRACT_STATUS_Completed_SHARE",
+      "b": "CC_ACTIVE_RATE",
+      "r": 0.9504166243746707
+    },
+    {
+      "a": "BUREAU_MAX_OVERDUE_AMT_MAX",
+      "b": "BUREAU_MAX_OVERDUE_AMT_MEAN",
+      "r": 0.9503789506985806
+    }
+  ],
+  "n_highly_correlated_pairs": 43,
+  "column_parity": {
+    "only_in_train": [],
+    "only_in_test": []
+  },
+  "build_stats": {
+    "bureau": {
+      "bureau_balance_groups": 817395,
+      "bureau_rows": 1716428,
+      "days_credit_update_nulled": 17,
+      "bureau_rows_with_balance": 774354,
+      "applicants": 305811,
+      "features": 59
+    },
+    "previous_application": {
+      "rows": 1670214,
+      "sentinels_nulled": {
+        "DAYS_FIRST_DRAWING": 934444,
+        "DAYS_FIRST_DUE": 40645,
+        "DAYS_LAST_DUE_1ST_VERSION": 93864,
+        "DAYS_LAST_DUE": 211221,
+        "DAYS_TERMINATION": 225913
+      },
+      "applicants": 338857,
+      "features": 60
+    },
+    "installments": {
+      "raw_rows": 13605401,
+      "installment_rows": 12861994,
+      "split_installments": 730634,
+      "applicants": 339587,
+      "features": 39
+    },
+    "pos_cash": {
+      "rows": 10001358,
+      "applicants": 337252,
+      "features": 27
+    },
+    "credit_card": {
+      "rows": 3840312,
+      "applicants": 103558,
+      "features": 42
+    }
+  },
+  "stages": [
+    {
+      "stage": "bureau",
+      "seconds": 21.1,
+      "output_rows": 305811,
+      "output_features": 59,
+      "free_memory_mb_after": 1390,
+      "parquet_mb": 28.3
+    },
+    {
+      "stage": "previous_application",
+      "seconds": 12.1,
+      "output_rows": 338857,
+      "output_features": 60,
+      "free_memory_mb_after": 1106,
+      "parquet_mb": 33.4
+    },
+    {
+      "stage": "installments",
+      "seconds": 115.7,
+      "output_rows": 339587,
+      "output_features": 39,
+      "free_memory_mb_after": 1592,
+      "parquet_mb": 24.9
+    },
+    {
+      "stage": "pos_cash",
+      "seconds": 27.5,
+      "output_rows": 337252,
+      "output_features": 27,
+      "free_memory_mb_after": 1631,
+      "parquet_mb": 9.9
+    },
+    {
+      "stage": "credit_card",
+      "seconds": 38.7,
+      "output_rows": 103558,
+      "output_features": 42,
+      "free_memory_mb_after": 1697,
+      "parquet_mb": 10.4
+    },
+    {
+      "stage": "assemble",
+      "seconds": 7.4,
+      "output_rows": 307511,
+      "output_features": 357,
+      "free_memory_mb_after": 1378
+    },
+    {
+      "stage": "assemble",
+      "seconds": 1.8,
+      "output_rows": 48744,
+      "output_features": 356,
+      "free_memory_mb_after": 1735
+    }
+  ],
+  "runtime_seconds_total": 314.1,
+  "memory": {
+    "free_mb_at_start": 1278,
+    "free_mb_at_end": 1884,
+    "min_free_mb_observed": 1106
+  },
+  "outputs": {
+    "features_train": "D:\\ml-data\\home-credit-default-risk\\processed\\features_train.parquet",
+    "features_train_mb": 127.8,
+    "features_test": "D:\\ml-data\\home-credit-default-risk\\processed\\features_application_test.parquet",
+    "features_test_mb": 22.6
+  },
+  "_provenance": {
+    "timestamp_utc": "2026-08-15T18:23:40+00:00",
+    "git_revision": "unknown",
+    "python_version": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "packages": {
+      "numpy": "2.4.0",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "shap": "0.52.0",
+      "pyarrow": "25.0.1",
+      "fastapi": "0.141.1",
+      "pydantic": "2.13.4",
+      "joblib": "1.5.3"
+    }
+  }
+}

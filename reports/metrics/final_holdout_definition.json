@@ -1,0 +1,68 @@
+{
+  "seed": 2026,
+  "source": "original train + calib + valid splits (Phase 8 test EXCLUDED)",
+  "n_source_rows": 246008,
+  "n_phase8_test_excluded": 61503,
+  "fractions": {
+    "final_holdout": 0.2,
+    "dev_calib": 0.15,
+    "dev_valid": 0.15
+  },
+  "partition_summary": [
+    {
+      "phase10_split": "dev_calib",
+      "n": 29521,
+      "n_defaults": 2383,
+      "default_rate": 0.08072219775752854,
+      "share": 0.12000016259633833
+    },
+    {
+      "phase10_split": "dev_train",
+      "n": 137764,
+      "n_defaults": 11122,
+      "default_rate": 0.0807322667750646,
+      "share": 0.55999804884394
+    },
+    {
+      "phase10_split": "dev_valid",
+      "n": 29521,
+      "n_defaults": 2383,
+      "default_rate": 0.08072219775752854,
+      "share": 0.12000016259633833
+    },
+    {
+      "phase10_split": "final_holdout",
+      "n": 49202,
+      "n_defaults": 3972,
+      "default_rate": 0.0807284256737531,
+      "share": 0.2000016259633833
+    }
+  ],
+  "default_rate_spread": 1.0069017536071256e-05,
+  "final_holdout_n": 49202,
+  "final_holdout_membership_sha256": "31c46f2cf37962b17f5867df1c4cb9c8efbd4be017df3217bb560954e76cf6dd",
+  "disjoint_verified": true,
+  "overlaps_phase8_test": false,
+  "caveat": "These rows were previously used to fit and select the Phase 8 system. The holdout is pristine only for models refitted from scratch on the reduced development set, which Phase 10 does for every candidate. Holdout results are NOT comparable to Phase 8 test results.",
+  "output": "D:\\ml-data\\home-credit-default-risk\\processed\\final_holdout_splits.parquet",
+  "_provenance": {
+    "timestamp_utc": "2026-08-15T22:36:08+00:00",
+    "git_revision": "unknown",
+    "python_version": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "packages": {
+      "numpy": "2.4.0",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "shap": "0.52.0",
+      "pyarrow": "25.0.1",
+      "fastapi": "0.141.1",
+      "pydantic": "2.13.4",
+      "joblib": "1.5.3"
+    }
+  }
+}

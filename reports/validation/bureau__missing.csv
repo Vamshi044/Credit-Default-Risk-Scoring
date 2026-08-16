@@ -1,0 +1,18 @@
+column,kind,missing,missing_pct,n_distinct,description
+AMT_ANNUITY,numeric,1226791,0.714734902949614,,Loan annuity
+AMT_CREDIT_MAX_OVERDUE,numeric,1124488,0.6551326359159837,,Maximal amount overdue on the Credit Bureau credit so far (at application date of loan in our sample)
+DAYS_ENDDATE_FACT,numeric,633653,0.36916957775100384,,Days since CB credit ended at the time of application in Home Credit (only for closed credit)
+AMT_CREDIT_SUM_LIMIT,numeric,591780,0.3447741472406649,,Current credit limit of credit card reported in Credit Bureau
+AMT_CREDIT_SUM_DEBT,numeric,257669,0.15011931755948982,,Current debt on Credit Bureau credit
+DAYS_CREDIT_ENDDATE,numeric,105553,0.06149573416420613,,Remaining duration of CB credit (in days) at the time of application in Home Credit
+AMT_CREDIT_SUM,numeric,13,7.573868522303295e-06,,Current credit amount for the Credit Bureau credit
+SK_ID_CURR,numeric,0,0.0,,ID of loan in our sample
+SK_ID_BUREAU,numeric,0,0.0,,
+CREDIT_DAY_OVERDUE,numeric,0,0.0,,Number of days past due on CB credit at the time of application for related loan in our sample
+CREDIT_ACTIVE,categorical,0,0.0,4.0,Status of the Credit Bureau (CB) reported credits
+CREDIT_CURRENCY,categorical,0,0.0,4.0,Recoded currency of the Credit Bureau credit
+DAYS_CREDIT,numeric,0,0.0,,How many days before current application did client apply for Credit Bureau credit
+CNT_CREDIT_PROLONG,numeric,0,0.0,10.0,How many times was the Credit Bureau credit prolonged
+AMT_CREDIT_SUM_OVERDUE,numeric,0,0.0,,Current amount overdue on Credit Bureau credit
+CREDIT_TYPE,categorical,0,0.0,15.0,"Type of Credit Bureau credit (Car, cash,...)"
+DAYS_CREDIT_UPDATE,numeric,0,0.0,,How many days before loan application did last information about the Credit Bureau credit come

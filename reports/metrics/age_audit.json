@@ -1,0 +1,628 @@
+{
+  "audit_scope": {
+    "model": "FROZEN Phase 8 system - reporting only, not refitted",
+    "manifest_hash": "35e5438ca17436714161717c6cd092d795d6eea7c7cef1a808eae93e1ed3623e",
+    "evaluated_on": "Phase 8 test split",
+    "phase8_results_unchanged": true
+  },
+  "age_bands": {
+    "bins": [
+      0,
+      25,
+      35,
+      45,
+      55,
+      65,
+      200
+    ],
+    "labels": [
+      "<25",
+      "25-34",
+      "35-44",
+      "45-54",
+      "55-64",
+      "65+"
+    ],
+    "rationale": "conventional life-stage bands, fixed before any outcome was inspected, all above the 500-applicant reliability floor"
+  },
+  "age_distribution": {
+    "min": 21.026694045174537,
+    "p25": 34.105407255304584,
+    "median": 43.17864476386037,
+    "p75": 53.96303901437371,
+    "max": 68.99657768651609,
+    "mean": 43.9888058080738
+  },
+  "group_metrics": [
+    {
+      "group": "25-34",
+      "n": 14368,
+      "share_of_population": 0.23361462042501993,
+      "n_defaults": 1513,
+      "observed_default_rate": 0.10530345211581292,
+      "n_approved": 11814,
+      "n_rejected": 2554,
+      "approval_rate": 0.8222438752783965,
+      "rejection_rate": 0.17775612472160357,
+      "mean_predicted_pd": 0.10504860541799904,
+      "median_predicted_pd": 0.06471576918737443,
+      "roc_auc": 0.7908853208662485,
+      "pr_auc": 0.33514973961710903,
+      "brier": 0.08183943813046084,
+      "ece": 0.0035676226054927084,
+      "calibration_slope": 1.0364080029729084,
+      "calibration_intercept": 0.0660161394612259,
+      "predicted_over_observed": 0.997579882779782,
+      "tpr_defaults_caught": 0.511566424322538,
+      "fnr_defaults_approved": 0.488433575677462,
+      "fpr_good_rejected": 0.13846752236483859,
+      "tnr_good_approved": 0.8615324776351614,
+      "ppv_precision_of_rejection": 0.303054032889585,
+      "bad_rate_approved": 0.06255290333502624,
+      "reliable": true,
+      "realised_profit_per_applicant": 36018.99852484688,
+      "expected_profit_per_applicant": 35775.813009255035,
+      "mean_exposure": 543359.389685412
+    },
+    {
+      "group": "35-44",
+      "n": 16889,
+      "share_of_population": 0.2746044908378453,
+      "n_defaults": 1399,
+      "observed_default_rate": 0.08283498134880692,
+      "n_approved": 14837,
+      "n_rejected": 2052,
+      "approval_rate": 0.8785007993368464,
+      "rejection_rate": 0.12149920066315353,
+      "mean_predicted_pd": 0.08245263251967619,
+      "median_predicted_pd": 0.045351880801902535,
+      "roc_auc": 0.7972080952409519,
+      "pr_auc": 0.310368815106564,
+      "brier": 0.06632350567995698,
+      "ece": 0.004351316198221951,
+      "calibration_slope": 1.0173341257079906,
+      "calibration_intercept": 0.03919393861579261,
+      "predicted_over_observed": 0.9953842105967199,
+      "tpr_defaults_caught": 0.43602573266619016,
+      "fnr_defaults_approved": 0.5639742673338098,
+      "fpr_good_rejected": 0.09309231762427372,
+      "tnr_good_approved": 0.9069076823757263,
+      "ppv_precision_of_rejection": 0.297270955165692,
+      "bad_rate_approved": 0.05317786614544719,
+      "reliable": true,
+      "realised_profit_per_applicant": 48242.558667475874,
+      "expected_profit_per_applicant": 48326.48243577484,
+      "mean_exposure": 636450.9068032447
+    },
+    {
+      "group": "45-54",
+      "n": 14039,
+      "share_of_population": 0.22826528787213632,
+      "n_defaults": 1030,
+      "observed_default_rate": 0.07336704893510934,
+      "n_approved": 12701,
+      "n_rejected": 1338,
+      "approval_rate": 0.904694066528955,
+      "rejection_rate": 0.09530593347104495,
+      "mean_predicted_pd": 0.07244256903629673,
+      "median_predicted_pd": 0.03986860935490085,
+      "roc_auc": 0.794631647843502,
+      "pr_auc": 0.29357623596042676,
+      "brier": 0.05950924941242065,
+      "ece": 0.004165613927649767,
+      "calibration_slope": 1.0246110082425806,
+      "calibration_intercept": 0.06627587073771904,
+      "predicted_over_observed": 0.9873992492238541,
+      "tpr_defaults_caught": 0.3932038834951456,
+      "fnr_defaults_approved": 0.6067961165048543,
+      "fpr_good_rejected": 0.07171957875317088,
+      "tnr_good_approved": 0.9282804212468291,
+      "ppv_precision_of_rejection": 0.30269058295964124,
+      "bad_rate_approved": 0.04920872372254153,
+      "reliable": true,
+      "realised_profit_per_applicant": 52289.318998504175,
+      "expected_profit_per_applicant": 52492.40686447604,
+      "mean_exposure": 659553.1382577106
+    },
+    {
+      "group": "55-64",
+      "n": 12165,
+      "share_of_population": 0.19779522950099995,
+      "n_defaults": 684,
+      "observed_default_rate": 0.0562268803945746,
+      "n_approved": 11575,
+      "n_rejected": 590,
+      "approval_rate": 0.9515002055076038,
+      "rejection_rate": 0.04849979449239622,
+      "mean_predicted_pd": 0.05455108552885038,
+      "median_predicted_pd": 0.03097751143822801,
+      "roc_auc": 0.7519169734282576,
+      "pr_auc": 0.20485613167820013,
+      "brier": 0.048931933764814424,
+      "ece": 0.006635207180361864,
+      "calibration_slope": 0.9158796341750292,
+      "calibration_intercept": -0.16920314415076165,
+      "predicted_over_observed": 0.9701958413135451,
+      "tpr_defaults_caught": 0.25584795321637427,
+      "fnr_defaults_approved": 0.7441520467836257,
+      "fpr_good_rejected": 0.036146677118717885,
+      "tnr_good_approved": 0.9638533228812821,
+      "ppv_precision_of_rejection": 0.2966101694915254,
+      "bad_rate_approved": 0.043974082073434125,
+      "reliable": true,
+      "realised_profit_per_applicant": 52393.570028154536,
+      "expected_profit_per_applicant": 53001.79146441457,
+      "mean_exposure": 616208.2660912453
+    },
+    {
+      "group": "65+",
+      "n": 1650,
+      "share_of_population": 0.02682795961172626,
+      "n_defaults": 59,
+      "observed_default_rate": 0.03575757575757576,
+      "n_approved": 1626,
+      "n_rejected": 24,
+      "approval_rate": 0.9854545454545455,
+      "rejection_rate": 0.014545454545454545,
+      "mean_predicted_pd": 0.035193526091436014,
+      "median_predicted_pd": 0.02143097199153826,
+      "roc_auc": 0.759760943442457,
+      "pr_auc": 0.12028635325088392,
+      "brier": 0.033431227036953566,
+      "ece": 0.009655927693727938,
+      "calibration_slope": 0.9141297038598251,
+      "calibration_intercept": -0.2372143204841105,
+      "predicted_over_observed": 0.984225729675753,
+      "tpr_defaults_caught": 0.0847457627118644,
+      "fnr_defaults_approved": 0.9152542372881356,
+      "fpr_good_rejected": 0.011942174732872407,
+      "tnr_good_approved": 0.9880578252671276,
+      "ppv_precision_of_rejection": 0.20833333333333334,
+      "bad_rate_approved": 0.033210332103321034,
+      "reliable": true,
+      "realised_profit_per_applicant": 23838.905150000002,
+      "expected_profit_per_applicant": 24275.871643384722,
+      "mean_exposure": 267286.64181818184
+    },
+    {
+      "group": "<25",
+      "n": 2392,
+      "share_of_population": 0.038892411752272246,
+      "n_defaults": 280,
+      "observed_default_rate": 0.11705685618729098,
+      "n_approved": 1863,
+      "n_rejected": 529,
+      "approval_rate": 0.7788461538461539,
+      "rejection_rate": 0.22115384615384615,
+      "mean_predicted_pd": 0.12430488741681212,
+      "median_predicted_pd": 0.09093437984009434,
+      "roc_auc": 0.7419017180735931,
+      "pr_auc": 0.2773424628657183,
+      "brier": 0.09485283669156366,
+      "ece": 0.019664431499589,
+      "calibration_slope": 0.9448931189047859,
+      "calibration_intercept": -0.166870447765483,
+      "predicted_over_observed": 1.0619188953607663,
+      "tpr_defaults_caught": 0.48214285714285715,
+      "fnr_defaults_approved": 0.5178571428571429,
+      "fpr_good_rejected": 0.1865530303030303,
+      "tnr_good_approved": 0.8134469696969697,
+      "ppv_precision_of_rejection": 0.2551984877126654,
+      "bad_rate_approved": 0.07783145464304884,
+      "reliable": true,
+      "realised_profit_per_applicant": 22348.339331103678,
+      "expected_profit_per_applicant": 22536.596610532488,
+      "mean_exposure": 423248.34657190635
+    }
+  ],
+  "disparity": {
+    "reference_group": "35-44",
+    "comparable_groups": [
+      "25-34",
+      "35-44",
+      "45-54",
+      "55-64",
+      "65+",
+      "<25"
+    ],
+    "approval_rate": {
+      "max_minus_min_pp": 20.66083916083916,
+      "max_over_min_ratio": 1.2652749719416385,
+      "by_group": {
+        "25-34": 0.8222438752783965,
+        "35-44": 0.8785007993368464,
+        "45-54": 0.904694066528955,
+        "55-64": 0.9515002055076038,
+        "65+": 0.9854545454545455,
+        "<25": 0.7788461538461539
+      },
+      "vs_reference_pp": {
+        "25-34": -5.625692405844996,
+        "35-44": 0.0,
+        "45-54": 2.619326719210857,
+        "55-64": 7.299940617075739,
+        "65+": 10.695374611769903,
+        "<25": -9.965464549069258
+      }
+    },
+    "tpr_defaults_caught": {
+      "max_minus_min_pp": 42.682066161067354,
+      "max_over_min_ratio": 6.036483807005948,
+      "by_group": {
+        "25-34": 0.511566424322538,
+        "35-44": 0.43602573266619016,
+        "45-54": 0.3932038834951456,
+        "55-64": 0.25584795321637427,
+        "65+": 0.0847457627118644,
+        "<25": 0.48214285714285715
+      },
+      "vs_reference_pp": {
+        "25-34": 7.554069165634781,
+        "35-44": 0.0,
+        "45-54": -4.282184917104454,
+        "55-64": -18.01777794498159,
+        "65+": -35.127996995432575,
+        "<25": 4.611712447666699
+      }
+    },
+    "fpr_good_rejected": {
+      "max_minus_min_pp": 17.46108555701579,
+      "max_over_min_ratio": 15.621361642743222,
+      "by_group": {
+        "25-34": 0.13846752236483859,
+        "35-44": 0.09309231762427372,
+        "45-54": 0.07171957875317088,
+        "55-64": 0.036146677118717885,
+        "65+": 0.011942174732872407,
+        "<25": 0.1865530303030303
+      },
+      "vs_reference_pp": {
+        "25-34": 4.537520474056486,
+        "35-44": 0.0,
+        "45-54": -2.1372738871102843,
+        "55-64": -5.694564050555584,
+        "65+": -8.115014289140133,
+        "<25": 9.346071267875658
+      }
+    },
+    "bad_rate_approved": {
+      "max_minus_min_pp": 4.462112253972781,
+      "max_over_min_ratio": 2.3435915786962487,
+      "by_group": {
+        "25-34": 0.06255290333502624,
+        "35-44": 0.05317786614544719,
+        "45-54": 0.04920872372254153,
+        "55-64": 0.043974082073434125,
+        "65+": 0.033210332103321034,
+        "<25": 0.07783145464304884
+      },
+      "vs_reference_pp": {
+        "25-34": 0.9375037189579043,
+        "35-44": 0.0,
+        "45-54": -0.3969142422905664,
+        "55-64": -0.9203784072013068,
+        "65+": -1.9967534042126158,
+        "<25": 2.465358849760165
+      }
+    },
+    "ppv_precision_of_rejection": {
+      "max_minus_min_pp": 9.472069955625164,
+      "max_over_min_ratio": 1.454659357870008,
+      "by_group": {
+        "25-34": 0.303054032889585,
+        "35-44": 0.297270955165692,
+        "45-54": 0.30269058295964124,
+        "55-64": 0.2966101694915254,
+        "65+": 0.20833333333333334,
+        "<25": 0.2551984877126654
+      },
+      "vs_reference_pp": {
+        "25-34": 0.5783077723892971,
+        "35-44": 0.0,
+        "45-54": 0.5419627793949222,
+        "55-64": -0.06607856741666085,
+        "65+": -8.893762183235868,
+        "<25": -4.207246745302662
+      }
+    },
+    "observed_default_rate": {
+      "max_minus_min_pp": 8.129928042971521,
+      "max_over_min_ratio": 3.2736239442208492,
+      "by_group": {
+        "25-34": 0.10530345211581292,
+        "35-44": 0.08283498134880692,
+        "45-54": 0.07336704893510934,
+        "55-64": 0.0562268803945746,
+        "65+": 0.03575757575757576,
+        "<25": 0.11705685618729098
+      },
+      "vs_reference_pp": {
+        "25-34": 2.2468470767006004,
+        "35-44": 0.0,
+        "45-54": -0.9467932413697575,
+        "55-64": -2.660810095423231,
+        "65+": -4.707740559123116,
+        "<25": 3.422187483848406
+      }
+    },
+    "mean_predicted_pd": {
+      "max_minus_min_pp": 8.91113613253761,
+      "max_over_min_ratio": 3.532038452011219,
+      "by_group": {
+        "25-34": 0.10504860541799904,
+        "35-44": 0.08245263251967619,
+        "45-54": 0.07244256903629673,
+        "55-64": 0.05455108552885038,
+        "65+": 0.035193526091436014,
+        "<25": 0.12430488741681212
+      },
+      "vs_reference_pp": {
+        "25-34": 2.259597289832285,
+        "35-44": 0.0,
+        "45-54": -1.001006348337946,
+        "55-64": -2.790154699082581,
+        "65+": -4.725910642824018,
+        "<25": 4.185225489713592
+      }
+    },
+    "brier": {
+      "max_minus_min_pp": 6.142160965461009,
+      "max_over_min_ratio": 2.8372526257177775,
+      "by_group": {
+        "25-34": 0.08183943813046084,
+        "35-44": 0.06632350567995698,
+        "45-54": 0.05950924941242065,
+        "55-64": 0.048931933764814424,
+        "65+": 0.033431227036953566,
+        "<25": 0.09485283669156366
+      },
+      "vs_reference_pp": {
+        "25-34": 1.5515932450503853,
+        "35-44": 0.0,
+        "45-54": -0.6814256267536332,
+        "55-64": -1.739157191514256,
+        "65+": -3.289227864300342,
+        "<25": 2.852933101160668
+      }
+    },
+    "ece": {
+      "max_minus_min_pp": 1.6096808894096295,
+      "max_over_min_ratio": 5.511914704574879,
+      "by_group": {
+        "25-34": 0.0035676226054927084,
+        "35-44": 0.004351316198221951,
+        "45-54": 0.004165613927649767,
+        "55-64": 0.006635207180361864,
+        "65+": 0.009655927693727938,
+        "<25": 0.019664431499589
+      },
+      "vs_reference_pp": {
+        "25-34": -0.07836935927292427,
+        "35-44": 0.0,
+        "45-54": -0.018570227057218384,
+        "55-64": 0.2283890982139913,
+        "65+": 0.5304611495505986,
+        "<25": 1.531311530136705
+      }
+    },
+    "four_fifths_ratio": 0.790342038035765,
+    "four_fifths_note": "US EEOC employment-selection convention, included as a familiar reference point only. It is not a lending compliance standard."
+  },
+  "bootstrap_disparity": {
+    "group_a": "<25",
+    "group_b": "65+",
+    "n_resamples": 1000,
+    "seed": 42,
+    "confidence": 0.95,
+    "n_a": 2392,
+    "n_b": 1650,
+    "approval_rate_difference": {
+      "mean_pp": -20.69591268876052,
+      "lower_pp": -22.523569727374078,
+      "upper_pp": -18.942481250633428,
+      "excludes_zero": true
+    },
+    "tpr_difference": {
+      "mean_pp": 39.87761749789811,
+      "lower_pp": 30.300679252504576,
+      "upper_pp": 49.0867922016985,
+      "excludes_zero": true
+    },
+    "fpr_difference": {
+      "mean_pp": 17.49735262942952,
+      "lower_pp": 15.716895634623382,
+      "upper_pp": 19.217151470141516,
+      "excludes_zero": true
+    },
+    "bad_rate_approved_difference": {
+      "mean_pp": 4.443145165146419,
+      "lower_pp": 2.9032256448331277,
+      "upper_pp": 5.990074277061845,
+      "excludes_zero": true
+    },
+    "mean_pd_difference": {
+      "mean_pp": 8.920421174046469,
+      "lower_pp": 8.44652297748476,
+      "upper_pp": 9.404258114581916,
+      "excludes_zero": true
+    }
+  },
+  "shap": {
+    "DAYS_BIRTH": {
+      "rank": 31,
+      "mean_abs_shap": 0.03544147677585747,
+      "directly_used": true,
+      "by_band": {
+        "<25": {
+          "n": 183,
+          "mean_signed_shap": -0.11705047372268482,
+          "median_signed_shap": -0.1191331320708755
+        },
+        "25-34": {
+          "n": 1206,
+          "mean_signed_shap": 0.001147808327362638,
+          "median_signed_shap": 0.011691930944282506
+        },
+        "35-44": {
+          "n": 1400,
+          "mean_signed_shap": 0.03775808068712276,
+          "median_signed_shap": 0.03781537298346352
+        },
+        "45-54": {
+          "n": 1142,
+          "mean_signed_shap": -0.01117430760707005,
+          "median_signed_shap": -0.005383565000283667
+        },
+        "55-64": {
+          "n": 942,
+          "mean_signed_shap": -0.02799614047131272,
+          "median_signed_shap": -0.029857172055217113
+        },
+        "65+": {
+          "n": 127,
+          "mean_signed_shap": 0.013808061224064475,
+          "median_signed_shap": 0.011056809240812945
+        }
+      },
+      "monotonic_decreasing": false,
+      "monotonic_increasing": false
+    },
+    "APP_AGE_YEARS": {
+      "rank": 36,
+      "mean_abs_shap": 0.032904243527321714,
+      "directly_used": true,
+      "by_band": {
+        "<25": {
+          "n": 183,
+          "mean_signed_shap": -0.06483231112093411,
+          "median_signed_shap": -0.06581761724850696
+        },
+        "25-34": {
+          "n": 1206,
+          "mean_signed_shap": 0.008444213282560186,
+          "median_signed_shap": 0.014977114918726431
+        },
+        "35-44": {
+          "n": 1400,
+          "mean_signed_shap": 0.035621237179291325,
+          "median_signed_shap": 0.03453937820375967
+        },
+        "45-54": {
+          "n": 1142,
+          "mean_signed_shap": -0.009449710408820465,
+          "median_signed_shap": -0.005439807843729308
+        },
+        "55-64": {
+          "n": 942,
+          "mean_signed_shap": -0.04327577627184498,
+          "median_signed_shap": -0.045222847991573834
+        },
+        "65+": {
+          "n": 127,
+          "mean_signed_shap": -0.01626529221991745,
+          "median_signed_shap": -0.016370930837233705
+        }
+      },
+      "monotonic_decreasing": false,
+      "monotonic_increasing": false
+    }
+  },
+  "age_interactions_top15": [
+    {
+      "feature": "APP_EXT_SOURCE_MEAN",
+      "shap_range_across_age_bands": 0.4264521972682163
+    },
+    {
+      "feature": "DAYS_BIRTH",
+      "shap_range_across_age_bands": 0.15480855440980756
+    },
+    {
+      "feature": "APP_CREDIT_TO_ANNUITY",
+      "shap_range_across_age_bands": 0.1318338471931846
+    },
+    {
+      "feature": "DAYS_ID_PUBLISH",
+      "shap_range_across_age_bands": 0.10406200408635619
+    },
+    {
+      "feature": "AMT_ANNUITY",
+      "shap_range_across_age_bands": 0.1022069767292518
+    },
+    {
+      "feature": "APP_AGE_YEARS",
+      "shap_range_across_age_bands": 0.10045354830022543
+    },
+    {
+      "feature": "CODE_GENDER",
+      "shap_range_across_age_bands": 0.09088465170260894
+    },
+    {
+      "feature": "INST_PAID_SUM",
+      "shap_range_across_age_bands": 0.07237913835539304
+    },
+    {
+      "feature": "APP_EXT_SOURCE_MAX",
+      "shap_range_across_age_bands": 0.05918937071792797
+    },
+    {
+      "feature": "OCCUPATION_TYPE",
+      "shap_range_across_age_bands": 0.05681615010352599
+    },
+    {
+      "feature": "BUREAU_DEBT_TO_CREDIT_MAX",
+      "shap_range_across_age_bands": 0.055832949280955065
+    },
+    {
+      "feature": "POS_CNT_INSTALMENT_FUTURE_MEAN",
+      "shap_range_across_age_bands": 0.04740057634903605
+    },
+    {
+      "feature": "NAME_FAMILY_STATUS",
+      "shap_range_across_age_bands": 0.04275868035294128
+    },
+    {
+      "feature": "APP_EXT_SOURCE_MIN",
+      "shap_range_across_age_bands": 0.04067535530127394
+    },
+    {
+      "feature": "DAYS_EMPLOYED",
+      "shap_range_across_age_bands": 0.039589715119294364
+    }
+  ],
+  "counterfactual": {
+    "perturbation": "age increased by 10 years (DAYS_BIRTH and APP_AGE_YEARS shifted together)",
+    "derived_features_held_fixed": [
+      "APP_EMPLOYED_TO_AGE"
+    ],
+    "n_evaluated": 10000,
+    "mean_abs_delta_pd": 0.007267212165449159,
+    "median_abs_delta_pd": 0.003071092639777963,
+    "median_delta_pd": 0.0002619152456833445,
+    "p95_abs_delta_pd": 0.027767449271363313,
+    "max_abs_delta_pd": 0.149198252989245,
+    "pct_decision_changed": 0.0198,
+    "n_decision_changed": 198,
+    "caveat": "Model sensitivity to an input, not causal evidence. The counterfactual applicant is ten years older with an otherwise identical financial profile, which no real person is."
+  },
+  "runtime_seconds": 19.7,
+  "_provenance": {
+    "timestamp_utc": "2026-08-15T22:37:40+00:00",
+    "git_revision": "unknown",
+    "python_version": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "packages": {
+      "numpy": "2.4.0",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "shap": "0.52.0",
+      "pyarrow": "25.0.1",
+      "fastapi": "0.141.1",
+      "pydantic": "2.13.4",
+      "joblib": "1.5.3"
+    }
+  }
+}

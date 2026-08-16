@@ -1,0 +1,395 @@
+{
+  "source": {
+    "kaggle_dataset": "rakeshnereduapalli/home-credit-default-risk",
+    "acquisition_mode": "dataset",
+    "raw_dir": "D:\\ml-data\\home-credit-default-risk\\raw"
+  },
+  "row_counts": {
+    "application_train": 307511,
+    "application_test": 48744,
+    "bureau": 1716428,
+    "bureau_balance": 27299925,
+    "previous_application": 1670214,
+    "installments_payments": 13605401,
+    "pos_cash_balance": 10001358,
+    "credit_card_balance": 3840312
+  },
+  "column_counts": {
+    "application_train": 122,
+    "application_test": 121,
+    "bureau": 17,
+    "bureau_balance": 3,
+    "previous_application": 37,
+    "installments_payments": 8,
+    "pos_cash_balance": 8,
+    "credit_card_balance": 23
+  },
+  "checks": [
+    {
+      "check": "filenames.all_present",
+      "status": "PASS",
+      "detail": "all 8 expected tables found"
+    },
+    {
+      "check": "filesize.application_train",
+      "status": "PASS",
+      "detail": "158.4 MB"
+    },
+    {
+      "check": "filesize.application_test",
+      "status": "PASS",
+      "detail": "25.3 MB"
+    },
+    {
+      "check": "filesize.bureau",
+      "status": "PASS",
+      "detail": "162.1 MB"
+    },
+    {
+      "check": "filesize.bureau_balance",
+      "status": "PASS",
+      "detail": "358.2 MB"
+    },
+    {
+      "check": "filesize.previous_application",
+      "status": "PASS",
+      "detail": "386.2 MB"
+    },
+    {
+      "check": "filesize.installments_payments",
+      "status": "PASS",
+      "detail": "689.6 MB"
+    },
+    {
+      "check": "filesize.pos_cash_balance",
+      "status": "PASS",
+      "detail": "374.5 MB"
+    },
+    {
+      "check": "filesize.credit_card_balance",
+      "status": "PASS",
+      "detail": "404.9 MB"
+    },
+    {
+      "check": "provenance.data_dictionary",
+      "status": "PASS",
+      "detail": "shipped dictionary loaded, 219 column definitions"
+    },
+    {
+      "check": "schema.application_train.required_columns",
+      "status": "PASS",
+      "detail": "122 columns, all required present"
+    },
+    {
+      "check": "raw.application_train.no_engineered_columns",
+      "status": "PASS",
+      "detail": "all 122 columns documented in the shipped dictionary"
+    },
+    {
+      "check": "dictionary.application_train.coverage",
+      "status": "PASS",
+      "detail": "122 columns declared, 122 matched"
+    },
+    {
+      "check": "rows.application_train",
+      "status": "PASS",
+      "detail": "307,511 rows (matches original)"
+    },
+    {
+      "check": "schema.application_test.required_columns",
+      "status": "PASS",
+      "detail": "121 columns, all required present"
+    },
+    {
+      "check": "raw.application_test.no_engineered_columns",
+      "status": "PASS",
+      "detail": "all 121 columns documented in the shipped dictionary"
+    },
+    {
+      "check": "dictionary.application_test.coverage",
+      "status": "PASS",
+      "detail": "122 columns declared, 121 matched"
+    },
+    {
+      "check": "rows.application_test",
+      "status": "PASS",
+      "detail": "48,744 rows (matches original)"
+    },
+    {
+      "check": "schema.bureau.required_columns",
+      "status": "PASS",
+      "detail": "17 columns, all required present"
+    },
+    {
+      "check": "raw.bureau.no_engineered_columns",
+      "status": "PASS",
+      "detail": "all 17 columns documented in the shipped dictionary"
+    },
+    {
+      "check": "dictionary.bureau.coverage",
+      "status": "PASS",
+      "detail": "17 columns declared, 16 matched"
+    },
+    {
+      "check": "rows.bureau",
+      "status": "PASS",
+      "detail": "1,716,428 rows (matches original)"
+    },
+    {
+      "check": "schema.bureau_balance.required_columns",
+      "status": "PASS",
+      "detail": "3 columns, all required present"
+    },
+    {
+      "check": "raw.bureau_balance.no_engineered_columns",
+      "status": "PASS",
+      "detail": "all 3 columns documented in the shipped dictionary"
+    },
+    {
+      "check": "dictionary.bureau_balance.coverage",
+      "status": "PASS",
+      "detail": "3 columns declared, 2 matched"
+    },
+    {
+      "check": "rows.bureau_balance",
+      "status": "PASS",
+      "detail": "27,299,925 rows (matches original)"
+    },
+    {
+      "check": "schema.previous_application.required_columns",
+      "status": "PASS",
+      "detail": "37 columns, all required present"
+    },
+    {
+      "check": "raw.previous_application.no_engineered_columns",
+      "status": "PASS",
+      "detail": "all 37 columns documented in the shipped dictionary"
+    },
+    {
+      "check": "dictionary.previous_application.coverage",
+      "status": "PASS",
+      "detail": "38 columns declared, 37 matched"
+    },
+    {
+      "check": "rows.previous_application",
+      "status": "PASS",
+      "detail": "1,670,214 rows (matches original)"
+    },
+    {
+      "check": "schema.installments_payments.required_columns",
+      "status": "PASS",
+      "detail": "8 columns, all required present"
+    },
+    {
+      "check": "raw.installments_payments.no_engineered_columns",
+      "status": "PASS",
+      "detail": "all 8 columns documented in the shipped dictionary"
+    },
+    {
+      "check": "dictionary.installments_payments.coverage",
+      "status": "PASS",
+      "detail": "8 columns declared, 8 matched"
+    },
+    {
+      "check": "rows.installments_payments",
+      "status": "PASS",
+      "detail": "13,605,401 rows (matches original)"
+    },
+    {
+      "check": "schema.pos_cash_balance.required_columns",
+      "status": "PASS",
+      "detail": "8 columns, all required present"
+    },
+    {
+      "check": "raw.pos_cash_balance.no_engineered_columns",
+      "status": "PASS",
+      "detail": "all 8 columns documented in the shipped dictionary"
+    },
+    {
+      "check": "dictionary.pos_cash_balance.coverage",
+      "status": "PASS",
+      "detail": "8 columns declared, 8 matched"
+    },
+    {
+      "check": "rows.pos_cash_balance",
+      "status": "PASS",
+      "detail": "10,001,358 rows (matches original)"
+    },
+    {
+      "check": "schema.credit_card_balance.required_columns",
+      "status": "PASS",
+      "detail": "23 columns, all required present"
+    },
+    {
+      "check": "raw.credit_card_balance.no_engineered_columns",
+      "status": "PASS",
+      "detail": "all 23 columns documented in the shipped dictionary"
+    },
+    {
+      "check": "dictionary.credit_card_balance.coverage",
+      "status": "PASS",
+      "detail": "23 columns declared, 23 matched"
+    },
+    {
+      "check": "rows.credit_card_balance",
+      "status": "PASS",
+      "detail": "3,840,312 rows (matches original)"
+    },
+    {
+      "check": "relational.bureau.one_to_many",
+      "status": "PASS",
+      "detail": "5.6 rows per SK_ID_CURR (1,716,428 rows, 305,811 unique)"
+    },
+    {
+      "check": "relational.bureau_balance.one_to_many",
+      "status": "PASS",
+      "detail": "33.4 rows per SK_ID_BUREAU (27,299,925 rows, 817,395 unique)"
+    },
+    {
+      "check": "relational.previous_application.one_to_many",
+      "status": "PASS",
+      "detail": "4.9 rows per SK_ID_CURR (1,670,214 rows, 338,857 unique)"
+    },
+    {
+      "check": "relational.installments_payments.one_to_many",
+      "status": "PASS",
+      "detail": "40.1 rows per SK_ID_CURR (13,605,401 rows, 339,587 unique)"
+    },
+    {
+      "check": "relational.pos_cash_balance.one_to_many",
+      "status": "PASS",
+      "detail": "29.7 rows per SK_ID_CURR (10,001,358 rows, 337,252 unique)"
+    },
+    {
+      "check": "relational.credit_card_balance.one_to_many",
+      "status": "PASS",
+      "detail": "37.1 rows per SK_ID_CURR (3,840,312 rows, 103,558 unique)"
+    },
+    {
+      "check": "key.application_train.SK_ID_CURR_unique",
+      "status": "PASS",
+      "detail": "SK_ID_CURR is unique"
+    },
+    {
+      "check": "key.application_test.SK_ID_CURR_unique",
+      "status": "PASS",
+      "detail": "SK_ID_CURR is unique"
+    },
+    {
+      "check": "key.bureau.SK_ID_BUREAU_unique",
+      "status": "PASS",
+      "detail": "SK_ID_BUREAU is unique"
+    },
+    {
+      "check": "key.previous_application.SK_ID_PREV_unique",
+      "status": "PASS",
+      "detail": "SK_ID_PREV is unique"
+    },
+    {
+      "check": "target.binary",
+      "status": "PASS",
+      "detail": "TARGET is binary 0/1 with no missing values"
+    },
+    {
+      "check": "target.positive_rate",
+      "status": "PASS",
+      "detail": "8.0729% defaults (expected ~8.07%)"
+    },
+    {
+      "check": "integrity.application_ids",
+      "status": "PASS",
+      "detail": "356,255 distinct applicants (train+test)"
+    },
+    {
+      "check": "integrity.bureau.fk_application",
+      "status": "PASS",
+      "detail": "all 305,811 ids resolve; covers 85.8% of applicants"
+    },
+    {
+      "check": "integrity.previous_application.fk_application",
+      "status": "PASS",
+      "detail": "all 338,857 ids resolve; covers 95.1% of applicants"
+    },
+    {
+      "check": "integrity.installments_payments.fk_application",
+      "status": "PASS",
+      "detail": "all 339,587 ids resolve; covers 95.3% of applicants"
+    },
+    {
+      "check": "integrity.pos_cash_balance.fk_application",
+      "status": "PASS",
+      "detail": "all 337,252 ids resolve; covers 94.7% of applicants"
+    },
+    {
+      "check": "integrity.credit_card_balance.fk_application",
+      "status": "PASS",
+      "detail": "all 103,558 ids resolve; covers 29.1% of applicants"
+    },
+    {
+      "check": "integrity.bureau_balance.fk_bureau",
+      "status": "WARN",
+      "detail": "43,041 of 817,395 bureau_balance ids (5.27%) absent from bureau; conversely 942,074 of 1,716,428 bureau credits (54.89%) have no balance history",
+      "orphan_ids": 43041,
+      "bureau_without_history": 942074
+    },
+    {
+      "check": "integrity.installments_payments.fk_previous",
+      "status": "WARN",
+      "detail": "38,847 of 997,752 SK_ID_PREV (3.89%) absent from previous_application - expected in the original release",
+      "orphan_ids": 38847
+    },
+    {
+      "check": "integrity.installments_payments.orphans_have_known_applicants",
+      "status": "PASS",
+      "detail": "all 35,227 applicants owning orphan rows are present in the application tables"
+    },
+    {
+      "check": "integrity.pos_cash_balance.fk_previous",
+      "status": "WARN",
+      "detail": "37,422 of 936,325 SK_ID_PREV (4.00%) absent from previous_application - expected in the original release",
+      "orphan_ids": 37422
+    },
+    {
+      "check": "integrity.pos_cash_balance.orphans_have_known_applicants",
+      "status": "PASS",
+      "detail": "all 33,530 applicants owning orphan rows are present in the application tables"
+    },
+    {
+      "check": "integrity.credit_card_balance.fk_previous",
+      "status": "WARN",
+      "detail": "11,372 of 104,307 SK_ID_PREV (10.90%) absent from previous_application - expected in the original release",
+      "orphan_ids": 11372
+    },
+    {
+      "check": "integrity.credit_card_balance.orphans_have_known_applicants",
+      "status": "PASS",
+      "detail": "all 11,368 applicants owning orphan rows are present in the application tables"
+    }
+  ],
+  "summary": {
+    "total": 67,
+    "passed": 63,
+    "warnings": 4,
+    "failures": 0
+  },
+  "_provenance": {
+    "timestamp_utc": "2026-08-15T17:42:29+00:00",
+    "git_revision": "unknown",
+    "python_version": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "packages": {
+      "numpy": "2.4.0",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "shap": "0.52.0",
+      "pyarrow": "25.0.1",
+      "fastapi": "0.141.1",
+      "pydantic": "2.13.4",
+      "joblib": "1.5.3"
+    }
+  }
+}

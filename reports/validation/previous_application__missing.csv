@@ -1,0 +1,38 @@
+column,kind,missing,missing_pct,n_distinct,description
+RATE_INTEREST_PRIVILEGED,numeric,1664263,0.9964369835242669,25.0,Interest rate normalized on previous credit
+RATE_INTEREST_PRIMARY,numeric,1664263,0.9964369835242669,148.0,Interest rate normalized on previous credit
+AMT_DOWN_PAYMENT,numeric,895844,0.536364801157217,,Down payment on the previous application
+RATE_DOWN_PAYMENT,numeric,895844,0.536364801157217,,Down payment rate normalized on previous credit
+NAME_TYPE_SUITE,categorical,820405,0.4911975351661524,7.0,Who was accompanying client when he was applying for the loan
+DAYS_TERMINATION,numeric,673065,0.40298129461254667,,Relative to application date of current application when was the expected termination of the previous application
+DAYS_FIRST_DRAWING,numeric,673065,0.40298129461254667,,Relative to application date of current application when was the first disbursement of the previous application
+DAYS_FIRST_DUE,numeric,673065,0.40298129461254667,,Relative to application date of current application when was the first due supposed to be of the previous application
+DAYS_LAST_DUE_1ST_VERSION,numeric,673065,0.40298129461254667,,Relative to application date of current application when was the first due of the previous application
+DAYS_LAST_DUE,numeric,673065,0.40298129461254667,,Relative to application date of current application when was the last due date of the previous application
+NFLAG_INSURED_ON_APPROVAL,numeric,673065,0.40298129461254667,2.0,Did the client requested insurance during the previous application
+AMT_GOODS_PRICE,numeric,385515,0.23081772754868538,,For consumer loans it is the price of the goods for which the loan is given
+AMT_ANNUITY,numeric,372235,0.22286665062081865,,Loan annuity
+CNT_PAYMENT,numeric,372230,0.22286365699245725,49.0,Term of previous credit at application of the previous application
+PRODUCT_COMBINATION,categorical,346,0.0002071590826085759,17.0,Detailed product combination of the previous application
+AMT_CREDIT,numeric,1,5.987256722791211e-07,,Credit amount of the loan
+SK_ID_PREV,numeric,0,0.0,,"ID of previous credit in Home Credit related to loan in our sample. (One loan in our sample can have 0,1,2 or more previous loans in Home Credit)"
+AMT_APPLICATION,numeric,0,0.0,,For how much credit did client ask on the previous application
+NAME_CONTRACT_TYPE,categorical,0,0.0,4.0,Identification if loan is cash or revolving
+SK_ID_CURR,numeric,0,0.0,,ID of loan in our sample
+WEEKDAY_APPR_PROCESS_START,categorical,0,0.0,7.0,On which day of the week did the client apply for the loan
+CODE_REJECT_REASON,categorical,0,0.0,9.0,Why was the previous application rejected
+NAME_PAYMENT_TYPE,categorical,0,0.0,4.0,Payment method that client chose to pay for the previous application
+DAYS_DECISION,numeric,0,0.0,,Relative to current application when was the decision about previous application made
+NAME_CONTRACT_STATUS,categorical,0,0.0,4.0,Contract status during the month
+NAME_CASH_LOAN_PURPOSE,categorical,0,0.0,25.0,Purpose of the cash loan
+HOUR_APPR_PROCESS_START,numeric,0,0.0,24.0,Approximately at what hour did the client apply for the loan
+FLAG_LAST_APPL_PER_CONTRACT,categorical,0,0.0,2.0,Flag if it was last application for the previous contract. Sometimes by mistake of client or our clerk there could be more applications for one single contract
+NFLAG_LAST_APPL_IN_DAY,numeric,0,0.0,2.0,Flag if the application was the last application per day of the client. Sometimes clients apply for more applications a day. Rarely it could also be error in our system that one application is in the database twice
+NAME_SELLER_INDUSTRY,categorical,0,0.0,11.0,The industry of the seller
+SELLERPLACE_AREA,numeric,0,0.0,,Selling area of seller place of the previous application
+CHANNEL_TYPE,categorical,0,0.0,8.0,Through which channel we acquired the client on the previous application
+NAME_PRODUCT_TYPE,categorical,0,0.0,3.0,Was the previous application x-sell o walk-in
+NAME_GOODS_CATEGORY,categorical,0,0.0,28.0,What kind of goods did the client apply for in the previous application
+NAME_PORTFOLIO,categorical,0,0.0,5.0,"Was the previous application for CASH, POS, CAR,"
+NAME_CLIENT_TYPE,categorical,0,0.0,4.0,Was the client old or new client when applying for the previous application
+NAME_YIELD_GROUP,categorical,0,0.0,5.0,Grouped interest rate into small medium and high of the previous application

@@ -1,0 +1,24 @@
+column,kind,missing,missing_pct,n_distinct,description
+AMT_PAYMENT_CURRENT,numeric,767988,0.19998062657409085,,How much did the client pay during the month on the previous credit
+CNT_DRAWINGS_POS_CURRENT,numeric,749816,0.1952487193748841,133.0,Number of drawings for goods during this month on the previous credit
+AMT_DRAWINGS_ATM_CURRENT,numeric,749816,0.1952487193748841,,Amount drawing at ATM during the month of the previous credit
+CNT_DRAWINGS_ATM_CURRENT,numeric,749816,0.1952487193748841,44.0,Number of drawings at ATM during this month on the previous credit
+AMT_DRAWINGS_POS_CURRENT,numeric,749816,0.1952487193748841,,Amount drawing or buying goods during the month of the previous credit
+AMT_DRAWINGS_OTHER_CURRENT,numeric,749816,0.1952487193748841,,Amount of other drawings during the month of the previous credit
+CNT_DRAWINGS_OTHER_CURRENT,numeric,749816,0.1952487193748841,11.0,Number of other drawings during this month on the previous credit
+CNT_INSTALMENT_MATURE_CUM,numeric,305236,0.0794820837473622,121.0,Number of paid installments on the previous credit
+AMT_INST_MIN_REGULARITY,numeric,305236,0.0794820837473622,,Minimal installment for this month of the previous credit
+AMT_DRAWINGS_CURRENT,numeric,0,0.0,,Amount drawing during the month of the previous credit
+AMT_CREDIT_LIMIT_ACTUAL,numeric,0,0.0,181.0,Credit card limit during the month of the previous credit
+SK_ID_PREV,numeric,0,0.0,,"ID of previous credit in Home Credit related to loan in our sample. (One loan in our sample can have 0,1,2 or more previous loans in Home Credit)"
+SK_ID_CURR,numeric,0,0.0,,ID of loan in our sample
+AMT_BALANCE,numeric,0,0.0,,Balance during the month of previous credit
+MONTHS_BALANCE,numeric,0,0.0,96.0,Month of balance relative to application date (-1 means the freshest balance date)
+AMT_TOTAL_RECEIVABLE,numeric,0,0.0,,Total amount receivable on the previous credit
+AMT_RECIVABLE,numeric,0,0.0,,Amount receivable on the previous credit
+AMT_RECEIVABLE_PRINCIPAL,numeric,0,0.0,,Amount receivable for principal on the previous credit
+AMT_PAYMENT_TOTAL_CURRENT,numeric,0,0.0,,How much did the client pay during the month in total on the previous credit
+CNT_DRAWINGS_CURRENT,numeric,0,0.0,129.0,Number of drawings during this month on the previous credit
+NAME_CONTRACT_STATUS,categorical,0,0.0,7.0,Contract status during the month
+SK_DPD,numeric,0,0.0,,DPD (days past due) during the month of previous credit
+SK_DPD_DEF,numeric,0,0.0,378.0,DPD during the month with tolerance (debts with low loan amounts are ignored) of the previous credit

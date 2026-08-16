@@ -1,0 +1,78 @@
+{
+  "candidates": [
+    {
+      "model": "logistic_regression",
+      "batch_rows": 36902,
+      "batch_seconds": 1.981,
+      "rows_per_second": 18631.6,
+      "single_row_ms": 69.276,
+      "artifact_mb": 0.28,
+      "n_features": 328,
+      "roc_auc": 0.778918385918262,
+      "pr_auc": 0.2579517921169679,
+      "brier": 0.06692844587191034
+    },
+    {
+      "model": "lgb_regularised",
+      "batch_rows": 36902,
+      "batch_seconds": 0.651,
+      "rows_per_second": 56704.0,
+      "single_row_ms": 6.919,
+      "artifact_mb": 0.92,
+      "n_features": 355,
+      "train_seconds": 34.93,
+      "best_iteration": 738,
+      "roc_auc": 0.7893089870601943,
+      "pr_auc": 0.2755258724019898,
+      "brier": 0.06605637357821881,
+      "calibration_slope": 0.9806392497276326,
+      "ece": 0.0045531317895042625,
+      "p_min": 0.00229713109732101,
+      "p_max": 0.786627014897606,
+      "p_p99": 0.4709582789030809,
+      "share_above_0.5": 0.007641862229689448,
+      "share_below_0.01": 0.04780228713890846
+    },
+    {
+      "model": "xgb_slow",
+      "batch_rows": 36902,
+      "batch_seconds": 0.503,
+      "rows_per_second": 73319.1,
+      "single_row_ms": 13.021,
+      "artifact_mb": 1.4,
+      "n_features": 355,
+      "train_seconds": 289.3,
+      "best_iteration": 1070,
+      "roc_auc": 0.7889494559272651,
+      "pr_auc": 0.2759015615038774,
+      "brier": 0.06605927787823045,
+      "calibration_slope": 0.9855144321245173,
+      "ece": 0.004926342301427522,
+      "p_min": 0.0009077611612156034,
+      "p_max": 0.8306280374526978,
+      "p_p99": 0.465194433927536,
+      "share_above_0.5": 0.007506368218524741,
+      "share_below_0.01": 0.05707007750257439
+    }
+  ],
+  "_provenance": {
+    "timestamp_utc": "2026-08-15T20:24:14+00:00",
+    "git_revision": "unknown",
+    "python_version": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "packages": {
+      "numpy": "2.4.0",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "shap": "0.52.0",
+      "pyarrow": "25.0.1",
+      "fastapi": "0.141.1",
+      "pydantic": "2.13.4",
+      "joblib": "1.5.3"
+    }
+  }
+}

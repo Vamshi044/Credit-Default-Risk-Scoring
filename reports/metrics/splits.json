@@ -1,0 +1,61 @@
+{
+  "seed": 42,
+  "sizes": {
+    "test_size": 0.2,
+    "calib_size": 0.15,
+    "valid_size": 0.15
+  },
+  "stratified": true,
+  "summary": [
+    {
+      "split": "train",
+      "n": 172205,
+      "n_defaults": 13902,
+      "default_rate": 0.08072936325890653,
+      "share_of_total": 0.5599962277772177
+    },
+    {
+      "split": "valid",
+      "n": 36902,
+      "n_defaults": 2979,
+      "default_rate": 0.08072733185193215,
+      "share_of_total": 0.1200022113030103
+    },
+    {
+      "split": "calib",
+      "n": 36901,
+      "n_defaults": 2979,
+      "default_rate": 0.08072951952521612,
+      "share_of_total": 0.11999895938681868
+    },
+    {
+      "split": "test",
+      "n": 61503,
+      "n_defaults": 4965,
+      "default_rate": 0.08072776937710356,
+      "share_of_total": 0.2000026015329533
+    }
+  ],
+  "default_rate_spread": 2.187673283970959e-06,
+  "output": "D:\\ml-data\\home-credit-default-risk\\processed\\splits.parquet",
+  "_provenance": {
+    "timestamp_utc": "2026-08-15T17:47:40+00:00",
+    "git_revision": "unknown",
+    "python_version": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "packages": {
+      "numpy": "2.4.0",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "shap": "0.52.0",
+      "pyarrow": "25.0.1",
+      "fastapi": "0.141.1",
+      "pydantic": "2.13.4",
+      "joblib": "1.5.3"
+    }
+  }
+}

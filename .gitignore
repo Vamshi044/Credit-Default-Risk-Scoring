@@ -1,0 +1,56 @@
+# --- data -------------------------------------------------------------------
+# Raw and derived data are never committed. The download script reproduces
+# data/raw; scripts/build_features.py reproduces the rest.
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+
+# --- models -----------------------------------------------------------------
+models/*
+!models/.gitkeep
+
+# --- reports ----------------------------------------------------------------
+# Figures and metrics ARE committed: they are the evidence behind the README.
+# Only large scratch output is excluded.
+reports/**/*.tmp
+
+# --- local configuration ----------------------------------------------------
+configs/local.yaml
+.env
+
+# --- credentials ------------------------------------------------------------
+kaggle.json
+*.pem
+*.key
+
+# --- python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# --- tooling ----------------------------------------------------------------
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.mypy_cache/
+
+# --- os ---------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- serving artifacts ------------------------------------------------------
+# Reproduced by the pipeline; never committed. Includes the frozen manifests,
+# which reference absolute local paths.
+models/*.joblib
+models/*.json
+reports/metrics/monitoring_baseline.json

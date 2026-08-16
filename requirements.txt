@@ -1,0 +1,44 @@
+# Full development environment: training, evaluation, plotting, testing.
+# Versions are pinned exactly. A model pickled under one scikit-learn or
+# LightGBM version and unpickled under another is a production incident, so
+# the pins are deliberate rather than incidental.
+#
+# Serving needs a much smaller set - see requirements-api.txt.
+#
+# Verified against Python 3.13.0 on Windows 11.
+
+# --- core numerics ----------------------------------------------------------
+numpy==2.4.0
+pandas==2.3.3
+scipy==1.16.3
+pyarrow==25.0.1
+
+# --- modelling --------------------------------------------------------------
+scikit-learn==1.8.0
+lightgbm==4.7.0
+xgboost==3.4.1
+joblib==1.5.3
+
+# --- explainability ---------------------------------------------------------
+shap==0.52.0
+
+# --- serving ----------------------------------------------------------------
+fastapi==0.141.1
+uvicorn[standard]==0.52.3
+pydantic==2.13.4
+
+# --- configuration ----------------------------------------------------------
+PyYAML==6.0.3
+
+# --- reporting --------------------------------------------------------------
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# --- data acquisition -------------------------------------------------------
+kaggle==2.2.4
+
+# --- development ------------------------------------------------------------
+pytest==9.1.1
+pytest-cov==7.1.0
+httpx==0.28.1
+ruff==0.16.3

@@ -1,0 +1,4 @@
+column,n_distinct,high_cardinality,missing_pct,top_value,top_value_pct
+CREDIT_TYPE,15,False,0.0,Consumer credit,0.7291974961955876
+CREDIT_ACTIVE,4,False,0.0,Closed,0.6287901385901419
+CREDIT_CURRENCY,4,False,0.0,currency 1,0.9991796917785074

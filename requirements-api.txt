@@ -1,0 +1,22 @@
+# Serving-only dependencies for the Docker image.
+#
+# Deliberately excludes xgboost, matplotlib, seaborn, pytest and kaggle:
+# none of them are reachable from the request path, and every one of them
+# adds image size and attack surface for no benefit.
+#
+# shap IS included because reason-code generation runs at inference time.
+# Version pins must match requirements.txt exactly - the model artifact is
+# unpickled here and a version skew silently changes predictions or fails
+# to load at all.
+
+numpy==2.4.0
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.8.0
+lightgbm==4.7.0
+joblib==1.5.3
+shap==0.52.0
+fastapi==0.141.1
+uvicorn[standard]==0.52.3
+pydantic==2.13.4
+PyYAML==6.0.3

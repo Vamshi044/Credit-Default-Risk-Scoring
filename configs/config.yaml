@@ -1,0 +1,231 @@
+# =============================================================================
+# Credit Default Risk Scoring - master configuration
+# =============================================================================
+# Every tunable lives here. Modules read config, they do not hard-code values.
+# Machine-specific overrides go in configs/local.yaml (gitignored) and are
+# deep-merged on top of this file. Environment variables prefixed with
+# CREDIT_RISK_ override both (see src/utils/config.py).
+# =============================================================================
+
+project:
+  name: credit-default-risk-scoring
+  version: "0.1.0"
+  # Bumped whenever feature generation logic changes in a way that invalidates
+  # previously built feature matrices. Written into the model artifact so a
+  # served model can refuse a feature matrix it was not trained against.
+  feature_version: "1.0.0"
+
+seed: 42
+
+paths:
+  # data_root is the ONLY path you normally need to override locally.
+  # Defaults to a repo-relative folder so a fresh clone works out of the box.
+  data_root: "data"
+  raw: "data/raw"
+  interim: "data/interim"
+  processed: "data/processed"
+  models: "models"
+  reports: "reports"
+  figures: "reports/figures"
+  metrics: "reports/metrics"
+
+# -----------------------------------------------------------------------------
+# Raw dataset definition
+# -----------------------------------------------------------------------------
+data:
+  # The original competition (2018) is archived and can no longer be joined,
+  # so its data endpoints return HTTP 403 for accounts that never entered.
+  # Metadata endpoints still work, which is what makes the verification below
+  # possible. See docs/data_provenance.md for the full diagnosis.
+  kaggle_competition: "home-credit-default-risk"
+  # A Kaggle-hosted re-upload of the raw tables, used as the acquisition
+  # source. Every file's size was cross-checked against the official
+  # competition file listing before this was adopted, and the contents are
+  # verified again on download by scripts/verify_dataset.py.
+  kaggle_dataset: "rakeshnereduapalli/home-credit-default-risk"
+  source: "dataset"          # "dataset" | "competition"
+  primary_key: "SK_ID_CURR"
+  target: "TARGET"
+  files:
+    application_train: "application_train.csv"
+    application_test: "application_test.csv"
+    bureau: "bureau.csv"
+    bureau_balance: "bureau_balance.csv"
+    previous_application: "previous_application.csv"
+    installments_payments: "installments_payments.csv"
+    pos_cash_balance: "POS_CASH_balance.csv"
+    credit_card_balance: "credit_card_balance.csv"
+  # Chunked reading is mandatory on low-RAM machines. See docs/architecture.md.
+  chunk_size: 1_000_000
+
+# -----------------------------------------------------------------------------
+# Splitting strategy
+# -----------------------------------------------------------------------------
+# Four-way split. The calibration slice is carved out separately so that
+# calibration is never fit on data the model was trained on (which would
+# produce optimistically flat reliability curves), and the test slice is
+# touched exactly once, at final evaluation.
+split:
+  test_size: 0.20        # held out until final evaluation
+  calib_size: 0.15       # of the remaining, used ONLY to fit the calibrator
+  valid_size: 0.15       # of the remaining, used for early stopping / tuning
+  stratify_on_target: true
+  shuffle: true
+
+# -----------------------------------------------------------------------------
+# Feature engineering
+# -----------------------------------------------------------------------------
+features:
+  # Sentinel used by Home Credit for "not employed" in DAYS_EMPLOYED.
+  days_employed_anomaly: 365243
+  # Drop features whose share of missing values exceeds this. Set to 1.0 to
+  # keep everything (LightGBM handles NaN natively; this is mainly for the
+  # logistic-regression baseline).
+  max_missing_share: 0.95
+  # Drop near-constant features (a single value covers more than this share).
+  max_dominant_share: 0.9995
+  add_missing_indicators: true      # controlled by the Phase 5 ablation
+  # Categorical columns are one-hot encoded for aggregation-by-mean, which
+  # yields "share of previous applications that were refused"-style features.
+  one_hot_relational_categoricals: true
+
+# -----------------------------------------------------------------------------
+# Models
+# -----------------------------------------------------------------------------
+models:
+  logistic_regression:
+    penalty: "l2"
+    C: 0.05
+    solver: "lbfgs"
+    max_iter: 2000
+    class_weight: "balanced"
+
+  lightgbm:
+    objective: "binary"
+    metric: "auc"
+    boosting_type: "gbdt"
+    learning_rate: 0.02
+    num_leaves: 34
+    max_depth: 8
+    min_child_samples: 80
+    subsample: 0.87
+    subsample_freq: 1
+    colsample_bytree: 0.60
+    reg_alpha: 0.04
+    reg_lambda: 0.07
+    min_split_gain: 0.02
+    n_estimators: 5000
+    early_stopping_rounds: 200
+    n_jobs: 8              # leave headroom; machine has 16 logical cores
+    verbose: -1
+
+  xgboost:
+    objective: "binary:logistic"
+    eval_metric: "auc"
+    tree_method: "hist"
+    learning_rate: 0.02
+    max_depth: 6
+    min_child_weight: 30
+    subsample: 0.85
+    colsample_bytree: 0.60
+    reg_alpha: 0.04
+    reg_lambda: 1.0
+    n_estimators: 3000
+    early_stopping_rounds: 200
+    n_jobs: 8
+
+# -----------------------------------------------------------------------------
+# Calibration
+# -----------------------------------------------------------------------------
+calibration:
+  methods: ["sigmoid", "isotonic"]
+  n_bins: 20                 # reliability-diagram bins
+  binning_strategy: "quantile"
+  selection_metric: "brier"  # metric used to pick the shipped calibrator
+
+# -----------------------------------------------------------------------------
+# Business economics  (Phase 11)
+# -----------------------------------------------------------------------------
+# All amounts are in the dataset's native monetary units (MU). Home Credit does
+# not publish the currency, so we deliberately do not label these as any real
+# currency. Every parameter here is an ASSUMPTION and is stated as such in the
+# report; the sensitivity analysis re-runs the optimiser across ranges.
+business:
+  exposure_column: "AMT_CREDIT"     # principal at risk per application
+  # Net interest margin earned over the life of a fully-repaid loan, expressed
+  # as a fraction of principal.
+  margin_rate: 0.12
+  # Fraction of principal still outstanding when a default occurs. Defaults
+  # rarely happen at time zero; some principal has already been repaid.
+  ead_fraction: 0.75
+  # Fraction of the exposure at default that is eventually recovered
+  # (collections, collateral, sale of the debt). LGD = 1 - recovery_rate.
+  recovery_rate: 0.30
+  # Fixed cost to originate and service one approved loan, in MU.
+  origination_cost: 1500.0
+  # Cost of processing an application that is then rejected (underwriting
+  # effort that generates no revenue).
+  rejection_cost: 200.0
+  # Threshold sweep resolution.
+  threshold_grid:
+    start: 0.005
+    stop: 0.995
+    num: 199
+  # Regulatory / risk-appetite constraint: the maximum tolerable default rate
+  # inside the approved book. Used for the constrained-optimum analysis.
+  max_bad_rate: 0.05
+  sensitivity:
+    margin_rate: [0.06, 0.09, 0.12, 0.15, 0.20]
+    recovery_rate: [0.0, 0.15, 0.30, 0.45, 0.60]
+
+# -----------------------------------------------------------------------------
+# Explainability (Phase 13-14)
+# -----------------------------------------------------------------------------
+explainability:
+  shap_sample_size: 5000      # rows sampled for global SHAP (memory bound)
+  top_n_global: 30
+  n_reason_codes: 3
+  # Reason codes are emitted only for rejected applications; a minimum SHAP
+  # contribution guards against reporting noise as a reason.
+  min_shap_contribution: 0.0
+
+# -----------------------------------------------------------------------------
+# Fairness (Phase 15)
+# -----------------------------------------------------------------------------
+# These are PROXIES available in the data, not verified protected attributes.
+# CODE_GENDER is self-reported and includes an 'XNA' category. Age is derived
+# from DAYS_BIRTH. See docs/fairness.md for the full caveats.
+fairness:
+  groups:
+    - column: "CODE_GENDER"
+      kind: "categorical"
+    - column: "AGE_YEARS"
+      kind: "binned"
+      bins: [0, 30, 40, 50, 60, 200]
+      labels: ["<30", "30-39", "40-49", "50-59", "60+"]
+    - column: "NAME_FAMILY_STATUS"
+      kind: "categorical"
+    - column: "NAME_INCOME_TYPE"
+      kind: "categorical"
+  min_group_size: 500        # groups smaller than this are reported but flagged
+
+# -----------------------------------------------------------------------------
+# Monitoring (Phase 21)
+# -----------------------------------------------------------------------------
+monitoring:
+  psi:
+    n_bins: 10
+    binning: "quantile"
+    warning_threshold: 0.10    # conventional bank practice: 0.10 / 0.25
+    critical_threshold: 0.25
+    top_n_features: 25
+
+# -----------------------------------------------------------------------------
+# API (Phase 17)
+# -----------------------------------------------------------------------------
+api:
+  title: "Credit Default Risk Scoring API"
+  host: "0.0.0.0"
+  port: 8000
+  model_artifact: "models/decision_engine.joblib"
+  log_level: "info"

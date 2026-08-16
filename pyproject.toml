@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "credit-default-risk-scoring"
+version = "0.1.0"
+description = "Calibrated probability of default and a cost-sensitive lending decision engine, built on the Home Credit Default Risk dataset."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+
+# Flat layout: `src` and `api` are importable top-level packages. Installing
+# the project in editable mode (`pip install -e .`) is what makes
+# `from src.utils.config import ...` work identically from scripts/, tests/
+# and notebooks/ without any sys.path manipulation.
+[tool.setuptools.packages.find]
+include = ["src*", "api*"]
+exclude = ["tests*", "notebooks*", "data*", "models*", "reports*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q --strict-markers"
+markers = [
+    "slow: tests that need the full dataset or a trained model artifact",
+    "requires_data: tests that are skipped unless data/raw is populated",
+    "requires_model: tests that are skipped unless a model artifact exists",
+]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+exclude = ["notebooks", "data", "models"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "C4", "SIM", "ARG"]
+ignore = [
+    "E501",   # line length is handled by the formatter
+    "B008",   # FastAPI's Depends() in defaults is idiomatic
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["ARG001", "ARG002"]
+"__init__.py" = ["F401"]

@@ -1,0 +1,614 @@
+{
+  "tables": {
+    "application_train": {
+      "DAYS_BIRTH": {
+        "n": 307511,
+        "missing_pct": 0.0,
+        "min": -25229.0,
+        "max": -7489.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      },
+      "DAYS_EMPLOYED": {
+        "n": 307511,
+        "missing_pct": 0.0,
+        "min": -17912.0,
+        "max": 365243.0,
+        "n_sentinel": 55374,
+        "sentinel_pct": 0.18007160719453938,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      },
+      "DAYS_REGISTRATION": {
+        "n": 307511,
+        "missing_pct": 0.0,
+        "min": -24672.0,
+        "max": 0.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      },
+      "DAYS_ID_PUBLISH": {
+        "n": 307511,
+        "missing_pct": 0.0,
+        "min": -7197.0,
+        "max": 0.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      },
+      "OWN_CAR_AGE": {
+        "n": 307511,
+        "missing_pct": 0.6599081008484249,
+        "min": 0.0,
+        "max": 91.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 102448,
+        "positive_pct_excl_sentinel": 0.9795949589795567
+      },
+      "DAYS_LAST_PHONE_CHANGE": {
+        "n": 307511,
+        "missing_pct": 3.2519161916159095e-06,
+        "min": -4292.0,
+        "max": 0.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      }
+    },
+    "bureau": {
+      "DAYS_CREDIT": {
+        "n": 1716428,
+        "missing_pct": 0.0,
+        "min": -2922.0,
+        "max": 0.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      },
+      "CREDIT_DAY_OVERDUE": {
+        "n": 1716428,
+        "missing_pct": 0.0,
+        "min": 0.0,
+        "max": 2792.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 4217,
+        "positive_pct_excl_sentinel": 0.0024568464275809996
+      },
+      "DAYS_CREDIT_ENDDATE": {
+        "n": 1716428,
+        "missing_pct": 0.06149573416420613,
+        "min": -42060.0,
+        "max": 31199.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 602603,
+        "positive_pct_excl_sentinel": 0.3740842709707457
+      },
+      "DAYS_ENDDATE_FACT": {
+        "n": 1716428,
+        "missing_pct": 0.36916957775100384,
+        "min": -42023.0,
+        "max": 0.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      },
+      "DAYS_CREDIT_UPDATE": {
+        "n": 1716428,
+        "missing_pct": 0.0,
+        "min": -41947.0,
+        "max": 372.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 17,
+        "positive_pct_excl_sentinel": 9.904289606088924e-06
+      }
+    },
+    "bureau_balance": {
+      "MONTHS_BALANCE": {
+        "n": 27299925,
+        "missing_pct": 0.0,
+        "min": -96.0,
+        "max": 0.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      }
+    },
+    "previous_application": {
+      "DAYS_DECISION": {
+        "n": 1670214,
+        "missing_pct": 0.0,
+        "min": -2922.0,
+        "max": -1.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      },
+      "DAYS_FIRST_DRAWING": {
+        "n": 1670214,
+        "missing_pct": 0.40298129461254667,
+        "min": -2922.0,
+        "max": 365243.0,
+        "n_sentinel": 934444,
+        "sentinel_pct": 0.9371157169089073,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      },
+      "DAYS_FIRST_DUE": {
+        "n": 1670214,
+        "missing_pct": 0.40298129461254667,
+        "min": -2892.0,
+        "max": 365243.0,
+        "n_sentinel": 40645,
+        "sentinel_pct": 0.040761210210309595,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      },
+      "DAYS_LAST_DUE_1ST_VERSION": {
+        "n": 1670214,
+        "missing_pct": 0.40298129461254667,
+        "min": -2801.0,
+        "max": 365243.0,
+        "n_sentinel": 93864,
+        "sentinel_pct": 0.09413237139083527,
+        "n_positive_excl_sentinel": 224392,
+        "positive_pct_excl_sentinel": 0.22503357071009447
+      },
+      "DAYS_LAST_DUE": {
+        "n": 1670214,
+        "missing_pct": 0.40298129461254667,
+        "min": -2889.0,
+        "max": 365243.0,
+        "n_sentinel": 211221,
+        "sentinel_pct": 0.21182491282646826,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      },
+      "DAYS_TERMINATION": {
+        "n": 1670214,
+        "missing_pct": 0.40298129461254667,
+        "min": -2874.0,
+        "max": 365243.0,
+        "n_sentinel": 225913,
+        "sentinel_pct": 0.22655891947943588,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      }
+    },
+    "installments_payments": {
+      "DAYS_INSTALMENT": {
+        "n": 13605401,
+        "missing_pct": 0.0,
+        "min": -2922.0,
+        "max": -1.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      },
+      "DAYS_ENTRY_PAYMENT": {
+        "n": 13605401,
+        "missing_pct": 0.00021351814621266952,
+        "min": -4921.0,
+        "max": -1.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      }
+    },
+    "pos_cash_balance": {
+      "MONTHS_BALANCE": {
+        "n": 10001358,
+        "missing_pct": 0.0,
+        "min": -96.0,
+        "max": -1.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      }
+    },
+    "credit_card_balance": {
+      "MONTHS_BALANCE": {
+        "n": 3840312,
+        "missing_pct": 0.0,
+        "min": -96.0,
+        "max": -1.0,
+        "n_sentinel": 0,
+        "sentinel_pct": 0.0,
+        "n_positive_excl_sentinel": 0,
+        "positive_pct_excl_sentinel": 0.0
+      }
+    }
+  },
+  "policy": {
+    "application.DAYS_BIRTH": {
+      "verdict": "SAFE",
+      "reason": "Age at application. Always negative; nothing to know later."
+    },
+    "application.DAYS_EMPLOYED": {
+      "verdict": "SENTINEL",
+      "reason": "365243 marks a pensioner-heavy group (99.98% pensioners in EDA). Must become NaN before arithmetic; FLAG_EMP_PHONE already flags it."
+    },
+    "application.DAYS_REGISTRATION": {
+      "verdict": "SAFE",
+      "reason": "Registration change date, historical."
+    },
+    "application.DAYS_ID_PUBLISH": {
+      "verdict": "SAFE",
+      "reason": "Identity document issue date, historical."
+    },
+    "application.DAYS_LAST_PHONE_CHANGE": {
+      "verdict": "SAFE",
+      "reason": "Historical event before application."
+    },
+    "application.OWN_CAR_AGE": {
+      "verdict": "SAFE",
+      "reason": "Age of car in years, not a relative date."
+    },
+    "bureau.DAYS_CREDIT": {
+      "verdict": "SAFE",
+      "reason": "Days before the current application that the bureau credit was applied for."
+    },
+    "bureau.DAYS_CREDIT_ENDDATE": {
+      "verdict": "SAFE_SCHEDULED",
+      "reason": "Remaining duration of the bureau credit AT application time. Positive means it is scheduled to end in the future - a contractual term agreed before the application, not an outcome observed after it."
+    },
+    "bureau.DAYS_ENDDATE_FACT": {
+      "verdict": "SAFE",
+      "reason": "Days since the bureau credit actually ended, populated only for closed credits. Should never be positive."
+    },
+    "bureau.DAYS_CREDIT_UPDATE": {
+      "verdict": "FILTER",
+      "reason": "Days before the current application that the last bureau refresh arrived. Positive values mean the refresh landed AFTER the application and cannot have been known at decision time."
+    },
+    "bureau.CREDIT_DAY_OVERDUE": {
+      "verdict": "SAFE",
+      "reason": "Days overdue at application time; a duration, not a relative date."
+    },
+    "previous_application.DAYS_DECISION": {
+      "verdict": "SAFE",
+      "reason": "Decision date of the previous application, relative to the current one."
+    },
+    "previous_application.DAYS_FIRST_DRAWING": {
+      "verdict": "SENTINEL",
+      "reason": "Carries 365243."
+    },
+    "previous_application.DAYS_FIRST_DUE": {
+      "verdict": "SENTINEL",
+      "reason": "Carries 365243."
+    },
+    "previous_application.DAYS_LAST_DUE_1ST_VERSION": {
+      "verdict": "SENTINEL",
+      "reason": "Originally scheduled final due date; carries 365243. Schedule, not outcome."
+    },
+    "previous_application.DAYS_LAST_DUE": {
+      "verdict": "SENTINEL",
+      "reason": "Carries 365243."
+    },
+    "previous_application.DAYS_TERMINATION": {
+      "verdict": "SENTINEL",
+      "reason": "Expected termination of the previous contract; carries 365243. Positive values are scheduled, not observed."
+    },
+    "installments_payments.DAYS_INSTALMENT": {
+      "verdict": "SAFE_SCHEDULED",
+      "reason": "When the installment was scheduled to be paid. A future-dated schedule is known at application time."
+    },
+    "installments_payments.DAYS_ENTRY_PAYMENT": {
+      "verdict": "FILTER",
+      "reason": "When the payment was ACTUALLY made. A positive value is a payment observed after the application and is genuine future information."
+    },
+    "pos_cash_balance.MONTHS_BALANCE": {
+      "verdict": "FILTER",
+      "reason": "Month of the balance snapshot relative to application. Positive means a snapshot taken after the application."
+    },
+    "credit_card_balance.MONTHS_BALANCE": {
+      "verdict": "FILTER",
+      "reason": "Month of the balance snapshot relative to application. Positive means a snapshot taken after the application."
+    },
+    "bureau_balance.MONTHS_BALANCE": {
+      "verdict": "FILTER",
+      "reason": "Month of the bureau balance snapshot relative to application."
+    }
+  },
+  "verdicts": [
+    {
+      "table": "application_train",
+      "column": "OWN_CAR_AGE",
+      "verdict": "SAFE",
+      "min": 0.0,
+      "max": 91.0,
+      "missing_pct": 0.6599081008484249,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 0.9795949589795567,
+      "n_post_application": 102448,
+      "reason": "Age of car in years, not a relative date."
+    },
+    {
+      "table": "bureau",
+      "column": "DAYS_CREDIT_ENDDATE",
+      "verdict": "SAFE_SCHEDULED",
+      "min": -42060.0,
+      "max": 31199.0,
+      "missing_pct": 0.06149573416420613,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 0.3740842709707457,
+      "n_post_application": 602603,
+      "reason": "Remaining duration of the bureau credit AT application time. Positive means it is scheduled to end in the future - a contractual term agreed before the application, not an outcome observed after it."
+    },
+    {
+      "table": "previous_application",
+      "column": "DAYS_LAST_DUE_1ST_VERSION",
+      "verdict": "SENTINEL",
+      "min": -2801.0,
+      "max": 365243.0,
+      "missing_pct": 0.40298129461254667,
+      "sentinel_pct": 0.09413237139083527,
+      "post_application_pct": 0.22503357071009447,
+      "n_post_application": 224392,
+      "reason": "Originally scheduled final due date; carries 365243. Schedule, not outcome."
+    },
+    {
+      "table": "bureau",
+      "column": "CREDIT_DAY_OVERDUE",
+      "verdict": "SAFE",
+      "min": 0.0,
+      "max": 2792.0,
+      "missing_pct": 0.0,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 0.0024568464275809996,
+      "n_post_application": 4217,
+      "reason": "Days overdue at application time; a duration, not a relative date."
+    },
+    {
+      "table": "bureau",
+      "column": "DAYS_CREDIT_UPDATE",
+      "verdict": "FILTER",
+      "min": -41947.0,
+      "max": 372.0,
+      "missing_pct": 0.0,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 9.904289606088924e-06,
+      "n_post_application": 17,
+      "reason": "Days before the current application that the last bureau refresh arrived. Positive values mean the refresh landed AFTER the application and cannot have been known at decision time."
+    },
+    {
+      "table": "application_train",
+      "column": "DAYS_BIRTH",
+      "verdict": "SAFE",
+      "min": -25229.0,
+      "max": -7489.0,
+      "missing_pct": 0.0,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "Age at application. Always negative; nothing to know later."
+    },
+    {
+      "table": "application_train",
+      "column": "DAYS_EMPLOYED",
+      "verdict": "SENTINEL",
+      "min": -17912.0,
+      "max": 365243.0,
+      "missing_pct": 0.0,
+      "sentinel_pct": 0.18007160719453938,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "365243 marks a pensioner-heavy group (99.98% pensioners in EDA). Must become NaN before arithmetic; FLAG_EMP_PHONE already flags it."
+    },
+    {
+      "table": "application_train",
+      "column": "DAYS_REGISTRATION",
+      "verdict": "SAFE",
+      "min": -24672.0,
+      "max": 0.0,
+      "missing_pct": 0.0,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "Registration change date, historical."
+    },
+    {
+      "table": "application_train",
+      "column": "DAYS_ID_PUBLISH",
+      "verdict": "SAFE",
+      "min": -7197.0,
+      "max": 0.0,
+      "missing_pct": 0.0,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "Identity document issue date, historical."
+    },
+    {
+      "table": "application_train",
+      "column": "DAYS_LAST_PHONE_CHANGE",
+      "verdict": "SAFE",
+      "min": -4292.0,
+      "max": 0.0,
+      "missing_pct": 3.2519161916159095e-06,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "Historical event before application."
+    },
+    {
+      "table": "bureau",
+      "column": "DAYS_CREDIT",
+      "verdict": "SAFE",
+      "min": -2922.0,
+      "max": 0.0,
+      "missing_pct": 0.0,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "Days before the current application that the bureau credit was applied for."
+    },
+    {
+      "table": "bureau",
+      "column": "DAYS_ENDDATE_FACT",
+      "verdict": "SAFE",
+      "min": -42023.0,
+      "max": 0.0,
+      "missing_pct": 0.36916957775100384,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "Days since the bureau credit actually ended, populated only for closed credits. Should never be positive."
+    },
+    {
+      "table": "bureau_balance",
+      "column": "MONTHS_BALANCE",
+      "verdict": "FILTER",
+      "min": -96.0,
+      "max": 0.0,
+      "missing_pct": 0.0,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "Month of the bureau balance snapshot relative to application."
+    },
+    {
+      "table": "credit_card_balance",
+      "column": "MONTHS_BALANCE",
+      "verdict": "FILTER",
+      "min": -96.0,
+      "max": -1.0,
+      "missing_pct": 0.0,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "Month of the balance snapshot relative to application. Positive means a snapshot taken after the application."
+    },
+    {
+      "table": "installments_payments",
+      "column": "DAYS_INSTALMENT",
+      "verdict": "SAFE_SCHEDULED",
+      "min": -2922.0,
+      "max": -1.0,
+      "missing_pct": 0.0,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "When the installment was scheduled to be paid. A future-dated schedule is known at application time."
+    },
+    {
+      "table": "installments_payments",
+      "column": "DAYS_ENTRY_PAYMENT",
+      "verdict": "FILTER",
+      "min": -4921.0,
+      "max": -1.0,
+      "missing_pct": 0.00021351814621266952,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "When the payment was ACTUALLY made. A positive value is a payment observed after the application and is genuine future information."
+    },
+    {
+      "table": "pos_cash_balance",
+      "column": "MONTHS_BALANCE",
+      "verdict": "FILTER",
+      "min": -96.0,
+      "max": -1.0,
+      "missing_pct": 0.0,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "Month of the balance snapshot relative to application. Positive means a snapshot taken after the application."
+    },
+    {
+      "table": "previous_application",
+      "column": "DAYS_DECISION",
+      "verdict": "SAFE",
+      "min": -2922.0,
+      "max": -1.0,
+      "missing_pct": 0.0,
+      "sentinel_pct": 0.0,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "Decision date of the previous application, relative to the current one."
+    },
+    {
+      "table": "previous_application",
+      "column": "DAYS_FIRST_DRAWING",
+      "verdict": "SENTINEL",
+      "min": -2922.0,
+      "max": 365243.0,
+      "missing_pct": 0.40298129461254667,
+      "sentinel_pct": 0.9371157169089073,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "Carries 365243."
+    },
+    {
+      "table": "previous_application",
+      "column": "DAYS_FIRST_DUE",
+      "verdict": "SENTINEL",
+      "min": -2892.0,
+      "max": 365243.0,
+      "missing_pct": 0.40298129461254667,
+      "sentinel_pct": 0.040761210210309595,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "Carries 365243."
+    },
+    {
+      "table": "previous_application",
+      "column": "DAYS_LAST_DUE",
+      "verdict": "SENTINEL",
+      "min": -2889.0,
+      "max": 365243.0,
+      "missing_pct": 0.40298129461254667,
+      "sentinel_pct": 0.21182491282646826,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "Carries 365243."
+    },
+    {
+      "table": "previous_application",
+      "column": "DAYS_TERMINATION",
+      "verdict": "SENTINEL",
+      "min": -2874.0,
+      "max": 365243.0,
+      "missing_pct": 0.40298129461254667,
+      "sentinel_pct": 0.22655891947943588,
+      "post_application_pct": 0.0,
+      "n_post_application": 0,
+      "reason": "Expected termination of the previous contract; carries 365243. Positive values are scheduled, not observed."
+    }
+  ],
+  "_provenance": {
+    "timestamp_utc": "2026-08-15T18:09:27+00:00",
+    "git_revision": "unknown",
+    "python_version": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "packages": {
+      "numpy": "2.4.0",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "shap": "0.52.0",
+      "pyarrow": "25.0.1",
+      "fastapi": "0.141.1",
+      "pydantic": "2.13.4",
+      "joblib": "1.5.3"
+    }
+  }
+}

@@ -1,0 +1,6659 @@
+{
+  "application_train": {
+    "path": "D:\\ml-data\\home-credit-default-risk\\raw\\application_train.csv",
+    "file_size_mb": 158.4371280670166,
+    "n_rows": 307511,
+    "n_columns": 122,
+    "n_chunks_read": 1,
+    "columns": {
+      "SK_ID_CURR": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 100002.0,
+        "max": 456255.0,
+        "mean": 278180.51857657125,
+        "std": 102790.00821577088,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "TARGET": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 282686,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.08072881945686496,
+        "std": 0.2724182027067315,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "NAME_CONTRACT_TYPE": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 2,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Cash loans",
+            "count": 278232,
+            "pct": 0.9047871458256778
+          },
+          {
+            "value": "Revolving loans",
+            "count": 29279,
+            "pct": 0.09521285417432222
+          }
+        ]
+      },
+      "CODE_GENDER": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 3,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "F",
+            "count": 202448,
+            "pct": 0.6583439291602576
+          },
+          {
+            "value": "M",
+            "count": 105059,
+            "pct": 0.34164306317497584
+          },
+          {
+            "value": "XNA",
+            "count": 4,
+            "pct": 1.3007664766463638e-05
+          }
+        ]
+      },
+      "FLAG_OWN_CAR": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 2,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "N",
+            "count": 202924,
+            "pct": 0.6598918412674668
+          },
+          {
+            "value": "Y",
+            "count": 104587,
+            "pct": 0.34010815873253314
+          }
+        ]
+      },
+      "FLAG_OWN_REALTY": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 2,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Y",
+            "count": 213312,
+            "pct": 0.6936727466659729
+          },
+          {
+            "value": "N",
+            "count": 94199,
+            "pct": 0.30632725333402705
+          }
+        ]
+      },
+      "CNT_CHILDREN": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 215371,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 19.0,
+        "mean": 0.4170517477423572,
+        "std": 0.7221202102975595,
+        "n_distinct": 15,
+        "high_cardinality": false
+      },
+      "AMT_INCOME_TOTAL": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 25650.0,
+        "max": 117000000.0,
+        "mean": 168797.91929706885,
+        "std": 237122.76072621343,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_CREDIT": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 45000.0,
+        "max": 4050000.0,
+        "mean": 599025.9997057016,
+        "std": 402490.1225621855,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_ANNUITY": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 12,
+        "missing_pct": 3.9022994299390916e-05,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 1615.5,
+        "max": 258025.5,
+        "mean": 27108.573909183444,
+        "std": 14493.713747969989,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_GOODS_PRICE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 278,
+        "missing_pct": 0.0009040327012692228,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 40500.0,
+        "max": 4050000.0,
+        "mean": 538396.2074288895,
+        "std": 369445.85929155693,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "NAME_TYPE_SUITE": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 1292,
+        "missing_pct": 0.004201475719567756,
+        "n_distinct": 7,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Unaccompanied",
+            "count": 248526,
+            "pct": 0.8081857234375356
+          },
+          {
+            "value": "Family",
+            "count": 40149,
+            "pct": 0.13056118317718715
+          },
+          {
+            "value": "Spouse, partner",
+            "count": 11370,
+            "pct": 0.03697428709867289
+          },
+          {
+            "value": "Children",
+            "count": 3267,
+            "pct": 0.010624010198009176
+          },
+          {
+            "value": "Other_B",
+            "count": 1770,
+            "pct": 0.0057558916591601604
+          },
+          {
+            "value": "Other_A",
+            "count": 866,
+            "pct": 0.002816159421939378
+          },
+          {
+            "value": "Group of people",
+            "count": 271,
+            "pct": 0.0008812692879279115
+          }
+        ]
+      },
+      "NAME_INCOME_TYPE": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 8,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Working",
+            "count": 158774,
+            "pct": 0.5163197414076245
+          },
+          {
+            "value": "Commercial associate",
+            "count": 71617,
+            "pct": 0.2328924818949566
+          },
+          {
+            "value": "Pensioner",
+            "count": 55362,
+            "pct": 0.18003258420024
+          },
+          {
+            "value": "State servant",
+            "count": 21703,
+            "pct": 0.07057633710664009
+          },
+          {
+            "value": "Unemployed",
+            "count": 22,
+            "pct": 7.154215621555002e-05
+          },
+          {
+            "value": "Student",
+            "count": 18,
+            "pct": 5.8534491449086374e-05
+          },
+          {
+            "value": "Businessman",
+            "count": 10,
+            "pct": 3.2519161916159095e-05
+          },
+          {
+            "value": "Maternity leave",
+            "count": 5,
+            "pct": 1.6259580958079547e-05
+          }
+        ]
+      },
+      "NAME_EDUCATION_TYPE": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 5,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Secondary / secondary special",
+            "count": 218391,
+            "pct": 0.7101892290031901
+          },
+          {
+            "value": "Higher education",
+            "count": 74863,
+            "pct": 0.24344820185294186
+          },
+          {
+            "value": "Incomplete higher",
+            "count": 10277,
+            "pct": 0.0334199427012367
+          },
+          {
+            "value": "Lower secondary",
+            "count": 3816,
+            "pct": 0.012409312187206312
+          },
+          {
+            "value": "Academic degree",
+            "count": 164,
+            "pct": 0.0005333142554250092
+          }
+        ]
+      },
+      "NAME_FAMILY_STATUS": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 6,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Married",
+            "count": 196432,
+            "pct": 0.6387804013514964
+          },
+          {
+            "value": "Single / not married",
+            "count": 45444,
+            "pct": 0.14778007941179339
+          },
+          {
+            "value": "Civil marriage",
+            "count": 29775,
+            "pct": 0.0968258046053637
+          },
+          {
+            "value": "Separated",
+            "count": 19770,
+            "pct": 0.06429038310824653
+          },
+          {
+            "value": "Widow",
+            "count": 16088,
+            "pct": 0.05231682769071676
+          },
+          {
+            "value": "Unknown",
+            "count": 2,
+            "pct": 6.503832383231819e-06
+          }
+        ]
+      },
+      "NAME_HOUSING_TYPE": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 6,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "House / apartment",
+            "count": 272868,
+            "pct": 0.8873438673738501
+          },
+          {
+            "value": "With parents",
+            "count": 14840,
+            "pct": 0.0482584362835801
+          },
+          {
+            "value": "Municipal apartment",
+            "count": 11183,
+            "pct": 0.03636617877084072
+          },
+          {
+            "value": "Rented apartment",
+            "count": 4881,
+            "pct": 0.015872602931277256
+          },
+          {
+            "value": "Office apartment",
+            "count": 2617,
+            "pct": 0.008510264673458836
+          },
+          {
+            "value": "Co-op apartment",
+            "count": 1122,
+            "pct": 0.0036486499669930506
+          }
+        ]
+      },
+      "REGION_POPULATION_RELATIVE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 0.0002899999963119626,
+        "max": 0.07250799983739853,
+        "mean": 0.02086811205939218,
+        "std": 0.013831257693917185,
+        "n_distinct": 81,
+        "high_cardinality": false
+      },
+      "DAYS_BIRTH": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 307511,
+        "min": -25229.0,
+        "max": -7489.0,
+        "mean": -16036.995066843137,
+        "std": 4363.981536117147,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "DAYS_EMPLOYED": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 2,
+        "negatives": 252135,
+        "min": -17912.0,
+        "max": 365243.0,
+        "mean": 63815.04590404896,
+        "std": 141275.53681006416,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "DAYS_REGISTRATION": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 80,
+        "negatives": 307431,
+        "min": -24672.0,
+        "max": 0.0,
+        "mean": -4986.120327539477,
+        "std": 3522.8805928944225,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "DAYS_ID_PUBLISH": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 16,
+        "negatives": 307495,
+        "min": -7197.0,
+        "max": 0.0,
+        "mean": -2994.2023732484367,
+        "std": 1509.4479646978987,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "OWN_CAR_AGE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 202929,
+        "missing_pct": 0.6599081008484249,
+        "infinite": 0,
+        "zeros": 2134,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 91.0,
+        "mean": 12.061090818687727,
+        "std": 11.944754474709265,
+        "n_distinct": 62,
+        "high_cardinality": false
+      },
+      "FLAG_MOBIL": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 1,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.9999967480838083,
+        "std": 0.0018033040832523657,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_EMP_PHONE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 55386,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.8198893698111612,
+        "std": 0.38427957411475583,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_WORK_PHONE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 246203,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.1993684778755882,
+        "std": 0.39952557853679316,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_CONT_MOBILE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 574,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.9981334001060125,
+        "std": 0.043163823959691615,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_PHONE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 221080,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.28106636835755466,
+        "std": 0.4495198159545918,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_EMAIL": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 290069,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0567199222141647,
+        "std": 0.23130666362684799,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "OCCUPATION_TYPE": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 96391,
+        "missing_pct": 0.31345545362604915,
+        "n_distinct": 18,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Laborers",
+            "count": 55186,
+            "pct": 0.1794602469505156
+          },
+          {
+            "value": "Sales staff",
+            "count": 32102,
+            "pct": 0.10439301358325394
+          },
+          {
+            "value": "Core staff",
+            "count": 27570,
+            "pct": 0.08965532940285063
+          },
+          {
+            "value": "Managers",
+            "count": 21371,
+            "pct": 0.0694967009310236
+          },
+          {
+            "value": "Drivers",
+            "count": 18603,
+            "pct": 0.06049539691263077
+          },
+          {
+            "value": "High skill tech staff",
+            "count": 11380,
+            "pct": 0.037006806260589054
+          },
+          {
+            "value": "Accountants",
+            "count": 9813,
+            "pct": 0.031911053588326924
+          },
+          {
+            "value": "Medicine staff",
+            "count": 8537,
+            "pct": 0.02776160852782502
+          },
+          {
+            "value": "Security staff",
+            "count": 6721,
+            "pct": 0.02185612872385053
+          },
+          {
+            "value": "Cooking staff",
+            "count": 5946,
+            "pct": 0.019335893675348197
+          },
+          {
+            "value": "Cleaning staff",
+            "count": 4653,
+            "pct": 0.015131166039588828
+          },
+          {
+            "value": "Private service staff",
+            "count": 2652,
+            "pct": 0.008624081740165393
+          },
+          {
+            "value": "Low-skill Laborers",
+            "count": 2093,
+            "pct": 0.006806260589052099
+          },
+          {
+            "value": "Waiters/barmen staff",
+            "count": 1348,
+            "pct": 0.0043835830262982465
+          },
+          {
+            "value": "Secretaries",
+            "count": 1305,
+            "pct": 0.004243750630058762
+          }
+        ]
+      },
+      "CNT_FAM_MEMBERS": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 2,
+        "missing_pct": 6.503832383231819e-06,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 1.0,
+        "max": 20.0,
+        "mean": 2.152665450442101,
+        "std": 0.9106800884383931,
+        "n_distinct": 17,
+        "high_cardinality": false
+      },
+      "REGION_RATING_CLIENT": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 1.0,
+        "max": 3.0,
+        "mean": 2.0524631639193394,
+        "std": 0.5090330751472119,
+        "n_distinct": 3,
+        "high_cardinality": false
+      },
+      "REGION_RATING_CLIENT_W_CITY": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 1.0,
+        "max": 3.0,
+        "mean": 2.031520823645333,
+        "std": 0.5027362154847562,
+        "n_distinct": 3,
+        "high_cardinality": false
+      },
+      "WEEKDAY_APPR_PROCESS_START": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 7,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "TUESDAY",
+            "count": 53901,
+            "pct": 0.17528153464428914
+          },
+          {
+            "value": "WEDNESDAY",
+            "count": 51934,
+            "pct": 0.16888501549538065
+          },
+          {
+            "value": "MONDAY",
+            "count": 50714,
+            "pct": 0.16491767774160923
+          },
+          {
+            "value": "THURSDAY",
+            "count": 50591,
+            "pct": 0.1645176920500405
+          },
+          {
+            "value": "FRIDAY",
+            "count": 50338,
+            "pct": 0.16369495725356167
+          },
+          {
+            "value": "SATURDAY",
+            "count": 33852,
+            "pct": 0.11008386691858177
+          },
+          {
+            "value": "SUNDAY",
+            "count": 16181,
+            "pct": 0.052619255896537036
+          }
+        ]
+      },
+      "HOUR_APPR_PROCESS_START": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 40,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 23.0,
+        "mean": 12.063418869568894,
+        "std": 3.26582694532716,
+        "n_distinct": 24,
+        "high_cardinality": false
+      },
+      "REG_REGION_NOT_LIVE_REGION": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 302854,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.015144173704355291,
+        "std": 0.12212627770945779,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "REG_REGION_NOT_WORK_REGION": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 291899,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.05076891558350758,
+        "std": 0.2195254718568719,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "LIVE_REGION_NOT_WORK_REGION": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 295008,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.04065870814377372,
+        "std": 0.19749829770368438,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "REG_CITY_NOT_LIVE_CITY": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 283472,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.07817281333025486,
+        "std": 0.2684433358947247,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "REG_CITY_NOT_WORK_CITY": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 236644,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.23045354475124466,
+        "std": 0.4211231511836303,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "LIVE_CITY_NOT_WORK_CITY": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 252296,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.17955455252007246,
+        "std": 0.38381599131535543,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "ORGANIZATION_TYPE": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 58,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Business Entity Type 3",
+            "count": 67992,
+            "pct": 0.22110428570034893
+          },
+          {
+            "value": "XNA",
+            "count": 55374,
+            "pct": 0.18007160719453938
+          },
+          {
+            "value": "Self-employed",
+            "count": 38412,
+            "pct": 0.12491260475235032
+          },
+          {
+            "value": "Other",
+            "count": 16683,
+            "pct": 0.05425171782472822
+          },
+          {
+            "value": "Medicine",
+            "count": 11193,
+            "pct": 0.03639869793275688
+          },
+          {
+            "value": "Business Entity Type 2",
+            "count": 10553,
+            "pct": 0.034317471570122694
+          },
+          {
+            "value": "Government",
+            "count": 10404,
+            "pct": 0.03383293605757193
+          },
+          {
+            "value": "School",
+            "count": 8893,
+            "pct": 0.028919290692040286
+          },
+          {
+            "value": "Trade: type 7",
+            "count": 7831,
+            "pct": 0.02546575569654419
+          },
+          {
+            "value": "Kindergarten",
+            "count": 6880,
+            "pct": 0.02237318339831746
+          },
+          {
+            "value": "Construction",
+            "count": 6721,
+            "pct": 0.02185612872385053
+          },
+          {
+            "value": "Business Entity Type 1",
+            "count": 5984,
+            "pct": 0.019459466490629605
+          },
+          {
+            "value": "Transport: type 4",
+            "count": 5398,
+            "pct": 0.01755384360234268
+          },
+          {
+            "value": "Trade: type 3",
+            "count": 3492,
+            "pct": 0.011355691341122756
+          },
+          {
+            "value": "Industry: type 9",
+            "count": 3368,
+            "pct": 0.010952453733362384
+          }
+        ]
+      },
+      "EXT_SOURCE_1": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 173378,
+        "missing_pct": 0.5638107254699832,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 0.014568132348358631,
+        "max": 0.9626927971839905,
+        "mean": 0.502129805662916,
+        "std": 0.2110614625539528,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "EXT_SOURCE_2": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 660,
+        "missing_pct": 0.0021462646864665006,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 8.173616805606798e-08,
+        "max": 0.8549996614456177,
+        "mean": 0.5143926741973739,
+        "std": 0.19105984356424552,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "EXT_SOURCE_3": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 60965,
+        "missing_pct": 0.19825307062186392,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 0.0005272652488201857,
+        "max": 0.8960095643997192,
+        "mean": 0.5108529060081933,
+        "std": 0.1948439691370995,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "APARTMENTS_AVG": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 156061,
+        "missing_pct": 0.5074972927797705,
+        "infinite": 0,
+        "zeros": 751,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.11744049925326049,
+        "std": 0.1082399337987529,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "BASEMENTAREA_AVG": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 179943,
+        "missing_pct": 0.5851595552679416,
+        "infinite": 0,
+        "zeros": 14745,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.08844221906453871,
+        "std": 0.08243783552948544,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "YEARS_BEGINEXPLUATATION_AVG": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 150007,
+        "missing_pct": 0.48781019215572774,
+        "infinite": 0,
+        "zeros": 514,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.9777348580790796,
+        "std": 0.059223126377081464,
+        "n_distinct": 285,
+        "high_cardinality": false
+      },
+      "YEARS_BUILD_AVG": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 204488,
+        "missing_pct": 0.6649778381911542,
+        "infinite": 0,
+        "zeros": 102,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.75247143183397,
+        "std": 0.11327937774276763,
+        "n_distinct": 149,
+        "high_cardinality": false
+      },
+      "COMMONAREA_AVG": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 214865,
+        "missing_pct": 0.6987229725115525,
+        "infinite": 0,
+        "zeros": 8442,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.044620715479023534,
+        "std": 0.07603533477106336,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "ELEVATORS_AVG": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 163891,
+        "missing_pct": 0.532959796560123,
+        "infinite": 0,
+        "zeros": 85718,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.07894151172717377,
+        "std": 0.1345755322469028,
+        "n_distinct": 257,
+        "high_cardinality": false
+      },
+      "ENTRANCES_AVG": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 154828,
+        "missing_pct": 0.503487680115508,
+        "infinite": 0,
+        "zeros": 323,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.14972466872796605,
+        "std": 0.10004879387196527,
+        "n_distinct": 285,
+        "high_cardinality": false
+      },
+      "FLOORSMAX_AVG": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 153020,
+        "missing_pct": 0.4976082156410665,
+        "infinite": 0,
+        "zeros": 2938,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.22628190834398332,
+        "std": 0.14464022951718764,
+        "n_distinct": 403,
+        "high_cardinality": false
+      },
+      "FLOORSMIN_AVG": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 208642,
+        "missing_pct": 0.6784862980511266,
+        "infinite": 0,
+        "zeros": 2320,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.23189349946453633,
+        "std": 0.1613794725902342,
+        "n_distinct": 305,
+        "high_cardinality": false
+      },
+      "LANDAREA_AVG": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 182590,
+        "missing_pct": 0.5937673774271489,
+        "infinite": 0,
+        "zeros": 15600,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.06633318422021674,
+        "std": 0.08118331577259259,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "LIVINGAPARTMENTS_AVG": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 210199,
+        "missing_pct": 0.6835495315614726,
+        "infinite": 0,
+        "zeros": 418,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.10077477500413688,
+        "std": 0.09257565847115913,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "LIVINGAREA_AVG": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 154350,
+        "missing_pct": 0.5019332641759157,
+        "infinite": 0,
+        "zeros": 284,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.10739901939223279,
+        "std": 0.11056416225473281,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "NONLIVINGAPARTMENTS_AVG": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 213514,
+        "missing_pct": 0.6943296337366793,
+        "infinite": 0,
+        "zeros": 54549,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.008808672605968768,
+        "std": 0.04773140809749967,
+        "n_distinct": 386,
+        "high_cardinality": false
+      },
+      "NONLIVINGAREA_AVG": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 169682,
+        "missing_pct": 0.5517916432257708,
+        "infinite": 0,
+        "zeros": 58735,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.028357757095964723,
+        "std": 0.06952293115068607,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "APARTMENTS_MODE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 156061,
+        "missing_pct": 0.5074972927797705,
+        "infinite": 0,
+        "zeros": 976,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.11423100656864672,
+        "std": 0.10793568262537699,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "BASEMENTAREA_MODE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 179943,
+        "missing_pct": 0.5851595552679416,
+        "infinite": 0,
+        "zeros": 16598,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.08754321228436306,
+        "std": 0.0843068444928099,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "YEARS_BEGINEXPLUATATION_MODE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 150007,
+        "missing_pct": 0.48781019215572774,
+        "infinite": 0,
+        "zeros": 142,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.9770653727001282,
+        "std": 0.0645752321262054,
+        "n_distinct": 221,
+        "high_cardinality": false
+      },
+      "YEARS_BUILD_MODE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 204488,
+        "missing_pct": 0.6649778381911542,
+        "infinite": 0,
+        "zeros": 103,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.7596373218148141,
+        "std": 0.11011049376606159,
+        "n_distinct": 154,
+        "high_cardinality": false
+      },
+      "COMMONAREA_MODE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 214865,
+        "missing_pct": 0.6987229725115525,
+        "infinite": 0,
+        "zeros": 9690,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.042553137779956014,
+        "std": 0.07444412074715809,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "ELEVATORS_MODE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 163891,
+        "missing_pct": 0.532959796560123,
+        "infinite": 0,
+        "zeros": 89498,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.07448973608985408,
+        "std": 0.1322556836490446,
+        "n_distinct": 26,
+        "high_cardinality": false
+      },
+      "ENTRANCES_MODE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 154828,
+        "missing_pct": 0.503487680115508,
+        "infinite": 0,
+        "zeros": 387,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.14519265716111757,
+        "std": 0.1009766582618933,
+        "n_distinct": 30,
+        "high_cardinality": false
+      },
+      "FLOORSMAX_MODE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 153020,
+        "missing_pct": 0.4976082156410665,
+        "infinite": 0,
+        "zeros": 3415,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.22231504882441855,
+        "std": 0.14370893942563337,
+        "n_distinct": 25,
+        "high_cardinality": false
+      },
+      "FLOORSMIN_MODE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 208642,
+        "missing_pct": 0.6784862980511266,
+        "infinite": 0,
+        "zeros": 2517,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.22805849146917984,
+        "std": 0.16115895632093102,
+        "n_distinct": 25,
+        "high_cardinality": false
+      },
+      "LANDAREA_MODE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 182590,
+        "missing_pct": 0.5937673774271489,
+        "infinite": 0,
+        "zeros": 17453,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0649576844813057,
+        "std": 0.08174995061293985,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "LIVINGAPARTMENTS_MODE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 210199,
+        "missing_pct": 0.6835495315614726,
+        "infinite": 0,
+        "zeros": 519,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.10564485696873749,
+        "std": 0.09787994369451641,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "LIVINGAREA_MODE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 154350,
+        "missing_pct": 0.5019332641759157,
+        "infinite": 0,
+        "zeros": 444,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.10597505048153387,
+        "std": 0.11184490072784559,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "NONLIVINGAPARTMENTS_MODE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 213514,
+        "missing_pct": 0.6943296337366793,
+        "infinite": 0,
+        "zeros": 59255,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.008076387496953701,
+        "std": 0.04627602006542097,
+        "n_distinct": 167,
+        "high_cardinality": false
+      },
+      "NONLIVINGAREA_MODE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 169682,
+        "missing_pct": 0.5517916432257708,
+        "infinite": 0,
+        "zeros": 67126,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.02702231970793353,
+        "std": 0.07025360417947708,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "APARTMENTS_MEDI": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 156061,
+        "missing_pct": 0.5074972927797705,
+        "infinite": 0,
+        "zeros": 771,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.11784992088798109,
+        "std": 0.10907554588326321,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "BASEMENTAREA_MEDI": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 179943,
+        "missing_pct": 0.5851595552679416,
+        "infinite": 0,
+        "zeros": 14991,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0879548546767594,
+        "std": 0.08217842731569613,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "YEARS_BEGINEXPLUATATION_MEDI": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 150007,
+        "missing_pct": 0.48781019215572774,
+        "infinite": 0,
+        "zeros": 548,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.9777522639723563,
+        "std": 0.05989712837927133,
+        "n_distinct": 245,
+        "high_cardinality": false
+      },
+      "YEARS_BUILD_MEDI": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 204488,
+        "missing_pct": 0.6649778381911542,
+        "infinite": 0,
+        "zeros": 101,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.755746273171897,
+        "std": 0.11206576673393015,
+        "n_distinct": 151,
+        "high_cardinality": false
+      },
+      "COMMONAREA_MEDI": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 214865,
+        "missing_pct": 0.6987229725115525,
+        "infinite": 0,
+        "zeros": 8691,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.04459510180579247,
+        "std": 0.07614385123640985,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "ELEVATORS_MEDI": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 163891,
+        "missing_pct": 0.532959796560123,
+        "infinite": 0,
+        "zeros": 87026,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.07807784365450393,
+        "std": 0.13446667916531793,
+        "n_distinct": 46,
+        "high_cardinality": false
+      },
+      "ENTRANCES_MEDI": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 154828,
+        "missing_pct": 0.503487680115508,
+        "infinite": 0,
+        "zeros": 329,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.14921277934088567,
+        "std": 0.10036806661140393,
+        "n_distinct": 46,
+        "high_cardinality": false
+      },
+      "FLOORSMAX_MEDI": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 153020,
+        "missing_pct": 0.4976082156410665,
+        "infinite": 0,
+        "zeros": 2995,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.22589659139276888,
+        "std": 0.14506655443984715,
+        "n_distinct": 49,
+        "high_cardinality": false
+      },
+      "FLOORSMIN_MEDI": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 208642,
+        "missing_pct": 0.6784862980511266,
+        "infinite": 0,
+        "zeros": 2351,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.23162493698864042,
+        "std": 0.1619327224194967,
+        "n_distinct": 47,
+        "high_cardinality": false
+      },
+      "LANDAREA_MEDI": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 182590,
+        "missing_pct": 0.5937673774271489,
+        "infinite": 0,
+        "zeros": 15919,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.06716874907742038,
+        "std": 0.08216668135060051,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "LIVINGAPARTMENTS_MEDI": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 210199,
+        "missing_pct": 0.6835495315614726,
+        "infinite": 0,
+        "zeros": 433,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.10195447329197832,
+        "std": 0.09364185153484943,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "LIVINGAREA_MEDI": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 154350,
+        "missing_pct": 0.5019332641759157,
+        "infinite": 0,
+        "zeros": 299,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.10860673607867649,
+        "std": 0.11225989211402737,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "NONLIVINGAPARTMENTS_MEDI": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 213514,
+        "missing_pct": 0.6943296337366793,
+        "infinite": 0,
+        "zeros": 56097,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.008651013290755993,
+        "std": 0.04741447573290047,
+        "n_distinct": 214,
+        "high_cardinality": false
+      },
+      "NONLIVINGAREA_MEDI": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 169682,
+        "missing_pct": 0.5517916432257708,
+        "infinite": 0,
+        "zeros": 60954,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.028235920623852915,
+        "std": 0.070166226980889,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "FONDKAPREMONT_MODE": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 210295,
+        "missing_pct": 0.6838617155158677,
+        "n_distinct": 4,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "reg oper account",
+            "count": 73830,
+            "pct": 0.2400889724270026
+          },
+          {
+            "value": "reg oper spec account",
+            "count": 12080,
+            "pct": 0.03928314759472019
+          },
+          {
+            "value": "not specified",
+            "count": 5687,
+            "pct": 0.01849364738171968
+          },
+          {
+            "value": "org spec account",
+            "count": 5619,
+            "pct": 0.018272517080689797
+          }
+        ]
+      },
+      "HOUSETYPE_MODE": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 154297,
+        "missing_pct": 0.50176091261776,
+        "n_distinct": 3,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "block of flats",
+            "count": 150503,
+            "pct": 0.4894231425867693
+          },
+          {
+            "value": "specific housing",
+            "count": 1499,
+            "pct": 0.004874622371232248
+          },
+          {
+            "value": "terraced house",
+            "count": 1212,
+            "pct": 0.003941322424238483
+          }
+        ]
+      },
+      "TOTALAREA_MODE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 148431,
+        "missing_pct": 0.4826851722377411,
+        "infinite": 0,
+        "zeros": 582,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.1025466627154636,
+        "std": 0.10746198632134674,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "WALLSMATERIAL_MODE": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 156341,
+        "missing_pct": 0.508407829313423,
+        "n_distinct": 7,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Panel",
+            "count": 66040,
+            "pct": 0.21475654529431468
+          },
+          {
+            "value": "Stone, brick",
+            "count": 64815,
+            "pct": 0.21077294795958518
+          },
+          {
+            "value": "Block",
+            "count": 9253,
+            "pct": 0.030089980521022013
+          },
+          {
+            "value": "Wooden",
+            "count": 5362,
+            "pct": 0.017436774619444508
+          },
+          {
+            "value": "Mixed",
+            "count": 2296,
+            "pct": 0.007466399575950129
+          },
+          {
+            "value": "Monolithic",
+            "count": 1779,
+            "pct": 0.005785158904884703
+          },
+          {
+            "value": "Others",
+            "count": 1625,
+            "pct": 0.005284363811375853
+          }
+        ]
+      },
+      "EMERGENCYSTATE_MODE": {
+        "kind": "categorical",
+        "count": 307511,
+        "missing": 145755,
+        "missing_pct": 0.47398304450897694,
+        "n_distinct": 2,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "No",
+            "count": 159428,
+            "pct": 0.5184464945969413
+          },
+          {
+            "value": "Yes",
+            "count": 2328,
+            "pct": 0.007570460894081837
+          }
+        ]
+      },
+      "OBS_30_CNT_SOCIAL_CIRCLE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 1021,
+        "missing_pct": 0.0033202064316398437,
+        "infinite": 0,
+        "zeros": 163910,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 348.0,
+        "mean": 1.4222454239942575,
+        "std": 2.4009848291937668,
+        "n_distinct": 33,
+        "high_cardinality": false
+      },
+      "DEF_30_CNT_SOCIAL_CIRCLE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 1021,
+        "missing_pct": 0.0033202064316398437,
+        "infinite": 0,
+        "zeros": 271324,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 34.0,
+        "mean": 0.1434206662533851,
+        "std": 0.4466977006484644,
+        "n_distinct": 10,
+        "high_cardinality": false
+      },
+      "OBS_60_CNT_SOCIAL_CIRCLE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 1021,
+        "missing_pct": 0.0033202064316398437,
+        "infinite": 0,
+        "zeros": 164666,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 344.0,
+        "mean": 1.4052921791901856,
+        "std": 2.379799469625481,
+        "n_distinct": 33,
+        "high_cardinality": false
+      },
+      "DEF_60_CNT_SOCIAL_CIRCLE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 1021,
+        "missing_pct": 0.0033202064316398437,
+        "infinite": 0,
+        "zeros": 280721,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 24.0,
+        "mean": 0.10004894123788705,
+        "std": 0.36229021294307767,
+        "n_distinct": 9,
+        "high_cardinality": false
+      },
+      "DAYS_LAST_PHONE_CHANGE": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 1,
+        "missing_pct": 3.2519161916159095e-06,
+        "infinite": 0,
+        "zeros": 37672,
+        "negatives": 269838,
+        "min": -4292.0,
+        "max": 0.0,
+        "mean": -962.8587883320868,
+        "std": 826.8071426792387,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "FLAG_DOCUMENT_2": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 307498,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 4.2274910491006824e-05,
+        "std": 0.00650177847384466,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_3": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 89171,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.7100233812774177,
+        "std": 0.4537512306504528,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_4": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 307486,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 8.129790479039775e-05,
+        "std": 0.009016168556602878,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_5": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 302863,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.015114906458630749,
+        "std": 0.12201002442987048,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_6": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 280433,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0880553866365756,
+        "std": 0.28337543210528815,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_7": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 307452,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.00019186305530533867,
+        "std": 0.013850135157223107,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_8": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 282487,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.08137595077899652,
+        "std": 0.27341160438761714,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_9": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 306313,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.00389579559755586,
+        "std": 0.06229460951172199,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_10": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 307504,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 2.276341334131137e-05,
+        "std": 0.0047710475965268275,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_11": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 306308,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.003912055178513939,
+        "std": 0.06242396176785162,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_12": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 307509,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 6.503832383231819e-06,
+        "std": 0.0025502529449833305,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_13": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 306427,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.003525077151711646,
+        "std": 0.059267621706848725,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_14": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 306608,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0029364803210291664,
+        "std": 0.05410967939614293,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_15": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 307139,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0012097128232811183,
+        "std": 0.0347598823094427,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_16": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 304458,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.009928100133003373,
+        "std": 0.09914400113346461,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_17": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 307429,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0002666571277125046,
+        "std": 0.016327462193762528,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_18": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 305011,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.008129790479039774,
+        "std": 0.08979809010110788,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_19": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 307328,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0005951006630657115,
+        "std": 0.024387425412833768,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_20": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 307355,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0005072989258920819,
+        "std": 0.022517583655709387,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_21": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 307408,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0003349473677364387,
+        "std": 0.01829850206976749,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "AMT_REQ_CREDIT_BUREAU_HOUR": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 41519,
+        "missing_pct": 0.13501630835970097,
+        "infinite": 0,
+        "zeros": 264366,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 4.0,
+        "mean": 0.006402448193930645,
+        "std": 0.08384897083144507,
+        "n_distinct": 5,
+        "high_cardinality": false
+      },
+      "AMT_REQ_CREDIT_BUREAU_DAY": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 41519,
+        "missing_pct": 0.13501630835970097,
+        "infinite": 0,
+        "zeros": 264503,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 9.0,
+        "mean": 0.0070002105326475985,
+        "std": 0.11075719812728387,
+        "n_distinct": 9,
+        "high_cardinality": false
+      },
+      "AMT_REQ_CREDIT_BUREAU_WEEK": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 41519,
+        "missing_pct": 0.13501630835970097,
+        "infinite": 0,
+        "zeros": 257456,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 8.0,
+        "mean": 0.0343619356973142,
+        "std": 0.204684491054884,
+        "n_distinct": 9,
+        "high_cardinality": false
+      },
+      "AMT_REQ_CREDIT_BUREAU_MON": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 41519,
+        "missing_pct": 0.13501630835970097,
+        "infinite": 0,
+        "zeros": 222233,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 27.0,
+        "mean": 0.26739526000781977,
+        "std": 0.9160006742901987,
+        "n_distinct": 24,
+        "high_cardinality": false
+      },
+      "AMT_REQ_CREDIT_BUREAU_QRT": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 41519,
+        "missing_pct": 0.13501630835970097,
+        "infinite": 0,
+        "zeros": 215417,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 261.0,
+        "mean": 0.26547414959848414,
+        "std": 0.7940541556886587,
+        "n_distinct": 11,
+        "high_cardinality": false
+      },
+      "AMT_REQ_CREDIT_BUREAU_YEAR": {
+        "kind": "numeric",
+        "count": 307511,
+        "missing": 41519,
+        "missing_pct": 0.13501630835970097,
+        "infinite": 0,
+        "zeros": 71801,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 25.0,
+        "mean": 1.899974435321363,
+        "std": 1.8692914843601731,
+        "n_distinct": 25,
+        "high_cardinality": false
+      }
+    }
+  },
+  "application_test": {
+    "path": "D:\\ml-data\\home-credit-default-risk\\raw\\application_test.csv",
+    "file_size_mb": 25.336886405944824,
+    "n_rows": 48744,
+    "n_columns": 121,
+    "n_chunks_read": 1,
+    "columns": {
+      "SK_ID_CURR": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 100001.0,
+        "max": 456250.0,
+        "mean": 277796.67634990974,
+        "std": 103168.4890113905,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "NAME_CONTRACT_TYPE": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 2,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Cash loans",
+            "count": 48305,
+            "pct": 0.9909937633349746
+          },
+          {
+            "value": "Revolving loans",
+            "count": 439,
+            "pct": 0.009006236665025438
+          }
+        ]
+      },
+      "CODE_GENDER": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 2,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "F",
+            "count": 32678,
+            "pct": 0.6704004595437387
+          },
+          {
+            "value": "M",
+            "count": 16066,
+            "pct": 0.3295995404562613
+          }
+        ]
+      },
+      "FLAG_OWN_CAR": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 2,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "N",
+            "count": 32311,
+            "pct": 0.6628713277531594
+          },
+          {
+            "value": "Y",
+            "count": 16433,
+            "pct": 0.3371286722468406
+          }
+        ]
+      },
+      "FLAG_OWN_REALTY": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 2,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Y",
+            "count": 33658,
+            "pct": 0.6905054981125882
+          },
+          {
+            "value": "N",
+            "count": 15086,
+            "pct": 0.3094945018874118
+          }
+        ]
+      },
+      "CNT_CHILDREN": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 34685,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 20.0,
+        "mean": 0.39705399638929917,
+        "std": 0.7090395580653855,
+        "n_distinct": 11,
+        "high_cardinality": false
+      },
+      "AMT_INCOME_TOTAL": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 26941.5,
+        "max": 4410000.0,
+        "mean": 178431.80585495138,
+        "std": 101521.55014525598,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_CREDIT": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 45000.0,
+        "max": 2245500.0,
+        "mean": 516740.43556129985,
+        "std": 365393.25603170577,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_ANNUITY": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 24,
+        "missing_pct": 0.0004923682914820286,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 2295.0,
+        "max": 180576.0,
+        "mean": 29426.240209359607,
+        "std": 16016.203942818607,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_GOODS_PRICE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 45000.0,
+        "max": 2245500.0,
+        "mean": 462618.84047267353,
+        "std": 336706.76115873473,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "NAME_TYPE_SUITE": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 911,
+        "missing_pct": 0.018689479730838666,
+        "n_distinct": 7,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Unaccompanied",
+            "count": 39727,
+            "pct": 0.8150131298211062
+          },
+          {
+            "value": "Family",
+            "count": 5881,
+            "pct": 0.12065074675857541
+          },
+          {
+            "value": "Spouse, partner",
+            "count": 1448,
+            "pct": 0.029706220252749056
+          },
+          {
+            "value": "Children",
+            "count": 408,
+            "pct": 0.008370260955194485
+          },
+          {
+            "value": "Other_B",
+            "count": 211,
+            "pct": 0.004328737895946168
+          },
+          {
+            "value": "Other_A",
+            "count": 109,
+            "pct": 0.0022361726571475463
+          },
+          {
+            "value": "Group of people",
+            "count": 49,
+            "pct": 0.001005251928442475
+          }
+        ]
+      },
+      "NAME_INCOME_TYPE": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 7,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Working",
+            "count": 24533,
+            "pct": 0.5033029706220252
+          },
+          {
+            "value": "Commercial associate",
+            "count": 11402,
+            "pct": 0.2339159691449204
+          },
+          {
+            "value": "Pensioner",
+            "count": 9273,
+            "pct": 0.19023879862136878
+          },
+          {
+            "value": "State servant",
+            "count": 3532,
+            "pct": 0.07246020022977187
+          },
+          {
+            "value": "Student",
+            "count": 2,
+            "pct": 4.103069095683571e-05
+          },
+          {
+            "value": "Businessman",
+            "count": 1,
+            "pct": 2.0515345478417856e-05
+          },
+          {
+            "value": "Unemployed",
+            "count": 1,
+            "pct": 2.0515345478417856e-05
+          }
+        ]
+      },
+      "NAME_EDUCATION_TYPE": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 5,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Secondary / secondary special",
+            "count": 33988,
+            "pct": 0.6972755621204662
+          },
+          {
+            "value": "Higher education",
+            "count": 12516,
+            "pct": 0.2567700640078779
+          },
+          {
+            "value": "Incomplete higher",
+            "count": 1724,
+            "pct": 0.03536845560479238
+          },
+          {
+            "value": "Lower secondary",
+            "count": 475,
+            "pct": 0.009744789102248482
+          },
+          {
+            "value": "Academic degree",
+            "count": 41,
+            "pct": 0.0008411291646151321
+          }
+        ]
+      },
+      "NAME_FAMILY_STATUS": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 5,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Married",
+            "count": 32283,
+            "pct": 0.6622968980797637
+          },
+          {
+            "value": "Single / not married",
+            "count": 7036,
+            "pct": 0.14434597078614803
+          },
+          {
+            "value": "Civil marriage",
+            "count": 4261,
+            "pct": 0.0874158870835385
+          },
+          {
+            "value": "Separated",
+            "count": 2955,
+            "pct": 0.06062284588872477
+          },
+          {
+            "value": "Widow",
+            "count": 2209,
+            "pct": 0.04531839816182504
+          }
+        ]
+      },
+      "NAME_HOUSING_TYPE": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 6,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "House / apartment",
+            "count": 43645,
+            "pct": 0.8953922534055474
+          },
+          {
+            "value": "With parents",
+            "count": 2234,
+            "pct": 0.04583128179878549
+          },
+          {
+            "value": "Municipal apartment",
+            "count": 1617,
+            "pct": 0.033173313638601674
+          },
+          {
+            "value": "Rented apartment",
+            "count": 718,
+            "pct": 0.014730018053504022
+          },
+          {
+            "value": "Office apartment",
+            "count": 407,
+            "pct": 0.008349745609716068
+          },
+          {
+            "value": "Co-op apartment",
+            "count": 123,
+            "pct": 0.002523387493845396
+          }
+        ]
+      },
+      "REGION_POPULATION_RELATIVE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 0.0002530000056140125,
+        "max": 0.07250799983739853,
+        "mean": 0.021225641093071113,
+        "std": 0.014428046554025284,
+        "n_distinct": 81,
+        "high_cardinality": false
+      },
+      "DAYS_BIRTH": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 48744,
+        "min": -25195.0,
+        "max": -7338.0,
+        "mean": -16068.084605284754,
+        "std": 4325.856019133596,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "DAYS_EMPLOYED": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 39470,
+        "min": -17463.0,
+        "max": 365243.0,
+        "mean": 67485.36632200886,
+        "std": 144347.0264486995,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "DAYS_REGISTRATION": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 13,
+        "negatives": 48731,
+        "min": -23722.0,
+        "max": 0.0,
+        "mean": -4967.652716231742,
+        "std": 3552.5755934049653,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "DAYS_ID_PUBLISH": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 5,
+        "negatives": 48739,
+        "min": -6348.0,
+        "max": 0.0,
+        "mean": -3051.712949286066,
+        "std": 1569.2606119838822,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "OWN_CAR_AGE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 32312,
+        "missing_pct": 0.6628918430986378,
+        "infinite": 0,
+        "zeros": 118,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 74.0,
+        "mean": 11.786027263875365,
+        "std": 11.462540255344408,
+        "n_distinct": 52,
+        "high_cardinality": false
+      },
+      "FLAG_MOBIL": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 1,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.9999794846545216,
+        "std": 0.004529340415444612,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_EMP_PHONE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 9275,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.8097201706876744,
+        "std": 0.39252186674018275,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_WORK_PHONE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 38766,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.20470211718365336,
+        "std": 0.4034837796048104,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_CONT_MOBILE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 78,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.9983998030526834,
+        "std": 0.039970443042909316,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_PHONE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 35918,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.26312982110618743,
+        "std": 0.44033228174960465,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_EMAIL": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 40816,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.16264565895289676,
+        "std": 0.36904206884402047,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "OCCUPATION_TYPE": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 15605,
+        "missing_pct": 0.32014196619071067,
+        "n_distinct": 18,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Laborers",
+            "count": 8655,
+            "pct": 0.17756031511570655
+          },
+          {
+            "value": "Sales staff",
+            "count": 5072,
+            "pct": 0.10405383226653536
+          },
+          {
+            "value": "Core staff",
+            "count": 4361,
+            "pct": 0.08946742163138027
+          },
+          {
+            "value": "Managers",
+            "count": 3574,
+            "pct": 0.07332184473986542
+          },
+          {
+            "value": "Drivers",
+            "count": 2773,
+            "pct": 0.056889053011652715
+          },
+          {
+            "value": "High skill tech staff",
+            "count": 1854,
+            "pct": 0.03803545051698671
+          },
+          {
+            "value": "Accountants",
+            "count": 1628,
+            "pct": 0.03339898243886427
+          },
+          {
+            "value": "Medicine staff",
+            "count": 1316,
+            "pct": 0.0269981946495979
+          },
+          {
+            "value": "Security staff",
+            "count": 915,
+            "pct": 0.018771541112752338
+          },
+          {
+            "value": "Cooking staff",
+            "count": 894,
+            "pct": 0.018340718857705565
+          },
+          {
+            "value": "Cleaning staff",
+            "count": 656,
+            "pct": 0.013458066633842114
+          },
+          {
+            "value": "Private service staff",
+            "count": 455,
+            "pct": 0.009334482192680125
+          },
+          {
+            "value": "Low-skill Laborers",
+            "count": 272,
+            "pct": 0.005580173970129657
+          },
+          {
+            "value": "Secretaries",
+            "count": 213,
+            "pct": 0.004369768586903003
+          },
+          {
+            "value": "Waiters/barmen staff",
+            "count": 178,
+            "pct": 0.0036517314951583783
+          }
+        ]
+      },
+      "CNT_FAM_MEMBERS": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 1.0,
+        "max": 21.0,
+        "mean": 2.1467667815526013,
+        "std": 0.8904137610931033,
+        "n_distinct": 12,
+        "high_cardinality": false
+      },
+      "REGION_RATING_CLIENT": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 1.0,
+        "max": 3.0,
+        "mean": 2.038158542589857,
+        "std": 0.5226885983953318,
+        "n_distinct": 3,
+        "high_cardinality": false
+      },
+      "REGION_RATING_CLIENT_W_CITY": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "min": -1.0,
+        "max": 3.0,
+        "mean": 2.0125964221237487,
+        "std": 0.5157988494341852,
+        "n_distinct": 4,
+        "high_cardinality": false
+      },
+      "WEEKDAY_APPR_PROCESS_START": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 7,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "TUESDAY",
+            "count": 9751,
+            "pct": 0.2000451337600525
+          },
+          {
+            "value": "WEDNESDAY",
+            "count": 8457,
+            "pct": 0.1734982767109798
+          },
+          {
+            "value": "THURSDAY",
+            "count": 8418,
+            "pct": 0.1726981782373215
+          },
+          {
+            "value": "MONDAY",
+            "count": 8406,
+            "pct": 0.1724519940915805
+          },
+          {
+            "value": "FRIDAY",
+            "count": 7250,
+            "pct": 0.14873625471852947
+          },
+          {
+            "value": "SATURDAY",
+            "count": 4603,
+            "pct": 0.09443213523715739
+          },
+          {
+            "value": "SUNDAY",
+            "count": 1859,
+            "pct": 0.03813802724437879
+          }
+        ]
+      },
+      "HOUR_APPR_PROCESS_START": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 8,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 23.0,
+        "mean": 12.007365009026753,
+        "std": 3.2781384120289165,
+        "n_distinct": 24,
+        "high_cardinality": false
+      },
+      "REG_REGION_NOT_LIVE_REGION": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 47826,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.01883308714918759,
+        "std": 0.13593528599160226,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "REG_REGION_NOT_WORK_REGION": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 46055,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.05516576399146562,
+        "std": 0.22830353145473578,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "LIVE_REGION_NOT_WORK_REGION": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 46695,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.04203594288527819,
+        "std": 0.20067117977184423,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "REG_CITY_NOT_LIVE_CITY": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 44968,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.07746594452650582,
+        "std": 0.26732933240690615,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "REG_CITY_NOT_WORK_CITY": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 37793,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.22466354833415395,
+        "std": 0.4173605616059826,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "LIVE_CITY_NOT_WORK_CITY": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 40252,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.17421631380272443,
+        "std": 0.37929538595626905,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "ORGANIZATION_TYPE": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 58,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Business Entity Type 3",
+            "count": 10840,
+            "pct": 0.22238634498604956
+          },
+          {
+            "value": "XNA",
+            "count": 9274,
+            "pct": 0.1902593139668472
+          },
+          {
+            "value": "Self-employed",
+            "count": 5920,
+            "pct": 0.1214508452322337
+          },
+          {
+            "value": "Other",
+            "count": 2707,
+            "pct": 0.05553504021007714
+          },
+          {
+            "value": "Medicine",
+            "count": 1716,
+            "pct": 0.03520433284096504
+          },
+          {
+            "value": "Government",
+            "count": 1508,
+            "pct": 0.030937140981454128
+          },
+          {
+            "value": "Business Entity Type 2",
+            "count": 1479,
+            "pct": 0.03034219596258001
+          },
+          {
+            "value": "Trade: type 7",
+            "count": 1303,
+            "pct": 0.026731495158378468
+          },
+          {
+            "value": "School",
+            "count": 1287,
+            "pct": 0.026403249630723782
+          },
+          {
+            "value": "Construction",
+            "count": 1039,
+            "pct": 0.021315443952076154
+          },
+          {
+            "value": "Kindergarten",
+            "count": 1038,
+            "pct": 0.021294928606597735
+          },
+          {
+            "value": "Business Entity Type 1",
+            "count": 887,
+            "pct": 0.01819711143935664
+          },
+          {
+            "value": "Transport: type 4",
+            "count": 884,
+            "pct": 0.018135565402921387
+          },
+          {
+            "value": "Trade: type 3",
+            "count": 578,
+            "pct": 0.01185786968652552
+          },
+          {
+            "value": "Military",
+            "count": 530,
+            "pct": 0.010873133103561463
+          }
+        ]
+      },
+      "EXT_SOURCE_1": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 20532,
+        "missing_pct": 0.42122107336287545,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 0.013457910157740116,
+        "max": 0.9391445517539978,
+        "mean": 0.5011798105638764,
+        "std": 0.20513867769790592,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "EXT_SOURCE_2": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 8,
+        "missing_pct": 0.00016412276382734285,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 8.097856152744498e-06,
+        "max": 0.8549996614456177,
+        "mean": 0.5180210757648929,
+        "std": 0.18127625714293852,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "EXT_SOURCE_3": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 8668,
+        "missing_pct": 0.177827014606926,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 0.0005272652488201857,
+        "max": 0.8825303316116333,
+        "mean": 0.5001056252621142,
+        "std": 0.18949563032418318,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "APARTMENTS_AVG": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 23887,
+        "missing_pct": 0.4900500574429673,
+        "infinite": 0,
+        "zeros": 121,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.12238773789744578,
+        "std": 0.11311011404595298,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "BASEMENTAREA_AVG": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 27641,
+        "missing_pct": 0.567064664368948,
+        "infinite": 0,
+        "zeros": 2241,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.09006548359997472,
+        "std": 0.08153438701955304,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "YEARS_BEGINEXPLUATATION_AVG": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 22856,
+        "missing_pct": 0.4688987362547185,
+        "infinite": 0,
+        "zeros": 58,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.9788281596426902,
+        "std": 0.04931702955549609,
+        "n_distinct": 175,
+        "high_cardinality": false
+      },
+      "YEARS_BUILD_AVG": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 31818,
+        "missing_pct": 0.6527572624322994,
+        "infinite": 0,
+        "zeros": 18,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.7511370903467198,
+        "std": 0.11318506450630578,
+        "n_distinct": 130,
+        "high_cardinality": false
+      },
+      "COMMONAREA_AVG": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 33495,
+        "missing_pct": 0.6871614967996061,
+        "infinite": 0,
+        "zeros": 1373,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.04762366064793961,
+        "std": 0.08286566788093576,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "ELEVATORS_AVG": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 25189,
+        "missing_pct": 0.5167610372558674,
+        "infinite": 0,
+        "zeros": 13467,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.08516829485240537,
+        "std": 0.13916138302289854,
+        "n_distinct": 181,
+        "high_cardinality": false
+      },
+      "ENTRANCES_AVG": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 23579,
+        "missing_pct": 0.48373133103561466,
+        "infinite": 0,
+        "zeros": 38,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.15177723687655073,
+        "std": 0.10066687906247694,
+        "n_distinct": 200,
+        "high_cardinality": false
+      },
+      "FLOORSMAX_AVG": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 23321,
+        "missing_pct": 0.47843837190218286,
+        "infinite": 0,
+        "zeros": 417,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.23370622000148372,
+        "std": 0.14735802711959178,
+        "n_distinct": 252,
+        "high_cardinality": false
+      },
+      "FLOORSMIN_AVG": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 32466,
+        "missing_pct": 0.6660512063023142,
+        "infinite": 0,
+        "zeros": 391,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.23842308531785464,
+        "std": 0.1649711062280523,
+        "n_distinct": 198,
+        "high_cardinality": false
+      },
+      "LANDAREA_AVG": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 28254,
+        "missing_pct": 0.5796405711472181,
+        "infinite": 0,
+        "zeros": 2656,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.06719209376446152,
+        "std": 0.08190698010406447,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "LIVINGAPARTMENTS_AVG": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 32780,
+        "missing_pct": 0.6724930247825374,
+        "infinite": 0,
+        "zeros": 46,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.10588525439143465,
+        "std": 0.09828097096972215,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "LIVINGAREA_AVG": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 23552,
+        "missing_pct": 0.48317741670769737,
+        "infinite": 0,
+        "zeros": 46,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.11228625759006522,
+        "std": 0.11485752669413929,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "NONLIVINGAPARTMENTS_AVG": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 33347,
+        "missing_pct": 0.6841252256688003,
+        "infinite": 0,
+        "zeros": 8815,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.00923148013500856,
+        "std": 0.04874755041322543,
+        "n_distinct": 241,
+        "high_cardinality": false
+      },
+      "NONLIVINGAREA_AVG": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 26084,
+        "missing_pct": 0.5351222714590513,
+        "infinite": 0,
+        "zeros": 9469,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.029387290392624818,
+        "std": 0.07200588428237295,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "APARTMENTS_MODE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 23887,
+        "missing_pct": 0.4900500574429673,
+        "infinite": 0,
+        "zeros": 148,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.11907800584952266,
+        "std": 0.11346239353465039,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "BASEMENTAREA_MODE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 27641,
+        "missing_pct": 0.567064664368948,
+        "infinite": 0,
+        "zeros": 2558,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.08899807143063089,
+        "std": 0.0826529961838127,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "YEARS_BEGINEXPLUATATION_MODE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 22856,
+        "missing_pct": 0.4688987362547185,
+        "infinite": 0,
+        "zeros": 76,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.9782923477620108,
+        "std": 0.05378141134700363,
+        "n_distinct": 160,
+        "high_cardinality": false
+      },
+      "YEARS_BUILD_MODE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 31818,
+        "missing_pct": 0.6527572624322994,
+        "infinite": 0,
+        "zeros": 17,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.7583271465306629,
+        "std": 0.11011373968425851,
+        "n_distinct": 132,
+        "high_cardinality": false
+      },
+      "COMMONAREA_MODE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 33495,
+        "missing_pct": 0.6871614967996061,
+        "infinite": 0,
+        "zeros": 1604,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.04522303758821301,
+        "std": 0.08116594212147557,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "ELEVATORS_MODE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 25189,
+        "missing_pct": 0.5167610372558674,
+        "infinite": 0,
+        "zeros": 14170,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.08056993837889606,
+        "std": 0.13750645526362573,
+        "n_distinct": 26,
+        "high_cardinality": false
+      },
+      "ENTRANCES_MODE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 23579,
+        "missing_pct": 0.48373133103561466,
+        "infinite": 0,
+        "zeros": 54,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.1471606382843682,
+        "std": 0.10174557725147088,
+        "n_distinct": 30,
+        "high_cardinality": false
+      },
+      "FLOORSMAX_MODE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 23321,
+        "missing_pct": 0.47843837190218286,
+        "infinite": 0,
+        "zeros": 511,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.2293901047290382,
+        "std": 0.14648204279969052,
+        "n_distinct": 25,
+        "high_cardinality": false
+      },
+      "FLOORSMIN_MODE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 32466,
+        "missing_pct": 0.6660512063023142,
+        "infinite": 0,
+        "zeros": 431,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.23385398587003023,
+        "std": 0.1650285958641112,
+        "n_distinct": 25,
+        "high_cardinality": false
+      },
+      "LANDAREA_MODE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 28254,
+        "missing_pct": 0.5796405711472181,
+        "infinite": 0,
+        "zeros": 2971,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.06591410934643309,
+        "std": 0.08287757481276466,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "LIVINGAPARTMENTS_MODE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 32780,
+        "missing_pct": 0.6724930247825374,
+        "infinite": 0,
+        "zeros": 66,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.11087422971015877,
+        "std": 0.10397697849029217,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "LIVINGAREA_MODE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 23552,
+        "missing_pct": 0.48317741670769737,
+        "infinite": 0,
+        "zeros": 69,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.11068678161722237,
+        "std": 0.11669647056730066,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "NONLIVINGAPARTMENTS_MODE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 33347,
+        "missing_pct": 0.6841252256688003,
+        "infinite": 0,
+        "zeros": 9638,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.00835754364090666,
+        "std": 0.046655732607235385,
+        "n_distinct": 106,
+        "high_cardinality": false
+      },
+      "NONLIVINGAREA_MODE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 26084,
+        "missing_pct": 0.5351222714590513,
+        "infinite": 0,
+        "zeros": 10922,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.028161478399862334,
+        "std": 0.07350241034283406,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "APARTMENTS_MEDI": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 23887,
+        "missing_pct": 0.4900500574429673,
+        "infinite": 0,
+        "zeros": 123,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.12280867777250991,
+        "std": 0.11418186943363223,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "BASEMENTAREA_MEDI": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 27641,
+        "missing_pct": 0.567064664368948,
+        "infinite": 0,
+        "zeros": 2279,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.08952910014585373,
+        "std": 0.08102027042003973,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "YEARS_BEGINEXPLUATATION_MEDI": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 22856,
+        "missing_pct": 0.4688987362547185,
+        "infinite": 0,
+        "zeros": 61,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.9788220371862203,
+        "std": 0.04966190555358166,
+        "n_distinct": 169,
+        "high_cardinality": false
+      },
+      "YEARS_BUILD_MEDI": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 31818,
+        "missing_pct": 0.6527572624322994,
+        "infinite": 0,
+        "zeros": 19,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.7543436199178827,
+        "std": 0.11199436899566201,
+        "n_distinct": 129,
+        "high_cardinality": false
+      },
+      "COMMONAREA_MEDI": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 33495,
+        "missing_pct": 0.6871614967996061,
+        "infinite": 0,
+        "zeros": 1425,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.04742038167504192,
+        "std": 0.08288948654851912,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "ELEVATORS_MEDI": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 25189,
+        "missing_pct": 0.5167610372558674,
+        "infinite": 0,
+        "zeros": 13738,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.08412820988274815,
+        "std": 0.13901142469827807,
+        "n_distinct": 43,
+        "high_cardinality": false
+      },
+      "ENTRANCES_MEDI": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 23579,
+        "missing_pct": 0.48373133103561466,
+        "infinite": 0,
+        "zeros": 38,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.1512001615185672,
+        "std": 0.1009286719405965,
+        "n_distinct": 43,
+        "high_cardinality": false
+      },
+      "FLOORSMAX_MEDI": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 23321,
+        "missing_pct": 0.47843837190218286,
+        "infinite": 0,
+        "zeros": 425,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.23315364163317215,
+        "std": 0.14762610721302874,
+        "n_distinct": 47,
+        "high_cardinality": false
+      },
+      "FLOORSMIN_MEDI": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 32466,
+        "missing_pct": 0.6660512063023142,
+        "infinite": 0,
+        "zeros": 397,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.2378458890749025,
+        "std": 0.16523552173501627,
+        "n_distinct": 44,
+        "high_cardinality": false
+      },
+      "LANDAREA_MEDI": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 28254,
+        "missing_pct": 0.5796405711472181,
+        "infinite": 0,
+        "zeros": 2708,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.06806901908639383,
+        "std": 0.08286669206101446,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "LIVINGAPARTMENTS_MEDI": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 32780,
+        "missing_pct": 0.6724930247825374,
+        "infinite": 0,
+        "zeros": 47,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.1070632924607264,
+        "std": 0.09973371875266038,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "LIVINGAREA_MEDI": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 23552,
+        "missing_pct": 0.48317741670769737,
+        "infinite": 0,
+        "zeros": 49,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.11336773185836797,
+        "std": 0.11650056559599653,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "NONLIVINGAPARTMENTS_MEDI": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 33347,
+        "missing_pct": 0.6841252256688003,
+        "infinite": 0,
+        "zeros": 9117,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.00897885297533424,
+        "std": 0.0481469091343001,
+        "n_distinct": 134,
+        "high_cardinality": false
+      },
+      "NONLIVINGAREA_MEDI": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 26084,
+        "missing_pct": 0.5351222714590513,
+        "infinite": 0,
+        "zeros": 9867,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.02929628863250018,
+        "std": 0.07299636241273562,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "FONDKAPREMONT_MODE": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 32797,
+        "missing_pct": 0.6728417856556704,
+        "n_distinct": 4,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "reg oper account",
+            "count": 12124,
+            "pct": 0.2487280485803381
+          },
+          {
+            "value": "reg oper spec account",
+            "count": 1990,
+            "pct": 0.040825537502051534
+          },
+          {
+            "value": "org spec account",
+            "count": 920,
+            "pct": 0.01887411784014443
+          },
+          {
+            "value": "not specified",
+            "count": 913,
+            "pct": 0.018730510421795504
+          }
+        ]
+      },
+      "HOUSETYPE_MODE": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 23619,
+        "missing_pct": 0.48455194485475134,
+        "n_distinct": 3,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "block of flats",
+            "count": 24659,
+            "pct": 0.5058879041523059
+          },
+          {
+            "value": "specific housing",
+            "count": 262,
+            "pct": 0.005375020515345478
+          },
+          {
+            "value": "terraced house",
+            "count": 204,
+            "pct": 0.004185130477597243
+          }
+        ]
+      },
+      "TOTALAREA_MODE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 22624,
+        "missing_pct": 0.46413917610372557,
+        "infinite": 0,
+        "zeros": 73,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.10712853375095116,
+        "std": 0.1114177789677144,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "WALLSMATERIAL_MODE": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 23893,
+        "missing_pct": 0.49017314951583785,
+        "n_distinct": 7,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Panel",
+            "count": 11269,
+            "pct": 0.23118742819629082
+          },
+          {
+            "value": "Stone, brick",
+            "count": 10434,
+            "pct": 0.2140571147218119
+          },
+          {
+            "value": "Block",
+            "count": 1428,
+            "pct": 0.0292959133431807
+          },
+          {
+            "value": "Wooden",
+            "count": 794,
+            "pct": 0.01628918430986378
+          },
+          {
+            "value": "Mixed",
+            "count": 353,
+            "pct": 0.0072419169538815035
+          },
+          {
+            "value": "Monolithic",
+            "count": 289,
+            "pct": 0.00592893484326276
+          },
+          {
+            "value": "Others",
+            "count": 284,
+            "pct": 0.005826358115870671
+          }
+        ]
+      },
+      "EMERGENCYSTATE_MODE": {
+        "kind": "categorical",
+        "count": 48744,
+        "missing": 22209,
+        "missing_pct": 0.45562530773018217,
+        "n_distinct": 2,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "No",
+            "count": 26179,
+            "pct": 0.537071229279501
+          },
+          {
+            "value": "Yes",
+            "count": 356,
+            "pct": 0.007303462990316757
+          }
+        ]
+      },
+      "OBS_30_CNT_SOCIAL_CIRCLE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 29,
+        "missing_pct": 0.0005949450188741178,
+        "infinite": 0,
+        "zeros": 26025,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 354.0,
+        "mean": 1.4476444626911629,
+        "std": 3.608016258842314,
+        "n_distinct": 28,
+        "high_cardinality": false
+      },
+      "DEF_30_CNT_SOCIAL_CIRCLE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 29,
+        "missing_pct": 0.0005949450188741178,
+        "infinite": 0,
+        "zeros": 43195,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 34.0,
+        "mean": 0.1436518526121318,
+        "std": 0.5144075180639094,
+        "n_distinct": 8,
+        "high_cardinality": false
+      },
+      "OBS_60_CNT_SOCIAL_CIRCLE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 29,
+        "missing_pct": 0.0005949450188741178,
+        "infinite": 0,
+        "zeros": 26140,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 351.0,
+        "mean": 1.435738478907934,
+        "std": 3.5800878812635277,
+        "n_distinct": 27,
+        "high_cardinality": false
+      },
+      "DEF_60_CNT_SOCIAL_CIRCLE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 29,
+        "missing_pct": 0.0005949450188741178,
+        "infinite": 0,
+        "zeros": 44614,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 24.0,
+        "mean": 0.10113927948270553,
+        "std": 0.403787029643344,
+        "n_distinct": 7,
+        "high_cardinality": false
+      },
+      "DAYS_LAST_PHONE_CHANGE": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 5801,
+        "negatives": 42943,
+        "min": -4361.0,
+        "max": 0.0,
+        "mean": -1077.7662276382734,
+        "std": 878.9117243276442,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "FLAG_DOCUMENT_2": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48744,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "n_distinct": 1,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_3": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 10401,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.7866198916789758,
+        "std": 0.40969383409313365,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_4": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48739,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.00010257672739208929,
+        "std": 0.010127497489858332,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_5": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48025,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.014750533398982439,
+        "std": 0.12055270699336429,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_6": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 44480,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.08747743311997375,
+        "std": 0.28253341716461483,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_7": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48742,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 4.103069095683571e-05,
+        "std": 0.006405388937389775,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_8": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 44432,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0884621697029378,
+        "std": 0.28396586807992685,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_9": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48525,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0044928606597735106,
+        "std": 0.06687805965236558,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_10": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48744,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "n_distinct": 1,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_11": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48687,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0011693746922698178,
+        "std": 0.03417612112424253,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_12": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48744,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "n_distinct": 1,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_13": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48744,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "n_distinct": 1,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_14": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48744,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "n_distinct": 1,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_15": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48744,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "n_distinct": 1,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_16": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48744,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "n_distinct": 1,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_17": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48744,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "n_distinct": 1,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_18": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48668,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.001559166256359757,
+        "std": 0.03945548449765617,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_19": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48744,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "n_distinct": 1,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_20": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48744,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "n_distinct": 1,
+        "high_cardinality": false
+      },
+      "FLAG_DOCUMENT_21": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 48744,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "n_distinct": 1,
+        "high_cardinality": false
+      },
+      "AMT_REQ_CREDIT_BUREAU_HOUR": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 6049,
+        "missing_pct": 0.12409732479894961,
+        "infinite": 0,
+        "zeros": 42606,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 2.0,
+        "mean": 0.0021079751727368545,
+        "std": 0.04637214148748648,
+        "n_distinct": 3,
+        "high_cardinality": false
+      },
+      "AMT_REQ_CREDIT_BUREAU_DAY": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 6049,
+        "missing_pct": 0.12409732479894961,
+        "infinite": 0,
+        "zeros": 42625,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 2.0,
+        "mean": 0.0018034898700081978,
+        "std": 0.04613181703975441,
+        "n_distinct": 3,
+        "high_cardinality": false
+      },
+      "AMT_REQ_CREDIT_BUREAU_WEEK": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 6049,
+        "missing_pct": 0.12409732479894961,
+        "infinite": 0,
+        "zeros": 42579,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 2.0,
+        "mean": 0.0027872116172853964,
+        "std": 0.054036790678835864,
+        "n_distinct": 3,
+        "high_cardinality": false
+      },
+      "AMT_REQ_CREDIT_BUREAU_MON": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 6049,
+        "missing_pct": 0.12409732479894961,
+        "infinite": 0,
+        "zeros": 42341,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 6.0,
+        "mean": 0.009298512706405903,
+        "std": 0.11092225785598112,
+        "n_distinct": 7,
+        "high_cardinality": false
+      },
+      "AMT_REQ_CREDIT_BUREAU_QRT": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 6049,
+        "missing_pct": 0.12409732479894961,
+        "infinite": 0,
+        "zeros": 23559,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 7.0,
+        "mean": 0.546902447593395,
+        "std": 0.6932973035848907,
+        "n_distinct": 8,
+        "high_cardinality": false
+      },
+      "AMT_REQ_CREDIT_BUREAU_YEAR": {
+        "kind": "numeric",
+        "count": 48744,
+        "missing": 6049,
+        "missing_pct": 0.12409732479894961,
+        "infinite": 0,
+        "zeros": 10839,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 17.0,
+        "mean": 1.9837685911699263,
+        "std": 1.8388511999121127,
+        "n_distinct": 16,
+        "high_cardinality": false
+      }
+    }
+  },
+  "bureau": {
+    "path": "D:\\ml-data\\home-credit-default-risk\\raw\\bureau.csv",
+    "file_size_mb": 162.14057636260986,
+    "n_rows": 1716428,
+    "n_columns": 17,
+    "n_chunks_read": 2,
+    "columns": {
+      "SK_ID_CURR": {
+        "kind": "numeric",
+        "count": 1716428,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 100001.0,
+        "max": 456255.0,
+        "mean": 278214.9336447553,
+        "std": 102938.52812610556,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "SK_ID_BUREAU": {
+        "kind": "numeric",
+        "count": 1716428,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 5000000.0,
+        "max": 6843457.0,
+        "mean": 5924434.489031873,
+        "std": 532265.5735017185,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "CREDIT_ACTIVE": {
+        "kind": "categorical",
+        "count": 1716428,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 4,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Closed",
+            "count": 1079273,
+            "pct": 0.6287901385901419
+          },
+          {
+            "value": "Active",
+            "count": 630607,
+            "pct": 0.36739496209570105
+          },
+          {
+            "value": "Sold",
+            "count": 6527,
+            "pct": 0.0038026646034672006
+          },
+          {
+            "value": "Bad debt",
+            "count": 21,
+            "pct": 1.2234710689874553e-05
+          }
+        ]
+      },
+      "CREDIT_CURRENCY": {
+        "kind": "categorical",
+        "count": 1716428,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 4,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "currency 1",
+            "count": 1715020,
+            "pct": 0.9991796917785074
+          },
+          {
+            "value": "currency 2",
+            "count": 1224,
+            "pct": 0.0007131088516384025
+          },
+          {
+            "value": "currency 3",
+            "count": 174,
+            "pct": 0.00010137331714467487
+          },
+          {
+            "value": "currency 4",
+            "count": 10,
+            "pct": 5.826052709464073e-06
+          }
+        ]
+      },
+      "DAYS_CREDIT": {
+        "kind": "numeric",
+        "count": 1716428,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 25,
+        "negatives": 1716403,
+        "min": -2922.0,
+        "max": 0.0,
+        "mean": -1142.107684680045,
+        "std": 795.1646965716542,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "CREDIT_DAY_OVERDUE": {
+        "kind": "numeric",
+        "count": 1716428,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 1712211,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 2792.0,
+        "mean": 0.8181665645165425,
+        "std": 36.54441736067728,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "DAYS_CREDIT_ENDDATE": {
+        "kind": "numeric",
+        "count": 1716428,
+        "missing": 105553,
+        "missing_pct": 0.06149573416420613,
+        "infinite": 0,
+        "zeros": 883,
+        "negatives": 1007389,
+        "min": -42060.0,
+        "max": 31199.0,
+        "mean": 510.51736230309615,
+        "std": 4994.218286968168,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "DAYS_ENDDATE_FACT": {
+        "kind": "numeric",
+        "count": 1716428,
+        "missing": 633653,
+        "missing_pct": 0.36916957775100384,
+        "infinite": 0,
+        "zeros": 64,
+        "negatives": 1082711,
+        "min": -42023.0,
+        "max": 0.0,
+        "mean": -1017.43714806862,
+        "std": 714.0102966290233,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_CREDIT_MAX_OVERDUE": {
+        "kind": "numeric",
+        "count": 1716428,
+        "missing": 1124488,
+        "missing_pct": 0.6551326359159837,
+        "infinite": 0,
+        "zeros": 470650,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 115987184.0,
+        "mean": 3825.417660268189,
+        "std": 206031.43261140405,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "CNT_CREDIT_PROLONG": {
+        "kind": "numeric",
+        "count": 1716428,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 1707314,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 9.0,
+        "mean": 0.00641040579622332,
+        "std": 0.09622387768971508,
+        "n_distinct": 10,
+        "high_cardinality": false
+      },
+      "AMT_CREDIT_SUM": {
+        "kind": "numeric",
+        "count": 1716428,
+        "missing": 13,
+        "missing_pct": 7.573868522303295e-06,
+        "infinite": 0,
+        "zeros": 66582,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 585000000.0,
+        "mean": 354994.59190876555,
+        "std": 1149811.0088068133,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_CREDIT_SUM_DEBT": {
+        "kind": "numeric",
+        "count": 1716428,
+        "missing": 257669,
+        "missing_pct": 0.15011931755948982,
+        "infinite": 0,
+        "zeros": 1016434,
+        "negatives": 8418,
+        "min": -4705600.5,
+        "max": 170100000.0,
+        "mean": 137085.1199495094,
+        "std": 677400.8977134107,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_CREDIT_SUM_LIMIT": {
+        "kind": "numeric",
+        "count": 1716428,
+        "missing": 591780,
+        "missing_pct": 0.3447741472406649,
+        "infinite": 0,
+        "zeros": 1050142,
+        "negatives": 351,
+        "min": -586406.125,
+        "max": 4705600.5,
+        "mean": 6229.514979878494,
+        "std": 45032.011474651015,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_CREDIT_SUM_OVERDUE": {
+        "kind": "numeric",
+        "count": 1716428,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 1712270,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 3756681.0,
+        "mean": 37.912757730554226,
+        "std": 5937.648303722195,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "CREDIT_TYPE": {
+        "kind": "categorical",
+        "count": 1716428,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 15,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Consumer credit",
+            "count": 1251615,
+            "pct": 0.7291974961955876
+          },
+          {
+            "value": "Credit card",
+            "count": 402195,
+            "pct": 0.2343209269482903
+          },
+          {
+            "value": "Car loan",
+            "count": 27690,
+            "pct": 0.016132339952506018
+          },
+          {
+            "value": "Mortgage",
+            "count": 18391,
+            "pct": 0.010714693537975377
+          },
+          {
+            "value": "Microloan",
+            "count": 12413,
+            "pct": 0.007231879228257754
+          },
+          {
+            "value": "Loan for business development",
+            "count": 1975,
+            "pct": 0.0011506454101191544
+          },
+          {
+            "value": "Another type of loan",
+            "count": 1017,
+            "pct": 0.0005925095605524962
+          },
+          {
+            "value": "Unknown type of loan",
+            "count": 555,
+            "pct": 0.0003233459253752561
+          },
+          {
+            "value": "Loan for working capital replenishment",
+            "count": 469,
+            "pct": 0.000273241872073865
+          },
+          {
+            "value": "Cash loan (non-earmarked)",
+            "count": 56,
+            "pct": 3.262589517299881e-05
+          },
+          {
+            "value": "Real estate loan",
+            "count": 27,
+            "pct": 1.5730342315552996e-05
+          },
+          {
+            "value": "Loan for the purchase of equipment",
+            "count": 19,
+            "pct": 1.106950014798174e-05
+          },
+          {
+            "value": "Loan for purchase of shares (margin lending)",
+            "count": 4,
+            "pct": 2.330421083785629e-06
+          },
+          {
+            "value": "Mobile operator loan",
+            "count": 1,
+            "pct": 5.826052709464073e-07
+          },
+          {
+            "value": "Interbank credit",
+            "count": 1,
+            "pct": 5.826052709464073e-07
+          }
+        ]
+      },
+      "DAYS_CREDIT_UPDATE": {
+        "kind": "numeric",
+        "count": 1716428,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 605,
+        "negatives": 1715806,
+        "min": -41947.0,
+        "max": 372.0,
+        "mean": -593.7483197663986,
+        "std": 720.7471015455405,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_ANNUITY": {
+        "kind": "numeric",
+        "count": 1716428,
+        "missing": 1226791,
+        "missing_pct": 0.714734902949614,
+        "infinite": 0,
+        "zeros": 256915,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 118453424.0,
+        "mean": 15712.757701451132,
+        "std": 325826.6157647653,
+        "n_distinct": null,
+        "high_cardinality": true
+      }
+    }
+  },
+  "bureau_balance": {
+    "path": "D:\\ml-data\\home-credit-default-risk\\raw\\bureau_balance.csv",
+    "file_size_mb": 358.19329166412354,
+    "n_rows": 27299925,
+    "n_columns": 3,
+    "n_chunks_read": 28,
+    "columns": {
+      "SK_ID_BUREAU": {
+        "kind": "numeric",
+        "count": 27299925,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 5001709.0,
+        "max": 6842888.0,
+        "mean": 6036297.332973552,
+        "std": 492348.8478864446,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "MONTHS_BALANCE": {
+        "kind": "numeric",
+        "count": 27299925,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 610965,
+        "negatives": 26688960,
+        "min": -96.0,
+        "max": 0.0,
+        "mean": -30.74168665298531,
+        "std": 23.86450854093116,
+        "n_distinct": 97,
+        "high_cardinality": false
+      },
+      "STATUS": {
+        "kind": "categorical",
+        "count": 27299925,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 8,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "C",
+            "count": 13646993,
+            "pct": 0.49989122680739967
+          },
+          {
+            "value": "0",
+            "count": 7499507,
+            "pct": 0.2747079708094436
+          },
+          {
+            "value": "X",
+            "count": 5810482,
+            "pct": 0.212838753220018
+          },
+          {
+            "value": "1",
+            "count": 242347,
+            "pct": 0.008877203875102222
+          },
+          {
+            "value": "5",
+            "count": 62406,
+            "pct": 0.0022859403459899617
+          },
+          {
+            "value": "2",
+            "count": 23419,
+            "pct": 0.0008578411845453788
+          },
+          {
+            "value": "3",
+            "count": 8924,
+            "pct": 0.0003268873449286033
+          },
+          {
+            "value": "4",
+            "count": 5847,
+            "pct": 0.000214176412572562
+          }
+        ]
+      }
+    }
+  },
+  "previous_application": {
+    "path": "D:\\ml-data\\home-credit-default-risk\\raw\\previous_application.csv",
+    "file_size_mb": 386.212628364563,
+    "n_rows": 1670214,
+    "n_columns": 37,
+    "n_chunks_read": 2,
+    "columns": {
+      "SK_ID_PREV": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 1000001.0,
+        "max": 2845382.0,
+        "mean": 1923089.1353305625,
+        "std": 532597.7992554756,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "SK_ID_CURR": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 100001.0,
+        "max": 456255.0,
+        "mean": 278357.1740986484,
+        "std": 102814.79306961634,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "NAME_CONTRACT_TYPE": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 4,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Cash loans",
+            "count": 747553,
+            "pct": 0.4475791724892738
+          },
+          {
+            "value": "Consumer loans",
+            "count": 729151,
+            "pct": 0.4365614226679934
+          },
+          {
+            "value": "Revolving loans",
+            "count": 193164,
+            "pct": 0.11565224576012414
+          },
+          {
+            "value": "XNA",
+            "count": 346,
+            "pct": 0.0002071590826085759
+          }
+        ]
+      },
+      "AMT_ANNUITY": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 372235,
+        "missing_pct": 0.22286665062081865,
+        "infinite": 0,
+        "zeros": 1637,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 418058.15625,
+        "mean": 15955.120667559107,
+        "std": 14782.13166545832,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_APPLICATION": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 392402,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 6905160.0,
+        "mean": 175233.86035737055,
+        "std": 292779.6747380359,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_CREDIT": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 1,
+        "missing_pct": 5.987256722791211e-07,
+        "infinite": 0,
+        "zeros": 336768,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 6905160.0,
+        "mean": 196114.0212169105,
+        "std": 318574.5211752737,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_DOWN_PAYMENT": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 895844,
+        "missing_pct": 0.536364801157217,
+        "infinite": 0,
+        "zeros": 369854,
+        "negatives": 2,
+        "min": -0.8999999761581421,
+        "max": 3060045.0,
+        "mean": 6697.402139224765,
+        "std": 20921.48190220156,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_GOODS_PRICE": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 385515,
+        "missing_pct": 0.23081772754868538,
+        "infinite": 0,
+        "zeros": 6869,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 6905160.0,
+        "mean": 227847.2792793684,
+        "std": 315396.4351856981,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "WEEKDAY_APPR_PROCESS_START": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 7,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "TUESDAY",
+            "count": 255118,
+            "pct": 0.1527456960605048
+          },
+          {
+            "value": "WEDNESDAY",
+            "count": 255010,
+            "pct": 0.15268103368789868
+          },
+          {
+            "value": "MONDAY",
+            "count": 253557,
+            "pct": 0.15181108528607712
+          },
+          {
+            "value": "FRIDAY",
+            "count": 252048,
+            "pct": 0.15090760824660793
+          },
+          {
+            "value": "THURSDAY",
+            "count": 249099,
+            "pct": 0.1491419662390568
+          },
+          {
+            "value": "SATURDAY",
+            "count": 240631,
+            "pct": 0.1440719572461972
+          },
+          {
+            "value": "SUNDAY",
+            "count": 164751,
+            "pct": 0.09864065323365748
+          }
+        ]
+      },
+      "HOUR_APPR_PROCESS_START": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 109,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 23.0,
+        "mean": 12.484181667738385,
+        "std": 3.3340269668505815,
+        "n_distinct": 24,
+        "high_cardinality": false
+      },
+      "FLAG_LAST_APPL_PER_CONTRACT": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 2,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Y",
+            "count": 1661739,
+            "pct": 0.9949257999274345
+          },
+          {
+            "value": "N",
+            "count": 8475,
+            "pct": 0.005074200072565552
+          }
+        ]
+      },
+      "NFLAG_LAST_APPL_IN_DAY": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 5900,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.9964675185335532,
+        "std": 0.059329613525927985,
+        "n_distinct": 2,
+        "high_cardinality": false
+      },
+      "RATE_DOWN_PAYMENT": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 895844,
+        "missing_pct": 0.536364801157217,
+        "infinite": 0,
+        "zeros": 369854,
+        "negatives": 2,
+        "min": -1.4978763829276431e-05,
+        "max": 1.0,
+        "mean": 0.07963681557217485,
+        "std": 0.107823244893302,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "RATE_INTEREST_PRIMARY": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 1664263,
+        "missing_pct": 0.9964369835242669,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 0.03478125482797623,
+        "max": 1.0,
+        "mean": 0.18835688780268947,
+        "std": 0.08766373784071942,
+        "n_distinct": 148,
+        "high_cardinality": false
+      },
+      "RATE_INTEREST_PRIVILEGED": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 1664263,
+        "missing_pct": 0.9964369835242669,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 0.373150110244751,
+        "max": 1.0,
+        "mean": 0.7735025573880547,
+        "std": 0.10087010885986576,
+        "n_distinct": 25,
+        "high_cardinality": false
+      },
+      "NAME_CASH_LOAN_PURPOSE": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 25,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "XAP",
+            "count": 922661,
+            "pct": 0.5524208275107262
+          },
+          {
+            "value": "XNA",
+            "count": 677918,
+            "pct": 0.40588691030011725
+          },
+          {
+            "value": "Repairs",
+            "count": 23765,
+            "pct": 0.014228715601713314
+          },
+          {
+            "value": "Other",
+            "count": 15608,
+            "pct": 0.009344910292932522
+          },
+          {
+            "value": "Urgent needs",
+            "count": 8412,
+            "pct": 0.005036480355211967
+          },
+          {
+            "value": "Buying a used car",
+            "count": 2888,
+            "pct": 0.0017291197415421017
+          },
+          {
+            "value": "Building a house or an annex",
+            "count": 2693,
+            "pct": 0.0016123682354476732
+          },
+          {
+            "value": "Everyday expenses",
+            "count": 2416,
+            "pct": 0.0014465212242263565
+          },
+          {
+            "value": "Medicine",
+            "count": 2174,
+            "pct": 0.0013016296115348092
+          },
+          {
+            "value": "Payments on other loans",
+            "count": 1931,
+            "pct": 0.0011561392731709828
+          },
+          {
+            "value": "Education",
+            "count": 1573,
+            "pct": 0.0009417954824950575
+          },
+          {
+            "value": "Journey",
+            "count": 1239,
+            "pct": 0.000741821107953831
+          },
+          {
+            "value": "Purchase of electronic equipment",
+            "count": 1061,
+            "pct": 0.0006352479382881475
+          },
+          {
+            "value": "Buying a new car",
+            "count": 1012,
+            "pct": 0.0006059103803464706
+          },
+          {
+            "value": "Wedding / gift / holiday",
+            "count": 962,
+            "pct": 0.0005759740967325145
+          }
+        ]
+      },
+      "NAME_CONTRACT_STATUS": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 4,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Approved",
+            "count": 1036781,
+            "pct": 0.6207474012312195
+          },
+          {
+            "value": "Canceled",
+            "count": 316319,
+            "pct": 0.1893883059296593
+          },
+          {
+            "value": "Refused",
+            "count": 290678,
+            "pct": 0.17403638096675036
+          },
+          {
+            "value": "Unused offer",
+            "count": 26436,
+            "pct": 0.015827911872370846
+          }
+        ]
+      },
+      "DAYS_DECISION": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 1670214,
+        "min": -2922.0,
+        "max": -1.0,
+        "mean": -880.6796679946402,
+        "std": 779.0994335268725,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "NAME_PAYMENT_TYPE": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 4,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Cash through the bank",
+            "count": 1033552,
+            "pct": 0.6188141160354302
+          },
+          {
+            "value": "XNA",
+            "count": 627384,
+            "pct": 0.37563090717716413
+          },
+          {
+            "value": "Non-cash from your account",
+            "count": 8193,
+            "pct": 0.0049053594329828394
+          },
+          {
+            "value": "Cashless from the account of the employer",
+            "count": 1085,
+            "pct": 0.0006496173544228464
+          }
+        ]
+      },
+      "CODE_REJECT_REASON": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 9,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "XAP",
+            "count": 1353093,
+            "pct": 0.8101315160811728
+          },
+          {
+            "value": "HC",
+            "count": 175231,
+            "pct": 0.10491529827914267
+          },
+          {
+            "value": "LIMIT",
+            "count": 55680,
+            "pct": 0.03333704543250146
+          },
+          {
+            "value": "SCO",
+            "count": 37467,
+            "pct": 0.02243245476328183
+          },
+          {
+            "value": "CLIENT",
+            "count": 26436,
+            "pct": 0.015827911872370846
+          },
+          {
+            "value": "SCOFR",
+            "count": 12811,
+            "pct": 0.00767027458756782
+          },
+          {
+            "value": "XNA",
+            "count": 5244,
+            "pct": 0.0031397174254317113
+          },
+          {
+            "value": "VERIF",
+            "count": 3535,
+            "pct": 0.002116495251506693
+          },
+          {
+            "value": "SYSTEM",
+            "count": 717,
+            "pct": 0.00042928630702412983
+          }
+        ]
+      },
+      "NAME_TYPE_SUITE": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 820405,
+        "missing_pct": 0.4911975351661524,
+        "n_distinct": 7,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Unaccompanied",
+            "count": 508970,
+            "pct": 0.3047334054199043
+          },
+          {
+            "value": "Family",
+            "count": 213263,
+            "pct": 0.1276860330472622
+          },
+          {
+            "value": "Spouse, partner",
+            "count": 67069,
+            "pct": 0.040155932114088376
+          },
+          {
+            "value": "Children",
+            "count": 31566,
+            "pct": 0.01889937457116274
+          },
+          {
+            "value": "Other_B",
+            "count": 17624,
+            "pct": 0.01055194124824723
+          },
+          {
+            "value": "Other_A",
+            "count": 9077,
+            "pct": 0.005434632927277582
+          },
+          {
+            "value": "Group of people",
+            "count": 2240,
+            "pct": 0.0013411455059052313
+          }
+        ]
+      },
+      "NAME_CLIENT_TYPE": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 4,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Repeater",
+            "count": 1231261,
+            "pct": 0.7371875699760629
+          },
+          {
+            "value": "New",
+            "count": 301363,
+            "pct": 0.18043376477505277
+          },
+          {
+            "value": "Refreshed",
+            "count": 135649,
+            "pct": 0.0812165387189905
+          },
+          {
+            "value": "XNA",
+            "count": 1941,
+            "pct": 0.0011621265298937741
+          }
+        ]
+      },
+      "NAME_GOODS_CATEGORY": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 28,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "XNA",
+            "count": 950809,
+            "pct": 0.5692737577340389
+          },
+          {
+            "value": "Mobile",
+            "count": 224708,
+            "pct": 0.13453844836649675
+          },
+          {
+            "value": "Consumer Electronics",
+            "count": 121576,
+            "pct": 0.07279067233300643
+          },
+          {
+            "value": "Computers",
+            "count": 105769,
+            "pct": 0.06332661563129036
+          },
+          {
+            "value": "Audio/Video",
+            "count": 99441,
+            "pct": 0.059537879577108085
+          },
+          {
+            "value": "Furniture",
+            "count": 53656,
+            "pct": 0.03212522467180852
+          },
+          {
+            "value": "Photo / Cinema Equipment",
+            "count": 25021,
+            "pct": 0.01498071504609589
+          },
+          {
+            "value": "Construction Materials",
+            "count": 24995,
+            "pct": 0.014965148178616633
+          },
+          {
+            "value": "Clothing and Accessories",
+            "count": 23554,
+            "pct": 0.014102384484862418
+          },
+          {
+            "value": "Auto Accessories",
+            "count": 7381,
+            "pct": 0.004419194187092193
+          },
+          {
+            "value": "Jewelry",
+            "count": 6290,
+            "pct": 0.003765984478635672
+          },
+          {
+            "value": "Homewares",
+            "count": 5023,
+            "pct": 0.0030073990518580253
+          },
+          {
+            "value": "Medical Supplies",
+            "count": 3843,
+            "pct": 0.0023009027585686624
+          },
+          {
+            "value": "Vehicles",
+            "count": 3370,
+            "pct": 0.0020177055155806384
+          },
+          {
+            "value": "Sport and Leisure",
+            "count": 2981,
+            "pct": 0.00178480122906406
+          }
+        ]
+      },
+      "NAME_PORTFOLIO": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 5,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "POS",
+            "count": 691011,
+            "pct": 0.4137260255272678
+          },
+          {
+            "value": "Cash",
+            "count": 461563,
+            "pct": 0.276349617474168
+          },
+          {
+            "value": "XNA",
+            "count": 372230,
+            "pct": 0.22286365699245725
+          },
+          {
+            "value": "Cards",
+            "count": 144985,
+            "pct": 0.08680624159538837
+          },
+          {
+            "value": "Cars",
+            "count": 425,
+            "pct": 0.0002544584107186265
+          }
+        ]
+      },
+      "NAME_PRODUCT_TYPE": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 3,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "XNA",
+            "count": 1063666,
+            "pct": 0.6368441409304436
+          },
+          {
+            "value": "x-sell",
+            "count": 456287,
+            "pct": 0.27319074082722333
+          },
+          {
+            "value": "walk-in",
+            "count": 150261,
+            "pct": 0.08996511824233301
+          }
+        ]
+      },
+      "CHANNEL_TYPE": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 8,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Credit and cash offices",
+            "count": 719968,
+            "pct": 0.43106332481945425
+          },
+          {
+            "value": "Country-wide",
+            "count": 494690,
+            "pct": 0.2961836028197584
+          },
+          {
+            "value": "Stone",
+            "count": 212083,
+            "pct": 0.12697953675397283
+          },
+          {
+            "value": "Regional / Local",
+            "count": 108528,
+            "pct": 0.06497849976110846
+          },
+          {
+            "value": "Contact center",
+            "count": 71297,
+            "pct": 0.042687344256484495
+          },
+          {
+            "value": "AP+ (Cash loan)",
+            "count": 57046,
+            "pct": 0.034154904700834744
+          },
+          {
+            "value": "Channel of corporate sales",
+            "count": 6150,
+            "pct": 0.003682162884516595
+          },
+          {
+            "value": "Car dealer",
+            "count": 452,
+            "pct": 0.0002706240038701627
+          }
+        ]
+      },
+      "SELLERPLACE_AREA": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 60523,
+        "negatives": 762675,
+        "min": -1.0,
+        "max": 4000000.0,
+        "mean": 313.95111524630977,
+        "std": 7127.441325535685,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "NAME_SELLER_INDUSTRY": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 11,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "XNA",
+            "count": 855720,
+            "pct": 0.5123415322826895
+          },
+          {
+            "value": "Consumer electronics",
+            "count": 398265,
+            "pct": 0.23845147987024418
+          },
+          {
+            "value": "Connectivity",
+            "count": 276029,
+            "pct": 0.16526564859353352
+          },
+          {
+            "value": "Furniture",
+            "count": 57849,
+            "pct": 0.03463568141567488
+          },
+          {
+            "value": "Construction",
+            "count": 29781,
+            "pct": 0.017830649246144505
+          },
+          {
+            "value": "Clothing",
+            "count": 23949,
+            "pct": 0.014338881125412671
+          },
+          {
+            "value": "Industry",
+            "count": 19194,
+            "pct": 0.01149194055372545
+          },
+          {
+            "value": "Auto technology",
+            "count": 4990,
+            "pct": 0.0029876411046728143
+          },
+          {
+            "value": "Jewelry",
+            "count": 2709,
+            "pct": 0.0016219478462041392
+          },
+          {
+            "value": "MLM partners",
+            "count": 1215,
+            "pct": 0.0007274516918191322
+          },
+          {
+            "value": "Tourism",
+            "count": 513,
+            "pct": 0.00030714626987918915
+          }
+        ]
+      },
+      "CNT_PAYMENT": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 372230,
+        "missing_pct": 0.22286365699245725,
+        "infinite": 0,
+        "zeros": 144985,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 84.0,
+        "mean": 16.0540815603274,
+        "std": 14.567282132481362,
+        "n_distinct": 49,
+        "high_cardinality": false
+      },
+      "NAME_YIELD_GROUP": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 5,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "XNA",
+            "count": 517215,
+            "pct": 0.3096698985878456
+          },
+          {
+            "value": "middle",
+            "count": 385532,
+            "pct": 0.23082790588511412
+          },
+          {
+            "value": "high",
+            "count": 353331,
+            "pct": 0.21154834051205415
+          },
+          {
+            "value": "low_normal",
+            "count": 322095,
+            "pct": 0.19284654541274351
+          },
+          {
+            "value": "low_action",
+            "count": 92041,
+            "pct": 0.05510730960224259
+          }
+        ]
+      },
+      "PRODUCT_COMBINATION": {
+        "kind": "categorical",
+        "count": 1670214,
+        "missing": 346,
+        "missing_pct": 0.0002071590826085759,
+        "n_distinct": 17,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Cash",
+            "count": 285990,
+            "pct": 0.17122955501510584
+          },
+          {
+            "value": "POS household with interest",
+            "count": 263622,
+            "pct": 0.15783725917756647
+          },
+          {
+            "value": "POS mobile with interest",
+            "count": 220670,
+            "pct": 0.13212079410183367
+          },
+          {
+            "value": "Cash X-Sell: middle",
+            "count": 143883,
+            "pct": 0.08614644590453678
+          },
+          {
+            "value": "Cash X-Sell: low",
+            "count": 130248,
+            "pct": 0.07798282136301096
+          },
+          {
+            "value": "Card Street",
+            "count": 112582,
+            "pct": 0.06740573363652802
+          },
+          {
+            "value": "POS industry with interest",
+            "count": 98833,
+            "pct": 0.05917385436836238
+          },
+          {
+            "value": "POS household without interest",
+            "count": 82908,
+            "pct": 0.04963914803731737
+          },
+          {
+            "value": "Card X-Sell",
+            "count": 80582,
+            "pct": 0.04824651212359614
+          },
+          {
+            "value": "Cash Street: high",
+            "count": 59639,
+            "pct": 0.0357074003690545
+          },
+          {
+            "value": "Cash X-Sell: high",
+            "count": 59301,
+            "pct": 0.03550503109182416
+          },
+          {
+            "value": "Cash Street: middle",
+            "count": 34658,
+            "pct": 0.020750634349849778
+          },
+          {
+            "value": "Cash Street: low",
+            "count": 33834,
+            "pct": 0.020257284395891785
+          },
+          {
+            "value": "POS mobile without interest",
+            "count": 24082,
+            "pct": 0.014418511639825795
+          },
+          {
+            "value": "POS other with interest",
+            "count": 23879,
+            "pct": 0.014296970328353134
+          }
+        ]
+      },
+      "DAYS_FIRST_DRAWING": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 673065,
+        "missing_pct": 0.40298129461254667,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 62705,
+        "min": -2922.0,
+        "max": 365243.0,
+        "mean": 342209.85503871535,
+        "std": 88916.07124784547,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "DAYS_FIRST_DUE": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 673065,
+        "missing_pct": 0.40298129461254667,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 956504,
+        "min": -2892.0,
+        "max": 365243.0,
+        "mean": 13826.269336879443,
+        "std": 72444.83338187558,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "DAYS_LAST_DUE_1ST_VERSION": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 673065,
+        "missing_pct": 0.40298129461254667,
+        "infinite": 0,
+        "zeros": 705,
+        "negatives": 678188,
+        "min": -2801.0,
+        "max": 365243.0,
+        "mean": 33767.77405382746,
+        "std": 106856.9812078401,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "DAYS_LAST_DUE": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 673065,
+        "missing_pct": 0.40298129461254667,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 785928,
+        "min": -2889.0,
+        "max": 365243.0,
+        "mean": 76582.40306413585,
+        "std": 149647.34008551715,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "DAYS_TERMINATION": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 673065,
+        "missing_pct": 0.40298129461254667,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 771236,
+        "min": -2874.0,
+        "max": 365243.0,
+        "mean": 81992.34383828295,
+        "std": 153303.43985836967,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "NFLAG_INSURED_ON_APPROVAL": {
+        "kind": "numeric",
+        "count": 1670214,
+        "missing": 673065,
+        "missing_pct": 0.40298129461254667,
+        "infinite": 0,
+        "zeros": 665527,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.3325701575190869,
+        "std": 0.47113400200666544,
+        "n_distinct": 2,
+        "high_cardinality": false
+      }
+    }
+  },
+  "installments_payments": {
+    "path": "D:\\ml-data\\home-credit-default-risk\\raw\\installments_payments.csv",
+    "file_size_mb": 689.6193971633911,
+    "n_rows": 13605401,
+    "n_columns": 8,
+    "n_chunks_read": 14,
+    "columns": {
+      "SK_ID_PREV": {
+        "kind": "numeric",
+        "count": 13605401,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 1000001.0,
+        "max": 2843499.0,
+        "mean": 1903364.9695492988,
+        "std": 536202.8858402213,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "SK_ID_CURR": {
+        "kind": "numeric",
+        "count": 13605401,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 100001.0,
+        "max": 456255.0,
+        "mean": 278444.88173821557,
+        "std": 102718.3066365897,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "NUM_INSTALMENT_VERSION": {
+        "kind": "numeric",
+        "count": 13605401,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 4082498,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 178.0,
+        "mean": 0.8566373016127933,
+        "std": 1.035215697730815,
+        "n_distinct": 65,
+        "high_cardinality": false
+      },
+      "NUM_INSTALMENT_NUMBER": {
+        "kind": "numeric",
+        "count": 13605401,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 1.0,
+        "max": 277.0,
+        "mean": 18.87089583026623,
+        "std": 26.664065917069088,
+        "n_distinct": 277,
+        "high_cardinality": false
+      },
+      "DAYS_INSTALMENT": {
+        "kind": "numeric",
+        "count": 13605401,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 13605401,
+        "min": -2922.0,
+        "max": -1.0,
+        "mean": -1042.2699916011295,
+        "std": 800.9462548429312,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "DAYS_ENTRY_PAYMENT": {
+        "kind": "numeric",
+        "count": 13605401,
+        "missing": 2905,
+        "missing_pct": 0.00021351814621266952,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 13602496,
+        "min": -4921.0,
+        "max": -1.0,
+        "mean": -1051.1136840621016,
+        "std": 800.5858538644374,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_INSTALMENT": {
+        "kind": "numeric",
+        "count": 13605401,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 290,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 3771487.75,
+        "mean": 17050.90699192767,
+        "std": 50570.25256862279,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_PAYMENT": {
+        "kind": "numeric",
+        "count": 13605401,
+        "missing": 2905,
+        "missing_pct": 0.00021351814621266952,
+        "infinite": 0,
+        "zeros": 1440,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 3771487.75,
+        "mean": 17238.22325180707,
+        "std": 54735.78196633512,
+        "n_distinct": null,
+        "high_cardinality": true
+      }
+    }
+  },
+  "pos_cash_balance": {
+    "path": "D:\\ml-data\\home-credit-default-risk\\raw\\POS_CASH_balance.csv",
+    "file_size_mb": 374.5109157562256,
+    "n_rows": 10001358,
+    "n_columns": 8,
+    "n_chunks_read": 11,
+    "columns": {
+      "SK_ID_PREV": {
+        "kind": "numeric",
+        "count": 10001358,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 1000001.0,
+        "max": 2843499.0,
+        "mean": 1903216.5989568618,
+        "std": 535846.5039330521,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "SK_ID_CURR": {
+        "kind": "numeric",
+        "count": 10001358,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 100001.0,
+        "max": 456255.0,
+        "mean": 278403.8633055631,
+        "std": 102763.73995219929,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "MONTHS_BALANCE": {
+        "kind": "numeric",
+        "count": 10001358,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 10001358,
+        "min": -96.0,
+        "max": -1.0,
+        "mean": -35.012587990550884,
+        "std": 26.06656866443898,
+        "n_distinct": 96,
+        "high_cardinality": false
+      },
+      "CNT_INSTALMENT": {
+        "kind": "numeric",
+        "count": 10001358,
+        "missing": 26071,
+        "missing_pct": 0.0026067460038926714,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 1.0,
+        "max": 92.0,
+        "mean": 17.089650453164907,
+        "std": 11.995055379097305,
+        "n_distinct": 73,
+        "high_cardinality": false
+      },
+      "CNT_INSTALMENT_FUTURE": {
+        "kind": "numeric",
+        "count": 10001358,
+        "missing": 26087,
+        "missing_pct": 0.002608345786642174,
+        "infinite": 0,
+        "zeros": 1185960,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 85.0,
+        "mean": 10.483840388897706,
+        "std": 11.109057112120855,
+        "n_distinct": 79,
+        "high_cardinality": false
+      },
+      "NAME_CONTRACT_STATUS": {
+        "kind": "categorical",
+        "count": 10001358,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 9,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Active",
+            "count": 9151119,
+            "pct": 0.9149876446778528
+          },
+          {
+            "value": "Completed",
+            "count": 744883,
+            "pct": 0.0744781858623599
+          },
+          {
+            "value": "Signed",
+            "count": 87260,
+            "pct": 0.0087248151700999
+          },
+          {
+            "value": "Demand",
+            "count": 7065,
+            "pct": 0.0007064040703272496
+          },
+          {
+            "value": "Returned to the store",
+            "count": 5461,
+            "pct": 0.0005460258496896122
+          },
+          {
+            "value": "Approved",
+            "count": 4917,
+            "pct": 0.0004916332362065232
+          },
+          {
+            "value": "Amortized debt",
+            "count": 636,
+            "pct": 6.359136429272905e-05
+          },
+          {
+            "value": "Canceled",
+            "count": 15,
+            "pct": 1.499796327658704e-06
+          },
+          {
+            "value": "XNA",
+            "count": 2,
+            "pct": 1.999728436878272e-07
+          }
+        ]
+      },
+      "SK_DPD": {
+        "kind": "numeric",
+        "count": 10001358,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 9706131,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 4231.0,
+        "mean": 11.606928279139693,
+        "std": 132.71403685829458,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "SK_DPD_DEF": {
+        "kind": "numeric",
+        "count": 10001358,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 9887389,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 3595.0,
+        "mean": 0.654468423188131,
+        "std": 32.762488906060405,
+        "n_distinct": null,
+        "high_cardinality": true
+      }
+    }
+  },
+  "credit_card_balance": {
+    "path": "D:\\ml-data\\home-credit-default-risk\\raw\\credit_card_balance.csv",
+    "file_size_mb": 404.91352558135986,
+    "n_rows": 3840312,
+    "n_columns": 23,
+    "n_chunks_read": 4,
+    "columns": {
+      "SK_ID_PREV": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 1000018.0,
+        "max": 2843496.0,
+        "mean": 1904503.589899727,
+        "std": 536469.4007161892,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "SK_ID_CURR": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "min": 100006.0,
+        "max": 456250.0,
+        "mean": 278324.20728888694,
+        "std": 102704.46176089045,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "MONTHS_BALANCE": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 0,
+        "negatives": 3840312,
+        "min": -96.0,
+        "max": -1.0,
+        "mean": -34.52192061478338,
+        "std": 26.667747520541855,
+        "n_distinct": 96,
+        "high_cardinality": false
+      },
+      "AMT_BALANCE": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 2156420,
+        "negatives": 2345,
+        "min": -420250.1875,
+        "max": 1505902.125,
+        "mean": 58300.15526538844,
+        "std": 106307.01719377302,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_CREDIT_LIMIT_ACTUAL": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 753823,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1350000.0,
+        "mean": 153807.95740033622,
+        "std": 165145.67802297848,
+        "n_distinct": 181,
+        "high_cardinality": false
+      },
+      "AMT_DRAWINGS_ATM_CURRENT": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 749816,
+        "missing_pct": 0.1952487193748841,
+        "infinite": 0,
+        "zeros": 2665718,
+        "negatives": 1,
+        "min": -6827.31005859375,
+        "max": 2115000.0,
+        "mean": 5961.3248219799325,
+        "std": 28225.684010605757,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_DRAWINGS_CURRENT": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 3223443,
+        "negatives": 3,
+        "min": -6211.6201171875,
+        "max": 2287098.25,
+        "mean": 7433.38817899076,
+        "std": 33846.07292150559,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_DRAWINGS_OTHER_CURRENT": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 749816,
+        "missing_pct": 0.1952487193748841,
+        "infinite": 0,
+        "zeros": 3078163,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 1529847.0,
+        "mean": 288.1695824180941,
+        "std": 8201.988016578474,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_DRAWINGS_POS_CURRENT": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 749816,
+        "missing_pct": 0.1952487193748841,
+        "infinite": 0,
+        "zeros": 2825595,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 2239274.25,
+        "mean": 2968.804847580473,
+        "std": 20796.88367701911,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_INST_MIN_REGULARITY": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 305236,
+        "missing_pct": 0.0794820837473622,
+        "infinite": 0,
+        "zeros": 1928864,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 202882.0,
+        "mean": 3540.2041285198584,
+        "std": 5600.153330339898,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_PAYMENT_CURRENT": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 767988,
+        "missing_pct": 0.19998062657409085,
+        "infinite": 0,
+        "zeros": 390507,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 4289207.5,
+        "mean": 10280.53770171895,
+        "std": 36078.07907374746,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_PAYMENT_TOTAL_CURRENT": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 2172223,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 4278315.5,
+        "mean": 7588.856739127062,
+        "std": 32005.983587868224,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_RECEIVABLE_PRINCIPAL": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 2296167,
+        "negatives": 2428,
+        "min": -423305.8125,
+        "max": 1472316.75,
+        "mean": 55965.87690379667,
+        "std": 102533.60349174388,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_RECIVABLE": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 2113816,
+        "negatives": 109338,
+        "min": -420250.1875,
+        "max": 1493338.125,
+        "mean": 58088.81117937496,
+        "std": 105965.35611898541,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "AMT_TOTAL_RECEIVABLE": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 2113643,
+        "negatives": 109330,
+        "min": -420250.1875,
+        "max": 1493338.125,
+        "mean": 58098.285491404,
+        "std": 105971.78731444934,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "CNT_DRAWINGS_ATM_CURRENT": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 749816,
+        "missing_pct": 0.1952487193748841,
+        "infinite": 0,
+        "zeros": 2665718,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 51.0,
+        "mean": 0.3094490334237611,
+        "std": 1.1004010021921566,
+        "n_distinct": 44,
+        "high_cardinality": false
+      },
+      "CNT_DRAWINGS_CURRENT": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 3229952,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 165.0,
+        "mean": 0.7031439112238798,
+        "std": 3.190346379809421,
+        "n_distinct": 129,
+        "high_cardinality": false
+      },
+      "CNT_DRAWINGS_OTHER_CURRENT": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 749816,
+        "missing_pct": 0.1952487193748841,
+        "infinite": 0,
+        "zeros": 3077688,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 12.0,
+        "mean": 0.004812496117128124,
+        "std": 0.08263859887217789,
+        "n_distinct": 11,
+        "high_cardinality": false
+      },
+      "CNT_DRAWINGS_POS_CURRENT": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 749816,
+        "missing_pct": 0.1952487193748841,
+        "infinite": 0,
+        "zeros": 2825594,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 165.0,
+        "mean": 0.5594791256807968,
+        "std": 3.24064856531422,
+        "n_distinct": 133,
+        "high_cardinality": false
+      },
+      "CNT_INSTALMENT_MATURE_CUM": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 305236,
+        "missing_pct": 0.0794820837473622,
+        "infinite": 0,
+        "zeros": 551467,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 120.0,
+        "mean": 20.825083817151313,
+        "std": 20.051490995883622,
+        "n_distinct": 121,
+        "high_cardinality": false
+      },
+      "NAME_CONTRACT_STATUS": {
+        "kind": "categorical",
+        "count": 3840312,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "n_distinct": 7,
+        "high_cardinality": false,
+        "top_values": [
+          {
+            "value": "Active",
+            "count": 3698436,
+            "pct": 0.9630561266897064
+          },
+          {
+            "value": "Completed",
+            "count": 128918,
+            "pct": 0.03356966829778414
+          },
+          {
+            "value": "Signed",
+            "count": 11058,
+            "pct": 0.0028794535443995174
+          },
+          {
+            "value": "Demand",
+            "count": 1365,
+            "pct": 0.000355439870510521
+          },
+          {
+            "value": "Sent proposal",
+            "count": 513,
+            "pct": 0.00013358289638966834
+          },
+          {
+            "value": "Refused",
+            "count": 17,
+            "pct": 4.426723662035793e-06
+          },
+          {
+            "value": "Approved",
+            "count": 5,
+            "pct": 1.3019775476575862e-06
+          }
+        ]
+      },
+      "SK_DPD": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 3686957,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 3260.0,
+        "mean": 9.283667316613858,
+        "std": 97.51568739389903,
+        "n_distinct": null,
+        "high_cardinality": true
+      },
+      "SK_DPD_DEF": {
+        "kind": "numeric",
+        "count": 3840312,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "infinite": 0,
+        "zeros": 3750972,
+        "negatives": 0,
+        "min": 0.0,
+        "max": 3260.0,
+        "mean": 0.3316220140446922,
+        "std": 21.479228673245757,
+        "n_distinct": 378,
+        "high_cardinality": false
+      }
+    }
+  },
+  "_provenance": {
+    "timestamp_utc": "2026-08-15T17:53:38+00:00",
+    "git_revision": "unknown",
+    "python_version": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "packages": {
+      "numpy": "2.4.0",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "shap": "0.52.0",
+      "pyarrow": "25.0.1",
+      "fastapi": "0.141.1",
+      "pydantic": "2.13.4",
+      "joblib": "1.5.3"
+    }
+  }
+}

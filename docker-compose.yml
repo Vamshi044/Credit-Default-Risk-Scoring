@@ -1,0 +1,40 @@
+# Local run of the scoring service.
+#
+#   docker compose up --build
+#   curl http://localhost:8000/health
+#
+# Requires a trained artifact at models/decision_engine.joblib. Produce it with
+#   make features train calibrate threshold
+# before building.
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: credit-risk-api:latest
+    container_name: credit-risk-api
+    ports:
+      - "8000:8000"
+    environment:
+      # Overrides the packaged config without rebuilding the image; see
+      # src/utils/config.py for the CREDIT_RISK_SECTION__KEY convention.
+      CREDIT_RISK_API__LOG_LEVEL: "info"
+    volumes:
+      # Mount the artifact read-only so a retrained model can be swapped in
+      # without rebuilding. Comment out to rely on the baked-in copy.
+      - ./models:/app/models:ro
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    restart: unless-stopped
+    # The scoring path is CPU-bound and single-threaded per request; these
+    # limits reflect the developer machine, not a production sizing exercise.
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 2G

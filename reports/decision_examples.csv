@@ -1,0 +1,7 @@
+example,calibrated_pd,loan_amount_mu,applicant_breakeven_threshold,global_threshold,expected_profit_if_approved_mu,expected_outcome_if_rejected_mu,decision_global_policy,decision_applicant_policy
+applicant-01,0.01128,180000.0,0.17485,0.185,18790.0,-200.0,APPROVE,APPROVE
+applicant-02,0.04464,765000.0,0.18341,0.185,68272.0,-200.0,APPROVE,APPROVE
+applicant-03,0.15706,312768.0,0.1796,0.185,4347.0,-200.0,APPROVE,APPROVE
+applicant-04,0.28304,528939.0,0.18224,0.185,-34590.0,-200.0,REJECT,REJECT
+applicant-05,0.49501,447768.0,0.18155,0.185,-90731.0,-200.0,REJECT,REJECT
+applicant-06,0.01278,1886850.0,0.18498,0.185,209363.0,-200.0,APPROVE,APPROVE

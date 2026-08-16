@@ -1,0 +1,59 @@
+feature_pattern,category,explanation
+EXT_SOURCE,WEAK_EXTERNAL_SCORE,External credit score below the level typical of approved applicants
+BUREAU_OVERDUE,BUREAU_DELINQUENCY,Overdue balances recorded on existing credit bureau accounts
+BUREAU_DAY_OVERDUE,BUREAU_DELINQUENCY,Days past due recorded on existing credit bureau accounts
+BUREAU_MAX_OVERDUE,BUREAU_DELINQUENCY,History of significant overdue amounts on bureau accounts
+BUREAU_BB_DPD,BUREAU_DELINQUENCY,Months of delinquency recorded in credit bureau payment history
+BUREAU_BB_DELINQUENT,BUREAU_DELINQUENCY,Frequent delinquent months in credit bureau payment history
+BUREAU_BB_SEVERE,BUREAU_DELINQUENCY,Severe delinquency recorded in credit bureau payment history
+INST_LATE,LATE_PAYMENTS,Frequent late payments on previous instalment loans
+INST_DELAY,LATE_PAYMENTS,Payments on previous loans made later than scheduled
+INST_DAYS_LATE,LATE_PAYMENTS,Payments on previous loans made later than scheduled
+INST_MISSED,MISSED_PAYMENTS,Missed instalments on previous loans
+INST_SHORTFALL,UNDERPAYMENT,Previous instalments paid short of the scheduled amount
+INST_UNDERPAID,UNDERPAYMENT,Previous instalments paid short of the scheduled amount
+POS_DPD,LATE_PAYMENTS,Days past due recorded on previous point-of-sale or cash loans
+CC_DPD,LATE_PAYMENTS,Days past due recorded on a previous credit card
+CC_UTILISATION,HIGH_UTILISATION,High balance relative to the limit on existing credit cards
+CC_BALANCE,HIGH_UTILISATION,High outstanding balance on existing credit cards
+CC_ATM,CASH_ADVANCE_USE,Frequent cash withdrawals on existing credit cards
+CC_DRAWINGS,CASH_ADVANCE_USE,High level of drawings on existing credit cards
+BUREAU_DEBT_TO_CREDIT,HIGH_UTILISATION,High proportion of available credit already drawn down
+BUREAU_TOTAL_DEBT,HIGH_INDEBTEDNESS,High total outstanding debt across existing credit accounts
+BUREAU_AMT_DEBT,HIGH_INDEBTEDNESS,High total outstanding debt across existing credit accounts
+ANNUITY_TO_INCOME,DEBT_TO_INCOME,Loan repayment is high relative to declared income
+CREDIT_TO_INCOME,DEBT_TO_INCOME,Requested credit is high relative to declared income
+GOODS_TO_INCOME,DEBT_TO_INCOME,Purchase value is high relative to declared income
+CREDIT_TO_GOODS,BORROWING_ABOVE_PURCHASE,Requested credit exceeds the value of the goods being financed
+CREDIT_TO_ANNUITY,LOAN_TERM,Requested loan term is long relative to the repayment amount
+AMT_INCOME,LOW_INCOME,Declared income is low relative to the requested credit
+INCOME_PER_MEMBER,LOW_INCOME,Declared household income per member is low
+HAS_BUREAU_HISTORY,LIMITED_CREDIT_HISTORY,Little or no credit bureau history available
+HAS_INSTALLMENTS_HISTORY,LIMITED_CREDIT_HISTORY,Little or no previous repayment history with this lender
+HAS_CREDIT_CARD_HISTORY,LIMITED_CREDIT_HISTORY,No credit card history available
+BUREAU_HISTORY_LENGTH,LIMITED_CREDIT_HISTORY,Short credit bureau history
+BUREAU_COUNT,LIMITED_CREDIT_HISTORY,Few credit bureau accounts on record
+PREV_REFUS,PRIOR_REFUSALS,Previous credit applications with this lender were declined
+PREV_CODE_REJECT,PRIOR_REFUSALS,Previous credit applications with this lender were declined
+PREV_APPROVAL_RATIO,PRIOR_REFUSALS,Low proportion of previous applications approved
+PREV_CANCEL,PRIOR_CANCELLATIONS,Previous credit applications were cancelled
+PREV_COUNT,LIMITED_CREDIT_HISTORY,Few previous applications with this lender
+DAYS_EMPLOYED,EMPLOYMENT_TENURE,Short employment tenure at current employer
+EMPLOYED_YEARS,EMPLOYMENT_TENURE,Short employment tenure at current employer
+EMPLOYED_TO_AGE,EMPLOYMENT_TENURE,Short employment history relative to working age
+OCCUPATION_TYPE,OCCUPATION_RISK,Occupation category associated with higher observed default rates
+ORGANIZATION_TYPE,EMPLOYER_RISK,Employer category associated with higher observed default rates
+NAME_INCOME_TYPE,INCOME_SOURCE,Income source associated with higher observed default rates
+NAME_EDUCATION_TYPE,EDUCATION_LEVEL,Education category associated with higher observed default rates
+DAYS_LAST_PHONE_CHANGE,RECENT_CONTACT_CHANGE,Contact details changed recently
+DAYS_REGISTRATION,RECENT_REGISTRATION_CHANGE,Registration details changed recently
+DAYS_ID_PUBLISH,RECENT_ID_CHANGE,Identity document issued or updated recently
+REGION_RATING,REGION_RISK,Region of residence associated with higher observed default rates
+REG_CITY_NOT,ADDRESS_MISMATCH,Registered address differs from the stated working or contact address
+LIVE_CITY_NOT,ADDRESS_MISMATCH,Residential address differs from the stated working address
+AMT_REQ_CREDIT_BUREAU,RECENT_CREDIT_SEARCHES,Several recent credit bureau enquiries
+FLAG_DOCUMENT,DOCUMENTATION,Supporting documentation provided differs from the usual pattern
+DOCUMENT_COUNT,DOCUMENTATION,Fewer supporting documents provided than is typical
+AMT_CREDIT,LOAN_SIZE,Requested credit amount is large relative to the applicant profile
+AMT_ANNUITY,REPAYMENT_SIZE,Scheduled repayment amount is large relative to the applicant profile
+AMT_GOODS_PRICE,LOAN_SIZE,Value of the goods being financed is large relative to the profile

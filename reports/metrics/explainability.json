@@ -1,0 +1,806 @@
+{
+  "manifest_hash": "35e5438ca17436714161717c6cd092d795d6eea7c7cef1a808eae93e1ed3623e",
+  "shap": {
+    "sample_size": 5000,
+    "population": 61503,
+    "sampling": "uniform without replacement, seed 42",
+    "space": "raw LightGBM margin (log-odds)",
+    "explainer": "shap.TreeExplainer",
+    "expected_value": -2.9992825063582957,
+    "additivity_max_error": 2.5757174171303632e-14,
+    "additivity_tolerance": 0.001,
+    "additivity_ok": true,
+    "labels_used": false
+  },
+  "global_importance_top20": [
+    {
+      "feature": "APP_EXT_SOURCE_MEAN",
+      "mean_abs_shap": 0.3277524177493315,
+      "direction": -0.017623811022988285,
+      "share_of_total": 0.06990078474738495
+    },
+    {
+      "feature": "CODE_GENDER",
+      "mean_abs_shap": 0.10879069627808303,
+      "direction": NaN,
+      "share_of_total": 0.02320213255869392
+    },
+    {
+      "feature": "BUREAU_DEBT_TO_CREDIT_MAX",
+      "mean_abs_shap": 0.10229926665312651,
+      "direction": -0.18506172765798742,
+      "share_of_total": 0.021817685029571737
+    },
+    {
+      "feature": "ORGANIZATION_TYPE",
+      "mean_abs_shap": 0.10190645848479352,
+      "direction": NaN,
+      "share_of_total": 0.021733909601124222
+    },
+    {
+      "feature": "APP_CREDIT_TO_ANNUITY",
+      "mean_abs_shap": 0.09035514424794415,
+      "direction": -0.24737360904647182,
+      "share_of_total": 0.01927032463182293
+    },
+    {
+      "feature": "AMT_ANNUITY",
+      "mean_abs_shap": 0.08985661951897486,
+      "direction": 0.7886797336508992,
+      "share_of_total": 0.019164002701354113
+    },
+    {
+      "feature": "APP_CREDIT_TO_GOODS",
+      "mean_abs_shap": 0.08858937580796593,
+      "direction": -0.003685448303321072,
+      "share_of_total": 0.01889373366573876
+    },
+    {
+      "feature": "EXT_SOURCE_1",
+      "mean_abs_shap": 0.0731757346740712,
+      "direction": -0.8138607812644985,
+      "share_of_total": 0.01560641814119596
+    },
+    {
+      "feature": "INST_PAID_SUM",
+      "mean_abs_shap": 0.07182177217751656,
+      "direction": -0.6490195667986505,
+      "share_of_total": 0.015317654318559321
+    },
+    {
+      "feature": "APP_EXT_SOURCE_MAX",
+      "mean_abs_shap": 0.06972838359760392,
+      "direction": -0.017661237928142646,
+      "share_of_total": 0.014871190779031684
+    },
+    {
+      "feature": "POS_CNT_INSTALMENT_FUTURE_MEAN",
+      "mean_abs_shap": 0.0657552458253803,
+      "direction": 0.07219372255167011,
+      "share_of_total": 0.014023827241349667
+    },
+    {
+      "feature": "NAME_FAMILY_STATUS",
+      "mean_abs_shap": 0.06440545319371321,
+      "direction": NaN,
+      "share_of_total": 0.013735952738858801
+    },
+    {
+      "feature": "OCCUPATION_TYPE",
+      "mean_abs_shap": 0.0631671744439308,
+      "direction": NaN,
+      "share_of_total": 0.013471861151250741
+    },
+    {
+      "feature": "OWN_CAR_AGE",
+      "mean_abs_shap": 0.060186305365536576,
+      "direction": -0.8197590947886224,
+      "share_of_total": 0.012836121865970074
+    },
+    {
+      "feature": "NAME_EDUCATION_TYPE",
+      "mean_abs_shap": 0.05989512379325661,
+      "direction": NaN,
+      "share_of_total": 0.01277402065998625
+    },
+    {
+      "feature": "BUREAU_RECENT_AMT_CREDIT_SUM",
+      "mean_abs_shap": 0.05723910943657658,
+      "direction": 0.6604803519592984,
+      "share_of_total": 0.012207564158743146
+    },
+    {
+      "feature": "APP_EXT_SOURCE_MIN",
+      "mean_abs_shap": 0.0562705767338976,
+      "direction": -0.031181232784466637,
+      "share_of_total": 0.012001002155522333
+    },
+    {
+      "feature": "PREV_CNT_PAYMENT_MEAN",
+      "mean_abs_shap": 0.05511221635804754,
+      "direction": 0.09330321247349498,
+      "share_of_total": 0.01175395500984995
+    },
+    {
+      "feature": "PREV_AMT_ANNUITY_MEAN",
+      "mean_abs_shap": 0.05370467077336755,
+      "direction": -0.8701958911801331,
+      "share_of_total": 0.011453763354171313
+    },
+    {
+      "feature": "EXT_SOURCE_3",
+      "mean_abs_shap": 0.049855903619559834,
+      "direction": 0.29037238003686405,
+      "share_of_total": 0.010632924727843081
+    }
+  ],
+  "examples": [
+    {
+      "example": "low-risk approved",
+      "calibrated_pd": 0.00819,
+      "threshold": 0.185,
+      "decision": "APPROVE",
+      "loan_amount_mu": 2250000.0,
+      "raw_margin_log_odds": -4.72991,
+      "shap_base_value": -2.99928,
+      "shap_sum": -1.73063,
+      "additivity_error": 0.0,
+      "top_risk_factors": [
+        {
+          "feature": "AMT_CREDIT",
+          "value": 2250000.0,
+          "shap": 0.101852,
+          "reason": "Requested credit amount is large relative to the applicant profile"
+        },
+        {
+          "feature": "AMT_ANNUITY",
+          "value": 59485.5,
+          "shap": 0.073128,
+          "reason": "Scheduled repayment amount is large relative to the applicant profile"
+        },
+        {
+          "feature": "APP_EXT_SOURCE_MAX",
+          "value": 0.643026,
+          "shap": 0.071374,
+          "reason": "External credit score below the level typical of approved applicants"
+        }
+      ],
+      "top_protective_factors": [
+        {
+          "feature": "ORGANIZATION_TYPE",
+          "value": null,
+          "shap": -0.363144,
+          "reason": "Employer category associated with higher observed default rates"
+        },
+        {
+          "feature": "APP_CREDIT_TO_ANNUITY",
+          "value": 37.824345,
+          "shap": -0.301356,
+          "reason": "Requested loan term is long relative to the repayment amount"
+        },
+        {
+          "feature": "APP_EXT_SOURCE_MEAN",
+          "value": 0.595025,
+          "shap": -0.295593,
+          "reason": "External credit score below the level typical of approved applicants"
+        }
+      ],
+      "adverse_action_reasons": []
+    },
+    {
+      "example": "mid-risk approved",
+      "calibrated_pd": 0.04517,
+      "threshold": 0.185,
+      "decision": "APPROVE",
+      "loan_amount_mu": 983300.0,
+      "raw_margin_log_odds": -3.08792,
+      "shap_base_value": -2.99928,
+      "shap_sum": -0.08864,
+      "additivity_error": 0.0,
+      "top_risk_factors": [
+        {
+          "feature": "AMT_ANNUITY",
+          "value": 39127.5,
+          "shap": 0.091941,
+          "reason": "Scheduled repayment amount is large relative to the applicant profile"
+        },
+        {
+          "feature": "PREV_REFUSAL_RATIO",
+          "value": 0.454545,
+          "shap": 0.080382,
+          "reason": "Previous credit applications with this lender were declined"
+        },
+        {
+          "feature": "BUREAU_DEBT_TO_CREDIT_MAX",
+          "value": 0.94095,
+          "shap": 0.074077,
+          "reason": "High proportion of available credit already drawn down"
+        }
+      ],
+      "top_protective_factors": [
+        {
+          "feature": "INST_PAID_SUM",
+          "value": 1181840.375,
+          "shap": -0.113238,
+          "reason": "Other factors in the overall credit assessment"
+        },
+        {
+          "feature": "DAYS_ID_PUBLISH",
+          "value": -4966.0,
+          "shap": -0.110704,
+          "reason": "Identity document issued or updated recently"
+        },
+        {
+          "feature": "APP_CREDIT_TO_GOODS",
+          "value": 1.087119,
+          "shap": -0.078404,
+          "reason": "Requested credit exceeds the value of the goods being financed"
+        }
+      ],
+      "adverse_action_reasons": []
+    },
+    {
+      "example": "borderline approved",
+      "calibrated_pd": 0.17999,
+      "threshold": 0.185,
+      "decision": "APPROVE",
+      "loan_amount_mu": 545040.0,
+      "raw_margin_log_odds": -1.572,
+      "shap_base_value": -2.99928,
+      "shap_sum": 1.42728,
+      "additivity_error": 0.0,
+      "top_risk_factors": [
+        {
+          "feature": "INST_RECENT_DELAY_MAX",
+          "value": 22.0,
+          "shap": 0.298281,
+          "reason": "Other factors in the overall credit assessment"
+        },
+        {
+          "feature": "OCCUPATION_TYPE",
+          "value": null,
+          "shap": 0.147154,
+          "reason": "Occupation category associated with higher observed default rates"
+        },
+        {
+          "feature": "APP_CREDIT_TO_ANNUITY",
+          "value": 20.459459,
+          "shap": 0.136648,
+          "reason": "Requested loan term is long relative to the repayment amount"
+        }
+      ],
+      "top_protective_factors": [
+        {
+          "feature": "APP_EXT_SOURCE_MEAN",
+          "value": 0.559577,
+          "shap": -0.169109,
+          "reason": "External credit score below the level typical of approved applicants"
+        },
+        {
+          "feature": "OWN_CAR_AGE",
+          "value": 10.0,
+          "shap": -0.13336,
+          "reason": "Other factors in the overall credit assessment"
+        },
+        {
+          "feature": "BUREAU_DEBT_TO_CREDIT_MAX",
+          "value": 0.0,
+          "shap": -0.085305,
+          "reason": "High proportion of available credit already drawn down"
+        }
+      ],
+      "adverse_action_reasons": []
+    },
+    {
+      "example": "borderline rejected",
+      "calibrated_pd": 0.18993,
+      "threshold": 0.185,
+      "decision": "REJECT",
+      "loan_amount_mu": 1160973.0,
+      "raw_margin_log_odds": -1.50306,
+      "shap_base_value": -2.99928,
+      "shap_sum": 1.49623,
+      "additivity_error": 0.0,
+      "top_risk_factors": [
+        {
+          "feature": "APP_EXT_SOURCE_MEAN",
+          "value": 0.22477,
+          "shap": 0.822214,
+          "reason": "External credit score below the level typical of approved applicants"
+        },
+        {
+          "feature": "AMT_ANNUITY",
+          "value": 34074.0,
+          "shap": 0.160061,
+          "reason": "Scheduled repayment amount is large relative to the applicant profile"
+        },
+        {
+          "feature": "APP_CREDIT_TO_GOODS",
+          "value": 1.277198,
+          "shap": 0.104573,
+          "reason": "Requested credit exceeds the value of the goods being financed"
+        }
+      ],
+      "top_protective_factors": [
+        {
+          "feature": "ORGANIZATION_TYPE",
+          "value": null,
+          "shap": -0.199024,
+          "reason": "Employer category associated with higher observed default rates"
+        },
+        {
+          "feature": "APP_CREDIT_TO_ANNUITY",
+          "value": 34.072109,
+          "shap": -0.110217,
+          "reason": "Requested loan term is long relative to the repayment amount"
+        },
+        {
+          "feature": "BUREAU_DAYS_ENDDATE_FACT_MAX",
+          "value": -47.0,
+          "shap": -0.107048,
+          "reason": "Other factors in the overall credit assessment"
+        }
+      ],
+      "adverse_action_reasons": [
+        "External credit score below the level typical of approved applicants",
+        "Scheduled repayment amount is large relative to the applicant profile",
+        "Requested credit exceeds the value of the goods being financed"
+      ]
+    },
+    {
+      "example": "high-risk rejected",
+      "calibrated_pd": 0.48631,
+      "threshold": 0.185,
+      "decision": "REJECT",
+      "loan_amount_mu": 490536.0,
+      "raw_margin_log_odds": 0.15977,
+      "shap_base_value": -2.99928,
+      "shap_sum": 3.15906,
+      "additivity_error": 0.0,
+      "top_risk_factors": [
+        {
+          "feature": "APP_EXT_SOURCE_MEAN",
+          "value": 0.365427,
+          "shap": 0.401916,
+          "reason": "External credit score below the level typical of approved applicants"
+        },
+        {
+          "feature": "INST_PAID_SUM",
+          "value": 24478.650391,
+          "shap": 0.213292,
+          "reason": "Other factors in the overall credit assessment"
+        },
+        {
+          "feature": "OCCUPATION_TYPE",
+          "value": null,
+          "shap": 0.168377,
+          "reason": "Occupation category associated with higher observed default rates"
+        }
+      ],
+      "top_protective_factors": [
+        {
+          "feature": "PREV_ANNUITY_TO_CREDIT_MEAN",
+          "value": 0.2039,
+          "shap": -0.061218,
+          "reason": "Other factors in the overall credit assessment"
+        },
+        {
+          "feature": "APP_EXT_SOURCE_STD",
+          "value": null,
+          "shap": -0.027385,
+          "reason": "External credit score below the level typical of approved applicants"
+        },
+        {
+          "feature": "PREV_CREDIT_TO_GOODS_MEAN",
+          "value": 0.9,
+          "shap": -0.026646,
+          "reason": "Requested credit exceeds the value of the goods being financed"
+        }
+      ],
+      "adverse_action_reasons": [
+        "External credit score below the level typical of approved applicants",
+        "Other factors in the overall credit assessment",
+        "Occupation category associated with higher observed default rates"
+      ]
+    },
+    {
+      "example": "large-exposure applicant",
+      "calibrated_pd": 0.05601,
+      "threshold": 0.185,
+      "decision": "APPROVE",
+      "loan_amount_mu": 3375000.0,
+      "raw_margin_log_odds": -2.87121,
+      "shap_base_value": -2.99928,
+      "shap_sum": 0.12807,
+      "additivity_error": 0.0,
+      "top_risk_factors": [
+        {
+          "feature": "BUREAU_RECENT_AMT_CREDIT_SUM",
+          "value": 6975000.0,
+          "shap": 0.346236,
+          "reason": "Requested credit amount is large relative to the applicant profile"
+        },
+        {
+          "feature": "BUREAU_DEBT_TO_CREDIT_MAX",
+          "value": 1.0,
+          "shap": 0.2366,
+          "reason": "High proportion of available credit already drawn down"
+        },
+        {
+          "feature": "ORGANIZATION_TYPE",
+          "value": null,
+          "shap": 0.116132,
+          "reason": "Employer category associated with higher observed default rates"
+        }
+      ],
+      "top_protective_factors": [
+        {
+          "feature": "APP_CREDIT_TO_ANNUITY",
+          "value": 39.556961,
+          "shap": -0.390406,
+          "reason": "Requested loan term is long relative to the repayment amount"
+        },
+        {
+          "feature": "NAME_EDUCATION_TYPE",
+          "value": null,
+          "shap": -0.199306,
+          "reason": "Education category associated with higher observed default rates"
+        },
+        {
+          "feature": "BUREAU_CREDIT_TYPE_Mortgage_SHARE",
+          "value": 0.083333,
+          "shap": -0.181451,
+          "reason": "Other factors in the overall credit assessment"
+        }
+      ],
+      "adverse_action_reasons": []
+    }
+  ],
+  "reason_code_validation": {
+    "n_checked": 18,
+    "all_features_exist": true,
+    "all_increase_risk": true,
+    "all_categories_match": true,
+    "none_protected": true,
+    "deterministic": true
+  },
+  "reason_code_coverage": {
+    "n_rejected_audited": 500,
+    "category_counts": {
+      "WEAK_EXTERNAL_SCORE": 452,
+      "OTHER_MODEL_FACTOR": 324,
+      "HIGH_UTILISATION": 176,
+      "LOAN_TERM": 118,
+      "BORROWING_ABOVE_PURCHASE": 99,
+      "EMPLOYER_RISK": 80,
+      "REPAYMENT_SIZE": 58,
+      "LOAN_SIZE": 54,
+      "RECENT_ID_CHANGE": 31,
+      "OCCUPATION_RISK": 28,
+      "REGION_RISK": 25,
+      "UNDERPAYMENT": 13,
+      "DEBT_TO_INCOME": 11,
+      "BUREAU_DELINQUENCY": 10,
+      "PRIOR_REFUSALS": 6,
+      "ADDRESS_MISMATCH": 5,
+      "LATE_PAYMENTS": 5,
+      "HIGH_INDEBTEDNESS": 4,
+      "RECENT_REGISTRATION_CHANGE": 1
+    },
+    "generic_fallback_used": 324,
+    "generic_share": 0.216
+  },
+  "reason_code_catalogue": [
+    {
+      "feature_pattern": "EXT_SOURCE",
+      "category": "WEAK_EXTERNAL_SCORE",
+      "explanation": "External credit score below the level typical of approved applicants"
+    },
+    {
+      "feature_pattern": "BUREAU_OVERDUE",
+      "category": "BUREAU_DELINQUENCY",
+      "explanation": "Overdue balances recorded on existing credit bureau accounts"
+    },
+    {
+      "feature_pattern": "BUREAU_DAY_OVERDUE",
+      "category": "BUREAU_DELINQUENCY",
+      "explanation": "Days past due recorded on existing credit bureau accounts"
+    },
+    {
+      "feature_pattern": "BUREAU_MAX_OVERDUE",
+      "category": "BUREAU_DELINQUENCY",
+      "explanation": "History of significant overdue amounts on bureau accounts"
+    },
+    {
+      "feature_pattern": "BUREAU_BB_DPD",
+      "category": "BUREAU_DELINQUENCY",
+      "explanation": "Months of delinquency recorded in credit bureau payment history"
+    },
+    {
+      "feature_pattern": "BUREAU_BB_DELINQUENT",
+      "category": "BUREAU_DELINQUENCY",
+      "explanation": "Frequent delinquent months in credit bureau payment history"
+    },
+    {
+      "feature_pattern": "BUREAU_BB_SEVERE",
+      "category": "BUREAU_DELINQUENCY",
+      "explanation": "Severe delinquency recorded in credit bureau payment history"
+    },
+    {
+      "feature_pattern": "INST_LATE",
+      "category": "LATE_PAYMENTS",
+      "explanation": "Frequent late payments on previous instalment loans"
+    },
+    {
+      "feature_pattern": "INST_DELAY",
+      "category": "LATE_PAYMENTS",
+      "explanation": "Payments on previous loans made later than scheduled"
+    },
+    {
+      "feature_pattern": "INST_DAYS_LATE",
+      "category": "LATE_PAYMENTS",
+      "explanation": "Payments on previous loans made later than scheduled"
+    },
+    {
+      "feature_pattern": "INST_MISSED",
+      "category": "MISSED_PAYMENTS",
+      "explanation": "Missed instalments on previous loans"
+    },
+    {
+      "feature_pattern": "INST_SHORTFALL",
+      "category": "UNDERPAYMENT",
+      "explanation": "Previous instalments paid short of the scheduled amount"
+    },
+    {
+      "feature_pattern": "INST_UNDERPAID",
+      "category": "UNDERPAYMENT",
+      "explanation": "Previous instalments paid short of the scheduled amount"
+    },
+    {
+      "feature_pattern": "POS_DPD",
+      "category": "LATE_PAYMENTS",
+      "explanation": "Days past due recorded on previous point-of-sale or cash loans"
+    },
+    {
+      "feature_pattern": "CC_DPD",
+      "category": "LATE_PAYMENTS",
+      "explanation": "Days past due recorded on a previous credit card"
+    },
+    {
+      "feature_pattern": "CC_UTILISATION",
+      "category": "HIGH_UTILISATION",
+      "explanation": "High balance relative to the limit on existing credit cards"
+    },
+    {
+      "feature_pattern": "CC_BALANCE",
+      "category": "HIGH_UTILISATION",
+      "explanation": "High outstanding balance on existing credit cards"
+    },
+    {
+      "feature_pattern": "CC_ATM",
+      "category": "CASH_ADVANCE_USE",
+      "explanation": "Frequent cash withdrawals on existing credit cards"
+    },
+    {
+      "feature_pattern": "CC_DRAWINGS",
+      "category": "CASH_ADVANCE_USE",
+      "explanation": "High level of drawings on existing credit cards"
+    },
+    {
+      "feature_pattern": "BUREAU_DEBT_TO_CREDIT",
+      "category": "HIGH_UTILISATION",
+      "explanation": "High proportion of available credit already drawn down"
+    },
+    {
+      "feature_pattern": "BUREAU_TOTAL_DEBT",
+      "category": "HIGH_INDEBTEDNESS",
+      "explanation": "High total outstanding debt across existing credit accounts"
+    },
+    {
+      "feature_pattern": "BUREAU_AMT_DEBT",
+      "category": "HIGH_INDEBTEDNESS",
+      "explanation": "High total outstanding debt across existing credit accounts"
+    },
+    {
+      "feature_pattern": "ANNUITY_TO_INCOME",
+      "category": "DEBT_TO_INCOME",
+      "explanation": "Loan repayment is high relative to declared income"
+    },
+    {
+      "feature_pattern": "CREDIT_TO_INCOME",
+      "category": "DEBT_TO_INCOME",
+      "explanation": "Requested credit is high relative to declared income"
+    },
+    {
+      "feature_pattern": "GOODS_TO_INCOME",
+      "category": "DEBT_TO_INCOME",
+      "explanation": "Purchase value is high relative to declared income"
+    },
+    {
+      "feature_pattern": "CREDIT_TO_GOODS",
+      "category": "BORROWING_ABOVE_PURCHASE",
+      "explanation": "Requested credit exceeds the value of the goods being financed"
+    },
+    {
+      "feature_pattern": "CREDIT_TO_ANNUITY",
+      "category": "LOAN_TERM",
+      "explanation": "Requested loan term is long relative to the repayment amount"
+    },
+    {
+      "feature_pattern": "AMT_INCOME",
+      "category": "LOW_INCOME",
+      "explanation": "Declared income is low relative to the requested credit"
+    },
+    {
+      "feature_pattern": "INCOME_PER_MEMBER",
+      "category": "LOW_INCOME",
+      "explanation": "Declared household income per member is low"
+    },
+    {
+      "feature_pattern": "HAS_BUREAU_HISTORY",
+      "category": "LIMITED_CREDIT_HISTORY",
+      "explanation": "Little or no credit bureau history available"
+    },
+    {
+      "feature_pattern": "HAS_INSTALLMENTS_HISTORY",
+      "category": "LIMITED_CREDIT_HISTORY",
+      "explanation": "Little or no previous repayment history with this lender"
+    },
+    {
+      "feature_pattern": "HAS_CREDIT_CARD_HISTORY",
+      "category": "LIMITED_CREDIT_HISTORY",
+      "explanation": "No credit card history available"
+    },
+    {
+      "feature_pattern": "BUREAU_HISTORY_LENGTH",
+      "category": "LIMITED_CREDIT_HISTORY",
+      "explanation": "Short credit bureau history"
+    },
+    {
+      "feature_pattern": "BUREAU_COUNT",
+      "category": "LIMITED_CREDIT_HISTORY",
+      "explanation": "Few credit bureau accounts on record"
+    },
+    {
+      "feature_pattern": "PREV_REFUS",
+      "category": "PRIOR_REFUSALS",
+      "explanation": "Previous credit applications with this lender were declined"
+    },
+    {
+      "feature_pattern": "PREV_CODE_REJECT",
+      "category": "PRIOR_REFUSALS",
+      "explanation": "Previous credit applications with this lender were declined"
+    },
+    {
+      "feature_pattern": "PREV_APPROVAL_RATIO",
+      "category": "PRIOR_REFUSALS",
+      "explanation": "Low proportion of previous applications approved"
+    },
+    {
+      "feature_pattern": "PREV_CANCEL",
+      "category": "PRIOR_CANCELLATIONS",
+      "explanation": "Previous credit applications were cancelled"
+    },
+    {
+      "feature_pattern": "PREV_COUNT",
+      "category": "LIMITED_CREDIT_HISTORY",
+      "explanation": "Few previous applications with this lender"
+    },
+    {
+      "feature_pattern": "DAYS_EMPLOYED",
+      "category": "EMPLOYMENT_TENURE",
+      "explanation": "Short employment tenure at current employer"
+    },
+    {
+      "feature_pattern": "EMPLOYED_YEARS",
+      "category": "EMPLOYMENT_TENURE",
+      "explanation": "Short employment tenure at current employer"
+    },
+    {
+      "feature_pattern": "EMPLOYED_TO_AGE",
+      "category": "EMPLOYMENT_TENURE",
+      "explanation": "Short employment history relative to working age"
+    },
+    {
+      "feature_pattern": "OCCUPATION_TYPE",
+      "category": "OCCUPATION_RISK",
+      "explanation": "Occupation category associated with higher observed default rates"
+    },
+    {
+      "feature_pattern": "ORGANIZATION_TYPE",
+      "category": "EMPLOYER_RISK",
+      "explanation": "Employer category associated with higher observed default rates"
+    },
+    {
+      "feature_pattern": "NAME_INCOME_TYPE",
+      "category": "INCOME_SOURCE",
+      "explanation": "Income source associated with higher observed default rates"
+    },
+    {
+      "feature_pattern": "NAME_EDUCATION_TYPE",
+      "category": "EDUCATION_LEVEL",
+      "explanation": "Education category associated with higher observed default rates"
+    },
+    {
+      "feature_pattern": "DAYS_LAST_PHONE_CHANGE",
+      "category": "RECENT_CONTACT_CHANGE",
+      "explanation": "Contact details changed recently"
+    },
+    {
+      "feature_pattern": "DAYS_REGISTRATION",
+      "category": "RECENT_REGISTRATION_CHANGE",
+      "explanation": "Registration details changed recently"
+    },
+    {
+      "feature_pattern": "DAYS_ID_PUBLISH",
+      "category": "RECENT_ID_CHANGE",
+      "explanation": "Identity document issued or updated recently"
+    },
+    {
+      "feature_pattern": "REGION_RATING",
+      "category": "REGION_RISK",
+      "explanation": "Region of residence associated with higher observed default rates"
+    },
+    {
+      "feature_pattern": "REG_CITY_NOT",
+      "category": "ADDRESS_MISMATCH",
+      "explanation": "Registered address differs from the stated working or contact address"
+    },
+    {
+      "feature_pattern": "LIVE_CITY_NOT",
+      "category": "ADDRESS_MISMATCH",
+      "explanation": "Residential address differs from the stated working address"
+    },
+    {
+      "feature_pattern": "AMT_REQ_CREDIT_BUREAU",
+      "category": "RECENT_CREDIT_SEARCHES",
+      "explanation": "Several recent credit bureau enquiries"
+    },
+    {
+      "feature_pattern": "FLAG_DOCUMENT",
+      "category": "DOCUMENTATION",
+      "explanation": "Supporting documentation provided differs from the usual pattern"
+    },
+    {
+      "feature_pattern": "DOCUMENT_COUNT",
+      "category": "DOCUMENTATION",
+      "explanation": "Fewer supporting documents provided than is typical"
+    },
+    {
+      "feature_pattern": "AMT_CREDIT",
+      "category": "LOAN_SIZE",
+      "explanation": "Requested credit amount is large relative to the applicant profile"
+    },
+    {
+      "feature_pattern": "AMT_ANNUITY",
+      "category": "REPAYMENT_SIZE",
+      "explanation": "Scheduled repayment amount is large relative to the applicant profile"
+    },
+    {
+      "feature_pattern": "AMT_GOODS_PRICE",
+      "category": "LOAN_SIZE",
+      "explanation": "Value of the goods being financed is large relative to the profile"
+    }
+  ],
+  "runtime_seconds": 21.2,
+  "_provenance": {
+    "timestamp_utc": "2026-08-15T21:09:26+00:00",
+    "git_revision": "unknown",
+    "python_version": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "packages": {
+      "numpy": "2.4.0",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "shap": "0.52.0",
+      "pyarrow": "25.0.1",
+      "fastapi": "0.141.1",
+      "pydantic": "2.13.4",
+      "joblib": "1.5.3"
+    }
+  }
+}

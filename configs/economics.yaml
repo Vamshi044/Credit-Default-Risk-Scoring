@@ -1,0 +1,112 @@
+# =============================================================================
+# Economic assumptions for the lending decision
+# =============================================================================
+# EVERY VALUE HERE IS A PROJECT ASSUMPTION, NOT A MEASURED FACT.
+#
+# Home Credit publishes none of these: not its net interest margin, not its
+# collections recovery rate, not its cost to originate a loan. Nothing in the
+# dataset reveals them either. The numbers below are plausible values for
+# unsecured consumer instalment lending, chosen so the decision problem is
+# well posed - they are NOT claims about Home Credit's actual economics, and
+# no figure here was taken from any bank's published accounts.
+#
+# Because they are assumptions, the conclusions that depend on them are
+# reported together with a sensitivity analysis over the ranges at the bottom
+# of this file. Read any single "optimal threshold" as conditional on these
+# inputs.
+#
+# Amounts are in the dataset's native MONETARY UNITS (MU). Home Credit does not
+# disclose the currency and this project does not guess.
+#
+# This file is merged over the `business` section of config.yaml, so editing it
+# changes the decision policy without touching any code.
+# =============================================================================
+
+business:
+  # ---------------------------------------------------------------------------
+  # Exposure
+  # ---------------------------------------------------------------------------
+  # The principal at risk. AMT_CREDIT is the credit amount of the loan being
+  # applied for, which is the natural exposure measure in this dataset.
+  exposure_column: "AMT_CREDIT"
+
+  # ---------------------------------------------------------------------------
+  # Revenue side
+  # ---------------------------------------------------------------------------
+  # Net interest margin earned over the life of a loan that is repaid in full,
+  # as a fraction of principal. Already net of funding cost. 0.12 means a
+  # 100,000 MU loan repaid in full contributes 12,000 MU of margin.
+  #
+  # ASSUMPTION. Consumer instalment lending margins vary widely by market,
+  # tenor and product.
+  margin_rate: 0.12
+
+  # ---------------------------------------------------------------------------
+  # Loss side
+  # ---------------------------------------------------------------------------
+  # Exposure at default, as a fraction of original principal. Defaults rarely
+  # occur at disbursement; some principal has normally been repaid by then.
+  # 0.75 means three quarters of the principal is still outstanding when the
+  # default happens.
+  #
+  # ASSUMPTION.
+  ead_fraction: 0.75
+
+  # Fraction of the exposure at default that is eventually recovered through
+  # collections, sale of the debt, or legal process.
+  # Loss given default is LGD = 1 - recovery_rate, so 0.30 implies LGD = 0.70.
+  #
+  # ASSUMPTION. Unsecured consumer recovery rates are typically low.
+  recovery_rate: 0.30
+
+  # ---------------------------------------------------------------------------
+  # Costs
+  # ---------------------------------------------------------------------------
+  # Fixed cost in MU to originate and service one APPROVED loan: underwriting,
+  # disbursement, servicing over the life of the loan.
+  #
+  # ASSUMPTION.
+  origination_cost: 1500.0
+
+  # Fixed cost in MU of underwriting an application that is then DECLINED.
+  # Modelling this matters: without it the optimiser treats rejection as free
+  # and drifts toward approving nobody under adverse parameter settings.
+  #
+  # ASSUMPTION.
+  rejection_cost: 200.0
+
+  # ---------------------------------------------------------------------------
+  # Threshold search
+  # ---------------------------------------------------------------------------
+  threshold_grid:
+    start: 0.005
+    stop: 0.995
+    num: 199
+
+  # ---------------------------------------------------------------------------
+  # Risk appetite
+  # ---------------------------------------------------------------------------
+  # Maximum tolerable default rate inside the approved book. Reported at
+  # several levels rather than one, because risk appetite is a policy choice
+  # made by a credit committee, not something a model can derive.
+  max_bad_rate: 0.05
+  bad_rate_ceilings: [0.02, 0.03, 0.04, 0.05, 0.06, 0.07]
+
+  # ---------------------------------------------------------------------------
+  # Sensitivity ranges
+  # ---------------------------------------------------------------------------
+  # Every headline number is re-derived across these ranges so the report can
+  # state whether a conclusion is robust or is an artefact of a guessed input.
+  sensitivity:
+    margin_rate: [0.06, 0.09, 0.12, 0.15, 0.20]
+    recovery_rate: [0.0, 0.15, 0.30, 0.45, 0.60]
+    ead_fraction: [0.50, 0.65, 0.75, 0.85, 1.00]
+    origination_cost: [0.0, 750.0, 1500.0, 3000.0, 6000.0]
+
+  # ---------------------------------------------------------------------------
+  # Uncertainty
+  # ---------------------------------------------------------------------------
+  bootstrap:
+    n_resamples: 1000
+    seed: 42
+    confidence: 0.95

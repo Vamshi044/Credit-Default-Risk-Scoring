@@ -1,0 +1,276 @@
+{
+  "target": {
+    "n_train": 172205,
+    "n_defaults": 13902,
+    "default_rate": 0.08072936325890653,
+    "imbalance_ratio": 11.38706660912099
+  },
+  "missingness": {
+    "columns_over_50pct": 41,
+    "columns_over_20pct": 50,
+    "columns_with_none": 55,
+    "top_10": {
+      "COMMONAREA_AVG": 0.6983072500798467,
+      "COMMONAREA_MODE": 0.6983072500798467,
+      "COMMONAREA_MEDI": 0.6983072500798467,
+      "NONLIVINGAPARTMENTS_MEDI": 0.6938300281641068,
+      "NONLIVINGAPARTMENTS_MODE": 0.6938300281641068,
+      "NONLIVINGAPARTMENTS_AVG": 0.6938300281641068,
+      "FONDKAPREMONT_MODE": 0.6834354403182253,
+      "LIVINGAPARTMENTS_AVG": 0.6829941058621991,
+      "LIVINGAPARTMENTS_MEDI": 0.6829941058621991,
+      "LIVINGAPARTMENTS_MODE": 0.6829941058621991
+    }
+  },
+  "ext_sources": {
+    "EXT_SOURCE_1": {
+      "missing_pct": 0.562922098661479,
+      "mean_repaid": 0.5107029676437378,
+      "mean_default": 0.38421329855918884,
+      "correlation_with_target": -0.15757234198090353,
+      "default_rate_when_missing": 0.08529162970145866,
+      "default_rate_when_present": 0.07485352146358962
+    },
+    "EXT_SOURCE_2": {
+      "missing_pct": 0.0021195667953892165,
+      "mean_repaid": 0.5231636166572571,
+      "mean_default": 0.4123901426792145,
+      "correlation_with_target": -0.1579770813378151,
+      "default_rate_when_missing": 0.07671232876712329,
+      "default_rate_when_present": 0.08073789571694599
+    },
+    "EXT_SOURCE_3": {
+      "missing_pct": 0.1982985395313725,
+      "mean_repaid": 0.5213483572006226,
+      "mean_default": 0.390820175409317,
+      "correlation_with_target": -0.1796935734457887,
+      "default_rate_when_missing": 0.09294834250907813,
+      "default_rate_when_present": 0.07770703405115278
+    }
+  },
+  "age": {
+    "mean_years": 43.87412096445784,
+    "youngest": 20.503764544832308,
+    "oldest": 68.99383983572895,
+    "default_rate_by_band": {
+      "(0, 25]": 0.12510785159620363,
+      "(25, 30]": 0.11122504047490556,
+      "(30, 35]": 0.10247109498979823,
+      "(35, 40]": 0.08927978758712247,
+      "(40, 50]": 0.07721980642446345,
+      "(50, 60]": 0.06031837612441321,
+      "(60, 100]": 0.04863407437554052
+    }
+  },
+  "days_employed_sentinel": {
+    "sentinel_value": 365243,
+    "share_of_rows": 0.17905403443570164,
+    "default_rate_sentinel": 0.053674515145618475,
+    "default_rate_real": 0.08663021411746398
+  },
+  "ratio_features": {
+    "CREDIT_TO_INCOME": {
+      "median_repaid": 3.262763738632202,
+      "median_default": 3.243499994277954,
+      "cohens_d": -0.03248792886734009
+    },
+    "ANNUITY_TO_INCOME": {
+      "median_repaid": 0.16244444251060486,
+      "median_default": 0.16902858018875122,
+      "cohens_d": 0.05117570236325264
+    },
+    "CREDIT_TO_ANNUITY": {
+      "median_repaid": 20.0,
+      "median_default": 20.0,
+      "cohens_d": -0.12612922489643097
+    },
+    "CREDIT_TO_GOODS": {
+      "median_repaid": 1.1188000440597534,
+      "median_default": 1.1452000141143799,
+      "cohens_d": 0.24198664724826813
+    }
+  },
+  "categoricals": {
+    "NAME_EDUCATION_TYPE": {
+      "n_levels": 5,
+      "spread_pp": 5.50554029153224,
+      "rates": {
+        "Lower secondary": 0.1086443079829948,
+        "Incomplete higher": 0.08962669877859969,
+        "Secondary / secondary special": 0.08916218293620293,
+        "Higher education": 0.0535889050676724
+      }
+    },
+    "NAME_INCOME_TYPE": {
+      "n_levels": 8,
+      "spread_pp": 4.185938804726779,
+      "rates": {
+        "Working": 0.0955066910864167,
+        "Commercial associate": 0.07602514217300209,
+        "State servant": 0.057010031808172254,
+        "Pensioner": 0.05364730303914891
+      }
+    },
+    "CODE_GENDER": {
+      "n_levels": 3,
+      "spread_pp": 3.1054784397763697,
+      "rates": {
+        "M": 0.10114778834579455,
+        "F": 0.07009300394803085
+      }
+    },
+    "NAME_FAMILY_STATUS": {
+      "n_levels": 6,
+      "spread_pp": 4.221957797978121,
+      "rates": {
+        "Single / not married": 0.10102987821592199,
+        "Civil marriage": 0.09970444538271307,
+        "Separated": 0.07908738389394895,
+        "Married": 0.0751010399164434,
+        "Widow": 0.05881030023614078
+      }
+    },
+    "OCCUPATION_TYPE": {
+      "n_levels": 18,
+      "spread_pp": 13.353778539777597,
+      "rates": {
+        "Low-skill Laborers": 0.18227424749163879,
+        "Waiters/barmen staff": 0.11363636363636363,
+        "Drivers": 0.11128048780487805,
+        "Laborers": 0.1069383794274624,
+        "Security staff": 0.10591653460116218,
+        "Cooking staff": 0.10067319461444309,
+        "Cleaning staff": 0.09774723176785033,
+        "Sales staff": 0.09618388752510601,
+        "Secretaries": 0.07280219780219781,
+        "Private service staff": 0.06929347826086957,
+        "Medicine staff": 0.06804424963473178,
+        "Core staff": 0.06283266259898741,
+        "High skill tech staff": 0.061844371379364334,
+        "Managers": 0.061658161131096796,
+        "Accountants": 0.048736462093862815
+      }
+    },
+    "NAME_CONTRACT_TYPE": {
+      "n_levels": 2,
+      "spread_pp": 2.8414432941047063,
+      "rates": {
+        "Cash loans": 0.08344301131876809,
+        "Revolving loans": 0.05502857837772103
+      }
+    }
+  },
+  "outliers": {
+    "income_max": 18000090.0,
+    "income_p99": 463500.0,
+    "income_max_over_p99": 38.83514404296875,
+    "credit_exceeds_goods_price_pct": 0.6450335356116257,
+    "default_rate_credit_over_goods": 0.08774014656367597,
+    "default_rate_credit_under_goods": 0.06798959543246029
+  },
+  "correlations": {
+    "top_positive": {
+      "DAYS_BIRTH": 0.0799340841964839,
+      "REGION_RATING_CLIENT_W_CITY": 0.06073848517633247,
+      "REGION_RATING_CLIENT": 0.058325546819841916,
+      "DAYS_LAST_PHONE_CHANGE": 0.055771117825660854,
+      "REG_CITY_NOT_WORK_CITY": 0.050345372904408804,
+      "DAYS_ID_PUBLISH": 0.05023695206609499,
+      "FLAG_EMP_PHONE": 0.04636075366862035,
+      "REG_CITY_NOT_LIVE_CITY": 0.044739374697242,
+      "FLAG_DOCUMENT_3": 0.04399356895034665,
+      "DAYS_REGISTRATION": 0.04291073487360786
+    },
+    "top_negative": {
+      "EXT_SOURCE_3": -0.179693573445786,
+      "EXT_SOURCE_2": -0.1579770813378164,
+      "EXT_SOURCE_1": -0.1575723419809029,
+      "FLOORSMAX_AVG": -0.046275543672157984,
+      "FLOORSMAX_MEDI": -0.04604104974094131,
+      "FLOORSMAX_MODE": -0.04534449815332825,
+      "DAYS_EMPLOYED": -0.045328823503003594,
+      "AMT_GOODS_PRICE": -0.04072254365131376,
+      "REGION_POPULATION_RELATIVE": -0.03692008507615961,
+      "ELEVATORS_AVG": -0.036105118737103994
+    },
+    "max_abs_correlation_with_target": 0.179693573445786,
+    "redundant_pairs_over_0.90": [
+      {
+        "a": "REGION_RATING_CLIENT_W_CITY",
+        "b": "REGION_RATING_CLIENT",
+        "r": 0.9516449634491599
+      },
+      {
+        "a": "FLAG_EMP_PHONE",
+        "b": "DAYS_EMPLOYED",
+        "r": -0.9997074564842987
+      },
+      {
+        "a": "FLOORSMAX_AVG",
+        "b": "FLOORSMAX_MEDI",
+        "r": 0.9970982625103563
+      },
+      {
+        "a": "FLOORSMAX_AVG",
+        "b": "FLOORSMAX_MODE",
+        "r": 0.9854067670923373
+      },
+      {
+        "a": "FLOORSMAX_MEDI",
+        "b": "FLOORSMAX_MODE",
+        "r": 0.9879015876930698
+      }
+    ]
+  },
+  "bureau": {
+    "applicants_with_history": 147624,
+    "applicants_without_history_pct": 0.14274266136291047,
+    "default_rate_no_history": 0.10133843212237094,
+    "default_rate_with_history": 0.07729772936649867,
+    "median_credits": 4.0,
+    "any_overdue_pct": 0.012884083888798569,
+    "default_rate_any_overdue": 0.1598317560462671,
+    "default_rate_no_overdue": 0.07622047460232498,
+    "median_debt_to_credit": 0.20831139385700226
+  },
+  "installments": {
+    "applicants_with_history": 163360,
+    "median_instalments": 24.0,
+    "mean_late_share": 0.08054191742380665,
+    "default_rate_by_late_share": {
+      "(-0.001, 0.0]": 0.06822785306378475,
+      "(0.0, 0.05]": 0.06856142241379311,
+      "(0.05, 0.15]": 0.09075979176995538,
+      "(0.15, 0.3]": 0.10625060756294352,
+      "(0.3, 1.0]": 0.12714395426230907
+    },
+    "any_shortfall_pct": 0.2943315377081293,
+    "default_rate_any_shortfall": 0.1006821679630631,
+    "default_rate_no_shortfall": 0.07383889380454206
+  },
+  "_policy": {
+    "split_used": "train",
+    "n_train": 172205,
+    "note": "validation, calibration and test rows were never read by this script"
+  },
+  "_provenance": {
+    "timestamp_utc": "2026-08-15T17:59:19+00:00",
+    "git_revision": "unknown",
+    "python_version": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "packages": {
+      "numpy": "2.4.0",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "shap": "0.52.0",
+      "pyarrow": "25.0.1",
+      "fastapi": "0.141.1",
+      "pydantic": "2.13.4",
+      "joblib": "1.5.3"
+    }
+  }
+}

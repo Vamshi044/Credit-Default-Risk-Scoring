@@ -1,0 +1,9 @@
+column,kind,missing,missing_pct,n_distinct,description
+CNT_INSTALMENT_FUTURE,numeric,26087,0.002608345786642174,79.0,Installments left to pay on the previous credit
+CNT_INSTALMENT,numeric,26071,0.0026067460038926714,73.0,Term of previous credit (can change over time)
+SK_ID_CURR,numeric,0,0.0,,ID of loan in our sample
+SK_ID_PREV,numeric,0,0.0,,"ID of previous credit in Home Credit related to loan in our sample. (One loan in our sample can have 0,1,2 or more previous loans in Home Credit)"
+MONTHS_BALANCE,numeric,0,0.0,96.0,Month of balance relative to application date (-1 means the freshest balance date)
+NAME_CONTRACT_STATUS,categorical,0,0.0,9.0,Contract status during the month
+SK_DPD,numeric,0,0.0,,DPD (days past due) during the month of previous credit
+SK_DPD_DEF,numeric,0,0.0,,DPD during the month with tolerance (debts with low loan amounts are ignored) of the previous credit
